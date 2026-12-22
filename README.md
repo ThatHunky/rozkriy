@@ -11,9 +11,15 @@ map the saw operator can follow.
 - **35 languages**, including right-to-left Arabic. Works offline.
 - **Windows, macOS and Linux.**
 
-**Download:** [the latest release](https://github.com/woodway-expert/woodway-cutting-releases/releases/latest). The
-releases up to 0.1.1 are in Ukrainian only and do not yet have all that is in this code; the languages come with the
-next one.
+**Download:** [the latest release](https://github.com/ThatHunky/rozkriy/releases/latest).
+
+- **Windows:** the `.msi`. It installs for you alone, without an administrator, or for everyone on the computer. It is
+  not code-signed, so Windows may warn: «More info → Run anyway».
+- **macOS** (Apple silicon and Intel): the `.dmg`. The app is not notarized: after the first try to open it, allow it
+  in System Settings → Privacy & Security → «Open Anyway».
+- **Linux:** the `.AppImage` or the `.deb`.
+
+The program looks for a new version by itself and asks before it installs one.
 
 > Check the sizes, quantities, grain direction, kerf and trim on the map before you cut. The program comes with no
 > warranty.
@@ -23,8 +29,9 @@ next one.
 Безкоштовна програма для розкрою листових матеріалів: фанери, МДФ, ДСП, столярної плити. Розкладає деталі на листах
 так, щоб відходів було якнайменше, і друкує карту, за якою зручно різати. Враховує пропил, обрізку, мінімальну смугу та
 напрям волокна; усі різи наскрізні, від краю до краю. Деталі можна вставити з Excel і пересунути на карті вручну.
-Завантажити: [остання версія](https://github.com/woodway-expert/woodway-cutting-releases/releases/latest). Випуски до
-0.1.1 включно лише українською і ще не мають усього, що є в цьому коді; інші мови з’являться в наступному.
+Завантажити: [остання версія](https://github.com/ThatHunky/rozkriy/releases/latest). Для Windows це файл
+`.msi`: він встановлює програму лише для вас, без адміністратора, або для всіх користувачів комп’ютера. Програма сама
+шукає нові версії й питає, перш ніж їх встановити.
 
 ## Build it yourself
 

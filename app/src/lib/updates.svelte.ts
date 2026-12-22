@@ -25,7 +25,7 @@ export interface UpdateInfo {
 
 /** The releases page, opened from the dialog by the shell (`open_release_page` in src-tauri/src/lib.rs,
  *  which holds the same address and opens nothing else). */
-export const RELEASES_PAGE = 'https://github.com/woodway-expert/woodway-cutting-releases/releases/latest';
+export const RELEASES_PAGE = 'https://github.com/ThatHunky/rozkriy/releases/latest';
 
 /** The version the check on start last showed a standard account: it is not shown on start again.
  *  Not under host.ts's `rozkriy:<name>` keys, which are the web build's data files. */

@@ -460,8 +460,7 @@ fn updater_plugin<R: tauri::Runtime>() -> tauri::plugin::TauriPlugin<R, tauri_pl
 }
 
 /// The releases page the update dialog links to (`RELEASES_PAGE` in src/lib/updates.svelte.ts).
-const RELEASES_PAGE: &str =
-    "https://github.com/woodway-expert/woodway-cutting-releases/releases/latest";
+const RELEASES_PAGE: &str = "https://github.com/ThatHunky/rozkriy/releases/latest";
 
 /// Opens the releases page in the system's browser. It takes no address: the page cannot ask the
 /// shell to open any other.
