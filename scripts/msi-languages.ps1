@@ -90,12 +90,12 @@ try {
     $read = [Microsoft.Deployment.WindowsInstaller.DatabaseOpenMode]::ReadOnly
     $value = "SELECT ``Value`` FROM ``Property`` WHERE ``Property`` = '{0}'"
 
-    # The difference of an open package to the Ukrainian one, which is opened for each: Windows
-    # Installer fails on the 31st comparison with one open file.
-    function Write-Difference($Package, [string] $Transform) {
-        $from = [Microsoft.Deployment.WindowsInstaller.Database]::new($Msi, $read)
+    # The difference of an open package to another, the Ukrainian one as a rule, which is opened for
+    # each: Windows Installer fails on the 31st comparison with one open file.
+    function Write-Difference($Package, [string] $Transform, [string] $Other = $Msi) {
+        $from = [Microsoft.Deployment.WindowsInstaller.Database]::new($Other, $read)
         try {
-            if (-not $Package.GenerateTransform($from, $Transform)) { throw 'no difference to the Ukrainian installer' }
+            if (-not $Package.GenerateTransform($from, $Transform)) { throw "no difference to $(Split-Path -Leaf $Other)" }
             $Package.CreateTransformSummaryInfo($from, $Transform, 'None', 'None')
         } finally { $from.Close() }
     }
@@ -120,14 +120,14 @@ try {
         $made["$language"] = $transform
     }
     # Ukrainian by its number too, for a silent install by SYSTEM, whose own language is often
-    # English: TRANSFORMS=:1058. A transform has to change something: one property.
+    # English: TRANSFORMS=:1058. Windows applies the transform of the computer's language first and
+    # the one asked for over it, so this one is the difference to another language's installer: it
+    # writes every text again in Ukrainian. Arabic, because its pages also run right to left.
     $own = Join-Path $work 'uk-UA.msi'
     Copy-Item -LiteralPath $Msi $own
     $db = [Microsoft.Deployment.WindowsInstaller.Database]::new($own, $edit)
     try {
-        $db.Execute("INSERT INTO ``Property`` (``Property``, ``Value``) VALUES ('ROZKRIYLANGUAGE', 'uk-UA')")
-        $db.Commit()
-        Write-Difference $db "$own.mst"
+        Write-Difference $db "$own.mst" (Join-Path $work 'ar-SA.msi')
     } finally { $db.Close() }
     $made["$($languages[0])"] = "$own.mst"
     # The regions after every language's own number, so that none of them takes one.
