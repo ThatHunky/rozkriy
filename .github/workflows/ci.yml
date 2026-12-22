@@ -18,7 +18,7 @@ jobs:
             name: windows
             args: ''
             bundles: app/src-tauri/target/release/bundle/msi/*.msi
-          - os: macos-latest
+          - os: macos-15-intel # both kinds of Mac are built on it; the Apple silicon machines had no free one for hours
             name: macos
             args: --target universal-apple-darwin
             bundles: |
