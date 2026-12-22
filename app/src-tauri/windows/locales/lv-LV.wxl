@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The installer's texts in one language (scripts/msi-languages.ps1). WiX has its own pages' translations. -->
+<WixLocalization Culture="lv-lv" Codepage="65001" xmlns="http://schemas.microsoft.com/wix/2006/localization">
+  <String Id="TauriLanguage">1062</String>
+  <String Id="TauriCodepage">1257</String>
+  <String Id="ProductName">Rozkriy</String>
+  <String Id="OtherName">Розкрій</String>
+  <String Id="ScopeForMe">Tikai &amp;man</String>
+  <String Id="ScopeForAll">&amp;Visiem šī datora lietotājiem</String>
+  <String Id="ScopeForMeText">Programmu var instalēt bez administratora atļaujas — gan tagad, gan turpmākajiem atjauninājumiem. Programma būs pieejama tikai jūsu Windows kontā.</String>
+  <String Id="ScopeForAllText">Windows pieprasīs administratora atļauju vai paroli — tagad un katra atjauninājuma laikā.</String>
+  <String Id="ScopeAllCopy">Šajā datorā «Rozkriy» jau ir instalēta visiem lietotājiem. Ja izvēlēsieties «Tikai man», esošā kopija paliks instalēta līdzās jūsu kopijai; administrators to var noņemt. Abām kopijām ir kopīgi jūsu darbi un iestatījumi.</String>
+  <String Id="ScopeMyCopy">«Rozkriy» jau ir instalēta tikai jūsu kontam. Lai atjauninātu programmu, atstājiet izvēlētu «Tikai man». Ja izvēlēsieties instalēt programmu visiem lietotājiem, vispirms atinstalējiet savu kopiju, lai nepaliktu divas kopijas.</String>
+  <String Id="ScopeDescription">Izvēlieties, kas lietos programmu.</String>
+  <String Id="ScopeTitle">Kas varēs lietot programmu?</String>
+  <String Id="Uninstall">Atinstalēt Rozkriy</String>
+  <String Id="UninstallDescription">Noņem Rozkriy no šī datora</String>
+  <String Id="RunDescription">Plātņu zāģēšanas optimizācija</String>
+  <String Id="LaunchApp">Palaist Rozkriy</String>
+  <String Id="DowngradeErrorMessage">Šajā datorā jau ir instalēta jaunāka programmas versija.</String>
+  <String Id="InstallAppFeature">Instalē Rozkriy.</String>
+  <String Id="PathEnvVarFeature">Pievieno programmas mapi PATH vides mainīgajam, lai programmu varētu palaist komandrindā.</String>
+</WixLocalization>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The installer's texts in one language (scripts/msi-languages.ps1). WiX has its own pages' translations. -->
+<WixLocalization Culture="et-ee" Codepage="65001" xmlns="http://schemas.microsoft.com/wix/2006/localization">
+  <String Id="TauriLanguage">1061</String>
+  <String Id="TauriCodepage">1257</String>
+  <String Id="ProductName">Rozkriy</String>
+  <String Id="OtherName">Розкрій</String>
+  <String Id="ScopeForMe">Ainult &amp;minule</String>
+  <String Id="ScopeForAll">&amp;Kõigile selle arvuti kasutajatele</String>
+  <String Id="ScopeForMeText">Saate programmi ja tulevased uuendused paigaldada administraatori loata. Programm on saadaval ainult teie Windowsi kontol.</String>
+  <String Id="ScopeForAllText">Windows küsib administraatori luba või parooli — praegu ja iga uuenduse ajal.</String>
+  <String Id="ScopeAllCopy">„Rozkriy“ on selles arvutis juba kõigile kasutajatele paigaldatud. Kui valite „Ainult minule“, jääb olemasolev koopia teie omaga kõrvuti alles; administraator saab selle eemaldada. Mõlema koopia tööde ja seadete andmed on ühised.</String>
+  <String Id="ScopeMyCopy">„Rozkriy“ on juba paigaldatud ainult teie kontole. Selle uuendamiseks jätke valituks „Ainult minule“. Kui valite paigalduse kõigile kasutajatele, eemaldage esmalt oma koopia, muidu jääb arvutisse kaks koopiat.</String>
+  <String Id="ScopeDescription">Valige, kes programmi kasutab.</String>
+  <String Id="ScopeTitle">Kellele paigaldada?</String>
+  <String Id="Uninstall">Eemalda Rozkriy</String>
+  <String Id="UninstallDescription">Eemaldab programmi Rozkriy sellest arvutist</String>
+  <String Id="RunDescription">Plaatide lõikamise optimeerimine</String>
+  <String Id="LaunchApp">Käivita Rozkriy</String>
+  <String Id="DowngradeErrorMessage">Sellesse arvutisse on juba paigaldatud programmi uuem versioon.</String>
+  <String Id="InstallAppFeature">Paigaldab programmi Rozkriy.</String>
+  <String Id="PathEnvVarFeature">Lisab programmi kausta PATH-i, et saaksite programmi käsurealt käivitada.</String>
+</WixLocalization>

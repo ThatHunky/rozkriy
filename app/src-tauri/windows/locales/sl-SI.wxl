@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The installer's texts in one language (scripts/msi-languages.ps1). WiX has its own pages' translations. -->
+<WixLocalization Culture="sl-si" Codepage="65001" xmlns="http://schemas.microsoft.com/wix/2006/localization">
+  <String Id="TauriLanguage">1060</String>
+  <String Id="TauriCodepage">1250</String>
+  <String Id="ProductName">Rozkriy</String>
+  <String Id="OtherName">Розкрій</String>
+  <String Id="ScopeForMe">Samo &amp;zame</String>
+  <String Id="ScopeForAll">Za &amp;vse uporabnike tega računalnika</String>
+  <String Id="ScopeForMeText">Program lahko namestite brez skrbniških dovoljenj – zdaj in pri prihodnjih posodobitvah. Na voljo bo samo v vašem računu Windows.</String>
+  <String Id="ScopeForAllText">Windows bo zahteval skrbniško dovoljenje ali geslo – zdaj in ob vsaki posodobitvi.</String>
+  <String Id="ScopeAllCopy">»Rozkriy« je v tem računalniku že nameščen za vse uporabnike. Če izberete »Samo zame«, bo obstoječa kopija ostala nameščena poleg vaše; odstrani jo lahko skrbnik. Obe kopiji uporabljata iste projekte in nastavitve.</String>
+  <String Id="ScopeMyCopy">»Rozkriy« je že nameščen samo za vaš račun. Če ga želite posodobiti, pustite izbrano »Samo zame«. Če izberete namestitev za vse uporabnike, najprej odstranite svojo kopijo, sicer bosta nameščeni dve kopiji.</String>
+  <String Id="ScopeDescription">Izberite, kdo bo uporabljal program.</String>
+  <String Id="ScopeTitle">Za koga namestiti program?</String>
+  <String Id="Uninstall">Odstrani Rozkriy</String>
+  <String Id="UninstallDescription">Odstrani program Rozkriy iz tega računalnika</String>
+  <String Id="RunDescription">Optimizacija razreza plošč</String>
+  <String Id="LaunchApp">Zaženi Rozkriy</String>
+  <String Id="DowngradeErrorMessage">V računalniku je že nameščena novejša različica programa.</String>
+  <String Id="InstallAppFeature">Namesti program Rozkriy.</String>
+  <String Id="PathEnvVarFeature">Doda mapo programa v PATH, da ga lahko zaženete iz ukazne vrstice.</String>
+</WixLocalization>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The installer's texts in one language (scripts/msi-languages.ps1). WiX has its own pages' translations. -->
+<WixLocalization Culture="el-gr" Codepage="65001" xmlns="http://schemas.microsoft.com/wix/2006/localization">
+  <String Id="TauriLanguage">1032</String>
+  <String Id="TauriCodepage">1253</String>
+  <String Id="ProductName">Rozkriy</String>
+  <String Id="OtherName">Розкрій</String>
+  <String Id="ScopeForMe">Μόνο για &amp;μένα</String>
+  <String Id="ScopeForAll">Για &amp;όλους τους χρήστες αυτού του υπολογιστή</String>
+  <String Id="ScopeForMeText">Μπορείτε να εγκαταστήσετε το πρόγραμμα χωρίς δικαιώματα διαχειριστή — τόσο τώρα όσο και για μελλοντικές ενημερώσεις. Το πρόγραμμα θα είναι διαθέσιμο μόνο στον λογαριασμό σας των Windows.</String>
+  <String Id="ScopeForAllText">Τα Windows θα ζητήσουν άδεια ή κωδικό διαχειριστή — τώρα και σε κάθε ενημέρωση.</String>
+  <String Id="ScopeAllCopy">Το «Rozkriy» είναι ήδη εγκατεστημένο για όλους τους χρήστες αυτού του υπολογιστή. Αν επιλέξετε «Μόνο για μένα», το υπάρχον αντίγραφο θα παραμείνει εγκατεστημένο παράλληλα με το δικό σας: ένας διαχειριστής μπορεί να το αφαιρέσει. Και τα δύο αντίγραφα μοιράζονται τις εργασίες και τις ρυθμίσεις σας.</String>
+  <String Id="ScopeMyCopy">Το «Rozkriy» είναι ήδη εγκατεστημένο μόνο για τον λογαριασμό σας. Για να το ενημερώσετε, αφήστε επιλεγμένο το «Μόνο για μένα». Αν επιλέξετε εγκατάσταση για όλους τους χρήστες, απεγκαταστήστε πρώτα το δικό σας αντίγραφο για να μην υπάρχουν δύο αντίγραφα.</String>
+  <String Id="ScopeDescription">Επιλέξτε ποιος θα χρησιμοποιεί το πρόγραμμα.</String>
+  <String Id="ScopeTitle">Ποιος μπορεί να χρησιμοποιεί το πρόγραμμα;</String>
+  <String Id="Uninstall">Απεγκατάσταση Rozkriy</String>
+  <String Id="UninstallDescription">Αφαιρεί το Rozkriy από αυτόν τον υπολογιστή</String>
+  <String Id="RunDescription">Βελτιστοποίηση κοπής φύλλων</String>
+  <String Id="LaunchApp">Εκκίνηση Rozkriy</String>
+  <String Id="DowngradeErrorMessage">Σε αυτόν τον υπολογιστή είναι ήδη εγκατεστημένη νεότερη έκδοση του προγράμματος.</String>
+  <String Id="InstallAppFeature">Εγκαθιστά το Rozkriy.</String>
+  <String Id="PathEnvVarFeature">Προσθέτει τον φάκελο του προγράμματος στο PATH ώστε να μπορείτε να το εκκινείτε από τη γραμμή εντολών.</String>
+</WixLocalization>

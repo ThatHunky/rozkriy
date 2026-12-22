@@ -1,0 +1,145 @@
+{
+  "id": "real-okoume",
+  "material": "okoume plywood",
+  "unit": "mm",
+  "source": "A real job of a workshop, from its printed cutting map (2026-12-18). Only the job data is kept.",
+  "sheet": {
+    "x": 2500,
+    "y": 1220
+  },
+  "trim": {
+    "left": 10,
+    "top": 10,
+    "right": 0,
+    "bottom": 0
+  },
+  "kerf_assumed": 4,
+  "rotation": "unknown per part (some parts were placed turned)",
+  "parts": [
+    {
+      "row": 1,
+      "x": 1050,
+      "y": 900,
+      "qty": 1
+    },
+    {
+      "row": 2,
+      "x": 1050,
+      "y": 950,
+      "qty": 1
+    },
+    {
+      "row": 3,
+      "x": 269,
+      "y": 881,
+      "qty": 3
+    },
+    {
+      "row": 4,
+      "x": 269,
+      "y": 1050,
+      "qty": 1
+    },
+    {
+      "row": 5,
+      "x": 1050,
+      "y": 950,
+      "qty": 1
+    },
+    {
+      "row": 6,
+      "x": 1045,
+      "y": 70,
+      "qty": 1
+    },
+    {
+      "row": 7,
+      "x": 1050,
+      "y": 100,
+      "qty": 2
+    },
+    {
+      "row": 8,
+      "x": 1000,
+      "y": 350,
+      "qty": 1
+    },
+    {
+      "row": 9,
+      "x": 800,
+      "y": 200,
+      "qty": 2
+    },
+    {
+      "row": 10,
+      "x": 436,
+      "y": 200,
+      "qty": 2
+    },
+    {
+      "row": 11,
+      "x": 800,
+      "y": 120,
+      "qty": 2
+    },
+    {
+      "row": 12,
+      "x": 436,
+      "y": 120,
+      "qty": 2
+    },
+    {
+      "row": 13,
+      "x": 850,
+      "y": 472,
+      "qty": 1
+    },
+    {
+      "row": 14,
+      "x": 493,
+      "y": 239,
+      "qty": 1
+    },
+    {
+      "row": 15,
+      "x": 493,
+      "y": 65,
+      "qty": 1
+    },
+    {
+      "row": 16,
+      "x": 493,
+      "y": 169,
+      "qty": 1
+    },
+    {
+      "row": 17,
+      "x": 763,
+      "y": 436,
+      "qty": 2
+    },
+    {
+      "row": 18,
+      "x": 436,
+      "y": 100,
+      "qty": 2
+    },
+    {
+      "row": 19,
+      "x": 436,
+      "y": 180,
+      "qty": 2
+    }
+  ],
+  "reference": {
+    "sheets_used": 3,
+    "sheets_by_stock_row": {
+      "1": 3
+    },
+    "waste_percent_per_sheet": [
+      9.8,
+      11.9,
+      52.0
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The installer's texts in one language (scripts/msi-languages.ps1). WiX has its own pages' translations. -->
+<WixLocalization Culture="fi-fi" Codepage="65001" xmlns="http://schemas.microsoft.com/wix/2006/localization">
+  <String Id="TauriLanguage">1035</String>
+  <String Id="TauriCodepage">1252</String>
+  <String Id="ProductName">Rozkriy</String>
+  <String Id="OtherName">Розкрій</String>
+  <String Id="ScopeForMe">Vain &amp;minulle</String>
+  <String Id="ScopeForAll">&amp;Kaikille tämän tietokoneen käyttäjille</String>
+  <String Id="ScopeForMeText">Voit asentaa ohjelman ja sen tulevat päivitykset ilman järjestelmänvalvojan oikeuksia. Ohjelma on käytettävissä vain Windows-tililläsi.</String>
+  <String Id="ScopeForAllText">Windows pyytää järjestelmänvalvojan oikeuksia tai salasanaa — nyt ja jokaisen päivityksen yhteydessä.</String>
+  <String Id="ScopeAllCopy">Rozkriy on jo asennettu tämän tietokoneen kaikille käyttäjille. Jos valitset asennuksen vain itsellesi, nykyinen asennus jää rinnalle: järjestelmänvalvoja voi poistaa sen. Työt ja asetukset ovat yhteisiä molemmissa asennuksissa.</String>
+  <String Id="ScopeMyCopy">Rozkriy on jo asennettu vain omaa tiliäsi varten. Päivitä se jättämällä valinta kohtaan ”Vain minulle”. Jos valitset asennuksen kaikille käyttäjille, poista ensin oma asennuksesi, jotta ohjelmasta ei tule kahta kopiota.</String>
+  <String Id="ScopeDescription">Valitse, ketkä käyttävät ohjelmaa.</String>
+  <String Id="ScopeTitle">Kenelle ohjelma asennetaan?</String>
+  <String Id="Uninstall">Poista Rozkriy</String>
+  <String Id="UninstallDescription">Poistaa Rozkriy-ohjelman tältä tietokoneelta</String>
+  <String Id="RunDescription">Levymateriaalien sahausoptimointi</String>
+  <String Id="LaunchApp">Käynnistä Rozkriy</String>
+  <String Id="DowngradeErrorMessage">Tietokoneeseen on jo asennettu ohjelman uudempi versio.</String>
+  <String Id="InstallAppFeature">Asentaa Rozkriy-ohjelman.</String>
+  <String Id="PathEnvVarFeature">Lisää ohjelman kansion PATH-muuttujaan, jotta ohjelman voi käynnistää komentoriviltä.</String>
+</WixLocalization>

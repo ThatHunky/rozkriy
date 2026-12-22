@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The installer's texts in one language (scripts/msi-languages.ps1). WiX has its own pages' translations. -->
+<WixLocalization Culture="id-id" Codepage="65001" xmlns="http://schemas.microsoft.com/wix/2006/localization">
+  <String Id="TauriLanguage">1057</String>
+  <String Id="TauriCodepage">1252</String>
+  <String Id="ProductName">Rozkriy</String>
+  <String Id="OtherName">Розкрій</String>
+  <String Id="ScopeForMe">Hanya untuk &amp;saya</String>
+  <String Id="ScopeForAll">Untuk &amp;semua pengguna komputer ini</String>
+  <String Id="ScopeForMeText">Tidak perlu izin administrator — sekarang maupun untuk pembaruan. Program hanya tersedia di akun Windows Anda.</String>
+  <String Id="ScopeForAllText">Windows akan meminta izin atau kata sandi administrator — sekarang dan setiap kali memperbarui.</String>
+  <String Id="ScopeAllCopy">Rozkriy sudah terpasang untuk semua pengguna komputer ini. Jika Anda memilih “Hanya untuk saya”, salinan itu tetap ada di samping milik Anda: administrator bisa menghapusnya. Pekerjaan dan pengaturan Anda dipakai bersama oleh kedua salinan.</String>
+  <String Id="ScopeMyCopy">Rozkriy sudah terpasang hanya untuk Anda. Biarkan “Hanya untuk saya” untuk memperbaruinya. Jika memilih untuk semua pengguna, hapus dulu salinan Anda supaya tidak ada dua.</String>
+  <String Id="ScopeDescription">Pilih siapa yang akan memakai program.</String>
+  <String Id="ScopeTitle">Pasang untuk siapa</String>
+  <String Id="Uninstall">Hapus Rozkriy</String>
+  <String Id="UninstallDescription">Menghapus Rozkriy dari komputer</String>
+  <String Id="RunDescription">Optimasi pemotongan bahan lembaran</String>
+  <String Id="LaunchApp">Jalankan Rozkriy</String>
+  <String Id="DowngradeErrorMessage">Versi program yang lebih baru sudah terpasang di komputer ini.</String>
+  <String Id="InstallAppFeature">Memasang Rozkriy.</String>
+  <String Id="PathEnvVarFeature">Menambahkan folder program ke PATH agar bisa dijalankan dari baris perintah.</String>
+</WixLocalization>

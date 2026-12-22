@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The installer's texts in one language (scripts/msi-languages.ps1). WiX has its own pages' translations. -->
+<WixLocalization Culture="da-dk" Codepage="65001" xmlns="http://schemas.microsoft.com/wix/2006/localization">
+  <String Id="TauriLanguage">1030</String>
+  <String Id="TauriCodepage">1252</String>
+  <String Id="ProductName">Rozkriy</String>
+  <String Id="OtherName">Розкрій</String>
+  <String Id="ScopeForMe">Kun for &amp;mig</String>
+  <String Id="ScopeForAll">For &amp;alle brugere af denne computer</String>
+  <String Id="ScopeForMeText">Du behøver ikke administratortilladelse til at installere programmet, hverken nu eller ved fremtidige opdateringer. Programmet bliver kun tilgængeligt for din Windows-konto.</String>
+  <String Id="ScopeForAllText">Windows beder om administratortilladelse eller en adgangskode — nu og ved hver opdatering.</String>
+  <String Id="ScopeAllCopy">»Rozkriy« er allerede installeret for alle brugere på denne computer. Hvis du vælger »Kun for mig«, forbliver den eksisterende kopi installeret ved siden af din. En administrator kan fjerne den. Begge kopier bruger de samme job og indstillinger.</String>
+  <String Id="ScopeMyCopy">“Rozkriy” er allerede installeret kun for din konto. Lad “Kun for mig” være valgt for at opdatere programmet. Hvis du vælger installation for alle brugere, skal du først afinstallere din kopi, ellers bliver der to kopier.</String>
+  <String Id="ScopeDescription">Vælg, hvem der skal bruge programmet.</String>
+  <String Id="ScopeTitle">Hvem skal kunne bruge programmet?</String>
+  <String Id="Uninstall">Afinstaller Rozkriy</String>
+  <String Id="UninstallDescription">Fjerner Rozkriy fra denne computer</String>
+  <String Id="RunDescription">Optimering af pladeskæring</String>
+  <String Id="LaunchApp">Start Rozkriy</String>
+  <String Id="DowngradeErrorMessage">Der er allerede installeret en nyere version af programmet på denne computer.</String>
+  <String Id="InstallAppFeature">Installerer Rozkriy.</String>
+  <String Id="PathEnvVarFeature">Føjer programmets mappe til PATH, så du kan starte programmet fra kommandolinjen.</String>
+</WixLocalization>

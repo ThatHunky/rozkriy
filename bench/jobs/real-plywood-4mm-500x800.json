@@ -1,0 +1,36 @@
+{
+  "id": "real-plywood-4mm-500x800",
+  "material": "plywood 4 mm (ФК 4 мм 2500×1250)",
+  "unit": "mm",
+  "source": "A job entered in the app, v0.1.1, 2026-12-21: «Розрахувати краще» gave two sheets (four parts and one) where a hand edit had put all five on one. Only the job data is kept.",
+  "sheet": {
+    "x": 2500,
+    "y": 1250
+  },
+  "trim": {
+    "left": 10,
+    "top": 10,
+    "right": 0,
+    "bottom": 0
+  },
+  "kerf_assumed": 4,
+  "rotation": "free (three parts lay as typed and two turned in the hand-made layout)",
+  "parts": [
+    {
+      "row": 1,
+      "x": 500,
+      "y": 800,
+      "qty": 5
+    }
+  ],
+  "reference": {
+    "sheets_used": 1,
+    "sheets_by_stock_row": {
+      "1": 1
+    },
+    "waste_percent_per_sheet": [
+      35.2
+    ],
+    "note": "The reference is the layout made by hand in the app: three parts upright side by side and a column of two turned."
+  }
+}

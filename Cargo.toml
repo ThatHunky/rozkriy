@@ -1,0 +1,19 @@
+[workspace]
+resolver = "3"
+members = ["crates/cut-engine", "crates/cut-bench", "crates/cut-wasm"]
+# The desktop shell builds with the MSVC toolchain and has its own lock file.
+exclude = ["app/src-tauri"]
+
+[workspace.package]
+edition = "2024"
+license = "GPL-3.0-only"
+publish = false
+rust-version = "1.98"
+
+[profile.test]
+# The property tests and the ported site cases pack thousands of pieces; unoptimised they are slow
+# for no benefit. Debug assertions (and with them the validator on every result) stay on.
+opt-level = 1
+
+[profile.release]
+debug = false

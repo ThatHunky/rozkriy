@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The installer's texts in one language (scripts/msi-languages.ps1). WiX has its own pages' translations. -->
+<WixLocalization Culture="ar-sa" Codepage="65001" xmlns="http://schemas.microsoft.com/wix/2006/localization">
+  <String Id="TauriLanguage">1025</String>
+  <String Id="TauriCodepage">1256</String>
+  <String Id="ProductName">Rozkriy</String>
+  <String Id="OtherName">Розкрій</String>
+  <String Id="ScopeForMe">لي أنا فقط</String>
+  <String Id="ScopeForAll">لجميع مستخدمي هذا الكمبيوتر</String>
+  <String Id="ScopeForMeText">يمكنك تثبيت البرنامج دون إذن المسؤول — الآن وللتحديثات المستقبلية. سيكون البرنامج متاحاً لحساب Windows الخاص بك فقط.</String>
+  <String Id="ScopeForAllText">سيطلب Windows إذن المسؤول أو كلمة المرور — الآن وعند كل تحديث.</String>
+  <String Id="ScopeAllCopy">«Rozkriy» مثبّت بالفعل لجميع مستخدمي هذا الكمبيوتر. إذا اخترت «لي أنا فقط»، فستبقى النسخة الحالية مثبّتة إلى جانب نسختك: يمكن للمسؤول إزالتها. تتشارك النسختان مهامك وإعداداتك.</String>
+  <String Id="ScopeMyCopy">«Rozkriy» مثبّت بالفعل لحسابك فقط. لتحديثه، اترك «لي أنا فقط» محدداً. إذا اخترت التثبيت لجميع المستخدمين، أزل نسختك أولاً لتجنب وجود نسختين.</String>
+  <String Id="ScopeDescription">اختر من سيستخدم البرنامج.</String>
+  <String Id="ScopeTitle">من يمكنه استخدام البرنامج؟</String>
+  <String Id="Uninstall">إزالة تثبيت Rozkriy</String>
+  <String Id="UninstallDescription">يزيل Rozkriy من هذا الكمبيوتر</String>
+  <String Id="RunDescription">تحسين قص الألواح</String>
+  <String Id="LaunchApp">تشغيل Rozkriy</String>
+  <String Id="DowngradeErrorMessage">يوجد إصدار أحدث من البرنامج مثبّت بالفعل على هذا الكمبيوتر.</String>
+  <String Id="InstallAppFeature">يثبّت Rozkriy.</String>
+  <String Id="PathEnvVarFeature">يضيف مجلد البرنامج إلى PATH لتتمكن من تشغيل البرنامج من سطر الأوامر.</String>
+  <!-- Each line of a sentence is read from the right, the Latin words in it in their places. -->
+  <UI Dialog="RozkriyScopeDlg" Control="Title" RightToLeft="yes" />
+  <UI Dialog="RozkriyScopeDlg" Control="Description" RightToLeft="yes" />
+  <UI Dialog="RozkriyScopeDlg" Control="UserText" RightToLeft="yes" />
+  <UI Dialog="RozkriyScopeDlg" Control="MachineText" RightToLeft="yes" />
+  <UI Dialog="RozkriyScopeDlg" Control="MachineCopyText" RightToLeft="yes" />
+  <UI Dialog="RozkriyScopeDlg" Control="UserCopyText" RightToLeft="yes" />
+</WixLocalization>

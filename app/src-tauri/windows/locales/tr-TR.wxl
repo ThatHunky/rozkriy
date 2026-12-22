@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The installer's texts in one language (scripts/msi-languages.ps1). WiX has its own pages' translations. -->
+<WixLocalization Culture="tr-tr" Codepage="65001" xmlns="http://schemas.microsoft.com/wix/2006/localization">
+  <String Id="TauriLanguage">1055</String>
+  <String Id="TauriCodepage">1254</String>
+  <String Id="ProductName">Rozkriy</String>
+  <String Id="OtherName">Розкрій</String>
+  <String Id="ScopeForMe">Yalnızca &amp;benim için</String>
+  <String Id="ScopeForAll">&amp;Bu bilgisayardaki tüm kullanıcılar için</String>
+  <String Id="ScopeForMeText">Programı yönetici izni almadan yükleyebilirsiniz; şimdi veya sonraki güncellemelerde izin gerekmez. Program yalnızca Windows hesabınızda kullanılabilir.</String>
+  <String Id="ScopeForAllText">Windows şimdi ve her güncellemede yönetici izni veya parolası isteyecek.</String>
+  <String Id="ScopeAllCopy">Rozkriy bu bilgisayarda tüm kullanıcılar için zaten yüklü. “Yalnızca benim için” seçeneğini seçerseniz mevcut kopya da yüklü kalır; onu bir yönetici kaldırabilir. Her iki kopyada da işleriniz ve ayarlarınız ortaktır.</String>
+  <String Id="ScopeMyCopy">Rozkriy yalnızca hesabınız için zaten yüklü. Güncellemek için “Yalnızca benim için” seçeneği seçili kalsın. Tüm kullanıcılar için yüklemeyi seçerseniz iki kopya olmaması için önce kendi kopyanızı kaldırın.</String>
+  <String Id="ScopeDescription">Programı kimlerin kullanacağını seçin.</String>
+  <String Id="ScopeTitle">Kimler için yüklensin?</String>
+  <String Id="Uninstall">Rozkriy'yi kaldır</String>
+  <String Id="UninstallDescription">Rozkriy programını bu bilgisayardan kaldırır</String>
+  <String Id="RunDescription">Levha kesim optimizasyonu</String>
+  <String Id="LaunchApp">Rozkriy'yi başlat</String>
+  <String Id="DowngradeErrorMessage">Bu bilgisayarda programın daha yeni bir sürümü zaten yüklü.</String>
+  <String Id="InstallAppFeature">Rozkriy programını yükler.</String>
+  <String Id="PathEnvVarFeature">Program klasörünü PATH değişkenine ekler; böylece programı komut satırından başlatabilirsiniz.</String>
+</WixLocalization>

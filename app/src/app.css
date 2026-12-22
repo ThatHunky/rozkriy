@@ -1,0 +1,201 @@
+:root {
+  --bg: #f4f2ee;
+  --panel: #ffffff;
+  --line: #ddd8cf;
+  --line-strong: #c2bbae;
+  --text: #24221f;
+  --muted: #6d675d;
+  --accent: #2f5d50;
+  --accent-soft: #e3ece8;
+  --accent-text: #ffffff;
+  --warn: #9a5b00;
+  --warn-soft: #fbf0dc;
+  --error: #a33a2c;
+  --error-soft: #f8e4e0;
+  --wood: #e2c793;
+  --wood-edge: #9c7a3f;
+  --sheet: #f6eedc;
+  --select: #cfe1f7;
+  --radius: 6px;
+  --font: 'Segoe UI', system-ui, sans-serif;
+  font-family: var(--font);
+  font-size: 14px;
+  color: var(--text);
+  background: var(--bg);
+}
+
+/* One Windows font for a script Segoe UI has not: left to itself, the web view takes the kana of a
+   Japanese word from one font and its kanji from another. Other systems choose by the language. */
+:root:lang(ja) {
+  --font: 'Segoe UI', 'Yu Gothic UI', Meiryo, system-ui, sans-serif;
+}
+:root:lang(ko) {
+  --font: 'Segoe UI', 'Malgun Gothic', system-ui, sans-serif;
+}
+:root:lang(zh-Hans) {
+  --font: 'Segoe UI', 'Microsoft YaHei UI', system-ui, sans-serif;
+}
+:root:lang(zh-Hant) {
+  --font: 'Segoe UI', 'Microsoft JhengHei UI', system-ui, sans-serif;
+}
+:root:lang(th) {
+  --font: 'Segoe UI', 'Leelawadee UI', system-ui, sans-serif;
+}
+:root:lang(hi) {
+  --font: 'Segoe UI', 'Nirmala UI', system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+}
+
+#app {
+  height: 100%;
+}
+
+/* A desktop app: dragging a part or clicking around never selects the page's text. Fields stay
+   selectable. */
+.app-shell {
+  user-select: none;
+}
+
+.app-shell input,
+.app-shell textarea {
+  user-select: text;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid var(--line-strong);
+  background: var(--panel);
+  border-radius: var(--radius);
+  padding: 5px 11px;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.btn:hover:not(:disabled) {
+  border-color: var(--accent);
+}
+
+/* Where the keyboard is: a ring in the accent colour, off the edge so it shows on an accent button
+   too. Only for the keyboard (:focus-visible), not after a mouse click. */
+button:focus-visible,
+summary:focus-visible,
+[role='button']:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.btn.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-text);
+  font-weight: 600;
+}
+
+.btn.primary:hover:not(:disabled) {
+  background: #264d42;
+}
+
+.btn.quiet {
+  border-color: transparent;
+  background: transparent;
+}
+
+.btn.quiet:hover:not(:disabled) {
+  background: var(--accent-soft);
+}
+
+.btn.danger:hover:not(:disabled) {
+  border-color: var(--error);
+  color: var(--error);
+}
+
+.kbd {
+  font-size: 11px;
+  opacity: 0.75;
+  border: 1px solid currentColor;
+  border-radius: 3px;
+  padding: 0 3px;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+  text-align: end;
+}
+
+/* Drawings, and the anchors of their texts, are laid out left to right in every language. */
+svg {
+  direction: ltr;
+}
+
+h2 {
+  font-size: 16px;
+  margin: 0 0 8px;
+  font-weight: 600;
+}
+
+h3 {
+  font-size: 14px;
+  margin: 0 0 6px;
+  font-weight: 600;
+}
+
+/* A Chinese, Japanese or Korean heading breaks between words, not after any letter. */
+th {
+  word-break: keep-all;
+}
+
+table.plain {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+table.plain th,
+table.plain td {
+  border-bottom: 1px solid var(--line);
+  padding: 3px 6px;
+  text-align: start;
+}
+
+table.plain th {
+  font-weight: 600;
+  color: var(--muted);
+  font-size: 12px;
+}

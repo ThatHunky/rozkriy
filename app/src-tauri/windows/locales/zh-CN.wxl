@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The installer's texts in one language (scripts/msi-languages.ps1). WiX has its own pages' translations. -->
+<WixLocalization Culture="zh-cn" Codepage="65001" xmlns="http://schemas.microsoft.com/wix/2006/localization">
+  <String Id="TauriLanguage">2052</String>
+  <String Id="TauriCodepage">936</String>
+  <String Id="ProductName">Rozkriy</String>
+  <String Id="OtherName">Розкрій</String>
+  <String Id="ScopeForMe">仅为我安装(M)</String>
+  <String Id="ScopeForAll">为此电脑的所有用户安装(A)</String>
+  <String Id="ScopeForMeText">无需管理员权限即可安装，也无需管理员权限更新。此程序仅供你的 Windows 账户使用。</String>
+  <String Id="ScopeForAllText">本次安装和今后每次更新时，Windows 都会要求管理员授权或输入管理员密码。</String>
+  <String Id="ScopeAllCopy">此电脑已为所有用户安装了“Rozkriy”。如果选择“仅为我安装”，现有版本会与新版本并存；管理员可以将其删除。两份程序共用任务和设置。</String>
+  <String Id="ScopeMyCopy">此电脑已仅为你的账户安装了“Rozkriy”。要更新程序，请保留“仅为我安装”的选择。如果选择为所有用户安装，请先卸载当前版本，否则会有两份程序。</String>
+  <String Id="ScopeDescription">选择程序的使用者。</String>
+  <String Id="ScopeTitle">选择安装对象</String>
+  <String Id="Uninstall">卸载 Rozkriy</String>
+  <String Id="UninstallDescription">从此电脑卸载 Rozkriy</String>
+  <String Id="RunDescription">板材开料优化</String>
+  <String Id="LaunchApp">启动 Rozkriy</String>
+  <String Id="DowngradeErrorMessage">此电脑已安装较新版本的程序。</String>
+  <String Id="InstallAppFeature">安装 Rozkriy。</String>
+  <String Id="PathEnvVarFeature">将程序文件夹添加到 PATH，以便从命令行启动程序。</String>
+</WixLocalization>

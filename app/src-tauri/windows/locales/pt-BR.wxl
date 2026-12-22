@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The installer's texts in one language (scripts/msi-languages.ps1). WiX has its own pages' translations. -->
+<WixLocalization Culture="pt-br" Codepage="65001" xmlns="http://schemas.microsoft.com/wix/2006/localization">
+  <String Id="TauriLanguage">1046</String>
+  <String Id="TauriCodepage">1252</String>
+  <String Id="ProductName">Rozkriy</String>
+  <String Id="OtherName">Розкрій</String>
+  <String Id="ScopeForMe">Somente para &amp;mim</String>
+  <String Id="ScopeForAll">Para &amp;todos os usuários deste computador</String>
+  <String Id="ScopeForMeText">Você pode instalar o programa sem permissão de administrador, agora e nas próximas atualizações. O programa ficará disponível somente para sua conta do Windows.</String>
+  <String Id="ScopeForAllText">O Windows solicitará permissão ou senha de administrador agora e a cada atualização.</String>
+  <String Id="ScopeAllCopy">“Rozkriy” já está instalado para todos neste computador. Se você escolher “Somente para mim”, a cópia existente continuará instalada junto com a sua; um administrador pode removê-la. Seus projetos e configurações serão compartilhados entre as duas cópias.</String>
+  <String Id="ScopeMyCopy">“Rozkriy” já está instalado somente para você. Para atualizá-lo, mantenha “Somente para mim” selecionado. Se escolher instalar para todos, desinstale primeiro sua cópia para evitar duas instalações.</String>
+  <String Id="ScopeDescription">Escolha quem usará o programa.</String>
+  <String Id="ScopeTitle">Para quem instalar</String>
+  <String Id="Uninstall">Desinstalar Rozkriy</String>
+  <String Id="UninstallDescription">Remove Rozkriy deste computador</String>
+  <String Id="RunDescription">Otimização de corte de chapas</String>
+  <String Id="LaunchApp">Iniciar Rozkriy</String>
+  <String Id="DowngradeErrorMessage">Uma versão mais recente do programa já está instalada neste computador.</String>
+  <String Id="InstallAppFeature">Instala o Rozkriy.</String>
+  <String Id="PathEnvVarFeature">Adiciona a pasta do programa à variável PATH para que você possa iniciá-lo pela linha de comando.</String>
+</WixLocalization>

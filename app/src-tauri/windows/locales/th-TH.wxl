@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The installer's texts in one language (scripts/msi-languages.ps1). WiX has its own pages' translations. -->
+<WixLocalization Culture="th-th" Codepage="65001" xmlns="http://schemas.microsoft.com/wix/2006/localization">
+  <String Id="TauriLanguage">1054</String>
+  <String Id="TauriCodepage">874</String>
+  <String Id="ProductName">Rozkriy</String>
+  <String Id="OtherName">Розкрій</String>
+  <String Id="ScopeForMe">สำหรับฉันเท่านั้น (M)</String>
+  <String Id="ScopeForAll">สำหรับผู้ใช้ทุกคนบนคอมพิวเตอร์เครื่องนี้ (A)</String>
+  <String Id="ScopeForMeText">คุณสามารถติดตั้งโปรแกรมได้โดยไม่ต้องใช้สิทธิ์ผู้ดูแลระบบ — ทั้งตอนนี้และสำหรับการอัปเดตในอนาคต โปรแกรมจะใช้งานได้เฉพาะบัญชี Windows ของคุณเท่านั้น</String>
+  <String Id="ScopeForAllText">Windows จะขอสิทธิ์ผู้ดูแลระบบหรือรหัสผ่าน — ทั้งตอนนี้และทุกครั้งที่อัปเดต</String>
+  <String Id="ScopeAllCopy">“Rozkriy” ติดตั้งไว้สำหรับผู้ใช้ทุกคนบนคอมพิวเตอร์เครื่องนี้อยู่แล้ว หากเลือก “สำหรับฉันเท่านั้น” สำเนาเดิมจะยังคงติดตั้งอยู่ควบคู่กับของคุณ: ผู้ดูแลระบบสามารถลบออกได้ ทั้งสองสำเนาจะใช้ข้อมูลงานตัดและการตั้งค่าร่วมกัน</String>
+  <String Id="ScopeMyCopy">“Rozkriy” ติดตั้งไว้สำหรับบัญชีของคุณเท่านั้นอยู่แล้ว หากต้องการอัปเดต ให้คงตัวเลือก “สำหรับฉันเท่านั้น” ไว้ หากต้องการติดตั้งสำหรับผู้ใช้ทุกคน ให้ถอนการติดตั้งสำเนาของคุณออกก่อนเพื่อไม่ให้มีสองสำเนา</String>
+  <String Id="ScopeDescription">เลือกว่าใครจะใช้งานโปรแกรมนี้</String>
+  <String Id="ScopeTitle">ใครสามารถใช้งานโปรแกรมนี้ได้บ้าง?</String>
+  <String Id="Uninstall">ถอนการติดตั้ง Rozkriy</String>
+  <String Id="UninstallDescription">ลบ Rozkriy ออกจากคอมพิวเตอร์เครื่องนี้</String>
+  <String Id="RunDescription">เพิ่มประสิทธิภาพการตัดแผ่นวัสดุ</String>
+  <String Id="LaunchApp">เปิด Rozkriy</String>
+  <String Id="DowngradeErrorMessage">มีโปรแกรมเวอร์ชันใหม่กว่าติดตั้งอยู่บนคอมพิวเตอร์เครื่องนี้แล้ว</String>
+  <String Id="InstallAppFeature">ติดตั้ง Rozkriy</String>
+  <String Id="PathEnvVarFeature">เพิ่มโฟลเดอร์โปรแกรมลงใน PATH เพื่อให้เปิดโปรแกรมจากบรรทัดคำสั่งได้</String>
+</WixLocalization>

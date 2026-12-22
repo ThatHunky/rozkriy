@@ -1,0 +1,4316 @@
+[
+ {
+  "name": "no-overlaps-mixed",
+  "input": {
+   "sheet": {
+    "width": 1525,
+    "height": 1525,
+    "trim": 10
+   },
+   "kerf": 4,
+   "parts": [
+    {
+     "id": "A",
+     "width": 600,
+     "height": 400,
+     "qty": 3,
+     "grain": "any"
+    },
+    {
+     "id": "B",
+     "width": 380,
+     "height": 380,
+     "qty": 5,
+     "grain": "any"
+    },
+    {
+     "id": "C",
+     "width": 1200,
+     "height": 200,
+     "qty": 2,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 2,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 10,
+   "placedArea": 1922000,
+   "wastePercent": 57.6,
+   "cutCount": 14,
+   "cutLength": 11510,
+   "trimLength": 12200,
+   "largestLeftover": 1356005
+  }
+ },
+ {
+  "name": "area-conservation",
+  "input": {
+   "sheet": {
+    "width": 2000,
+    "height": 1000,
+    "trim": 0
+   },
+   "kerf": 3,
+   "parts": [
+    {
+     "id": "P",
+     "width": 300,
+     "height": 200,
+     "qty": 10,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 1,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 10,
+   "placedArea": 600000,
+   "wastePercent": 70,
+   "cutCount": 12,
+   "cutLength": 6000,
+   "trimLength": 0,
+   "largestLeftover": 1188000
+  }
+ },
+ {
+  "name": "kerf-no-kerf",
+  "input": {
+   "sheet": {
+    "width": 1000,
+    "height": 1000,
+    "trim": 0
+   },
+   "kerf": 0,
+   "parts": [
+    {
+     "id": "P",
+     "width": 500,
+     "height": 500,
+     "qty": 4,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 1,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 4,
+   "placedArea": 1000000,
+   "wastePercent": 0,
+   "cutCount": 3,
+   "cutLength": 2000,
+   "trimLength": 0,
+   "largestLeftover": 0
+  }
+ },
+ {
+  "name": "kerf-with-kerf",
+  "input": {
+   "sheet": {
+    "width": 1000,
+    "height": 1000,
+    "trim": 0
+   },
+   "kerf": 10,
+   "parts": [
+    {
+     "id": "P",
+     "width": 500,
+     "height": 500,
+     "qty": 4,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 4,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 4,
+   "placedArea": 1000000,
+   "wastePercent": 75,
+   "cutCount": 8,
+   "cutLength": 6000,
+   "trimLength": 0,
+   "largestLeftover": 490000
+  }
+ },
+ {
+  "name": "fixed-grain",
+  "input": {
+   "sheet": {
+    "width": 1000,
+    "height": 2000,
+    "trim": 0
+   },
+   "kerf": 0,
+   "parts": [
+    {
+     "id": "G",
+     "width": 900,
+     "height": 300,
+     "qty": 4,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 1,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 4,
+   "placedArea": 1080000,
+   "wastePercent": 46,
+   "cutCount": 5,
+   "cutLength": 5600,
+   "trimLength": 0,
+   "largestLeftover": 720000
+  }
+ },
+ {
+  "name": "any-grain-rotates",
+  "input": {
+   "sheet": {
+    "width": 500,
+    "height": 950,
+    "trim": 0
+   },
+   "kerf": 0,
+   "parts": [
+    {
+     "id": "R",
+     "width": 900,
+     "height": 300,
+     "qty": 1,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 1,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 1,
+   "placedArea": 270000,
+   "wastePercent": 43.2,
+   "cutCount": 2,
+   "cutLength": 1400,
+   "trimLength": 0,
+   "largestLeftover": 180000
+  }
+ },
+ {
+  "name": "larger-than-sheet",
+  "input": {
+   "sheet": {
+    "width": 500,
+    "height": 500,
+    "trim": 0
+   },
+   "kerf": 0,
+   "parts": [
+    {
+     "id": "ok",
+     "width": 100,
+     "height": 100,
+     "qty": 2,
+     "grain": "any"
+    },
+    {
+     "id": "toobig",
+     "width": 600,
+     "height": 600,
+     "qty": 1,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 1,
+   "unplaced": 1,
+   "truncated": 0,
+   "placedCount": 2,
+   "placedArea": 20000,
+   "wastePercent": 92,
+   "cutCount": 3,
+   "cutLength": 700,
+   "trimLength": 0,
+   "largestLeftover": 200000
+  }
+ },
+ {
+  "name": "trim-eats-sheet",
+  "input": {
+   "sheet": {
+    "width": 100,
+    "height": 100,
+    "trim": 60
+   },
+   "kerf": 0,
+   "parts": [
+    {
+     "id": "X",
+     "width": 10,
+     "height": 10,
+     "qty": 3,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 0,
+   "unplaced": 3,
+   "truncated": 0,
+   "placedCount": 0,
+   "placedArea": 0,
+   "wastePercent": 0,
+   "cutCount": 0,
+   "cutLength": 0,
+   "trimLength": 0,
+   "largestLeftover": 0
+  }
+ },
+ {
+  "name": "empty-parts",
+  "input": {
+   "sheet": {
+    "width": 1000,
+    "height": 1000,
+    "trim": 10
+   },
+   "kerf": 4,
+   "parts": []
+  },
+  "site": {
+   "sheetCount": 0,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 0,
+   "placedArea": 0,
+   "wastePercent": 0,
+   "cutCount": 0,
+   "cutLength": 0,
+   "trimLength": 0,
+   "largestLeftover": 0
+  }
+ },
+ {
+  "name": "deterministic",
+  "input": {
+   "sheet": {
+    "width": 1525,
+    "height": 1525,
+    "trim": 10
+   },
+   "kerf": 4,
+   "parts": [
+    {
+     "id": "A",
+     "width": 600,
+     "height": 400,
+     "qty": 3,
+     "grain": "any"
+    },
+    {
+     "id": "B",
+     "width": 380,
+     "height": 380,
+     "qty": 5,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 1,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 8,
+   "placedArea": 1442000,
+   "wastePercent": 36.3,
+   "cutCount": 11,
+   "cutLength": 8215,
+   "trimLength": 6100,
+   "largestLeftover": 280060
+  }
+ },
+ {
+  "name": "golden-order",
+  "input": {
+   "sheet": {
+    "width": 1525,
+    "height": 1525,
+    "trim": 10
+   },
+   "kerf": 4,
+   "parts": [
+    {
+     "id": "side-panel",
+     "width": 600,
+     "height": 400,
+     "qty": 6,
+     "grain": "any"
+    },
+    {
+     "id": "shelf",
+     "width": 760,
+     "height": 300,
+     "qty": 4,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 2,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 10,
+   "placedArea": 2352000,
+   "wastePercent": 48.1,
+   "cutCount": 13,
+   "cutLength": 11155,
+   "trimLength": 12200,
+   "largestLeftover": 1115205
+  }
+ },
+ {
+  "name": "chat-report-2500x1250",
+  "input": {
+   "sheet": {
+    "width": 2500,
+    "height": 1250,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "a",
+     "width": 1035,
+     "height": 430,
+     "qty": 1,
+     "grain": "fixed"
+    },
+    {
+     "id": "b",
+     "width": 1035,
+     "height": 350,
+     "qty": 2,
+     "grain": "fixed"
+    },
+    {
+     "id": "c",
+     "width": 1035,
+     "height": 750,
+     "qty": 1,
+     "grain": "fixed"
+    },
+    {
+     "id": "d",
+     "width": 390,
+     "height": 350,
+     "qty": 4,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 1,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 8,
+   "placedArea": 2491800,
+   "wastePercent": 18.3,
+   "cutCount": 13,
+   "cutLength": 9410.800000000001,
+   "trimLength": 7500,
+   "largestLeftover": 343167.4399999999
+  }
+ },
+ {
+  "name": "chat-report-2800x2070",
+  "input": {
+   "sheet": {
+    "width": 2800,
+    "height": 2070,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "a",
+     "width": 1035,
+     "height": 430,
+     "qty": 1,
+     "grain": "fixed"
+    },
+    {
+     "id": "b",
+     "width": 1035,
+     "height": 350,
+     "qty": 2,
+     "grain": "fixed"
+    },
+    {
+     "id": "c",
+     "width": 1035,
+     "height": 750,
+     "qty": 1,
+     "grain": "fixed"
+    },
+    {
+     "id": "d",
+     "width": 390,
+     "height": 350,
+     "qty": 4,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 1,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 8,
+   "placedArea": 2491800,
+   "wastePercent": 56.3,
+   "cutCount": 10,
+   "cutLength": 9800,
+   "trimLength": 9740,
+   "largestLeftover": 2764630
+  }
+ },
+ {
+  "name": "chat-report-1525x1525",
+  "input": {
+   "sheet": {
+    "width": 1525,
+    "height": 1525,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "a",
+     "width": 1035,
+     "height": 430,
+     "qty": 1,
+     "grain": "fixed"
+    },
+    {
+     "id": "b",
+     "width": 1035,
+     "height": 350,
+     "qty": 2,
+     "grain": "fixed"
+    },
+    {
+     "id": "c",
+     "width": 1035,
+     "height": 750,
+     "qty": 1,
+     "grain": "fixed"
+    },
+    {
+     "id": "d",
+     "width": 390,
+     "height": 350,
+     "qty": 4,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 2,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 8,
+   "placedArea": 2491800,
+   "wastePercent": 45,
+   "cutCount": 11,
+   "cutLength": 10215,
+   "trimLength": 12200,
+   "largestLeftover": 826550.9999999999
+  }
+ },
+ {
+  "name": "searched-0",
+  "input": {
+   "sheet": {
+    "width": 2800,
+    "height": 2070,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 244,
+     "height": 806,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p1",
+     "width": 154,
+     "height": 1048,
+     "qty": 4,
+     "grain": "fixed"
+    },
+    {
+     "id": "p2",
+     "width": 988,
+     "height": 437,
+     "qty": 3,
+     "grain": "fixed"
+    },
+    {
+     "id": "p3",
+     "width": 453,
+     "height": 1207,
+     "qty": 1,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 1,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 12,
+   "placedArea": 3274263,
+   "wastePercent": 42.5,
+   "cutCount": 18,
+   "cutLength": 21569.399999999998,
+   "trimLength": 9740,
+   "largestLeftover": 737582.3999999999
+  }
+ },
+ {
+  "name": "searched-1",
+  "input": {
+   "sheet": {
+    "width": 2500,
+    "height": 1250,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 1558,
+     "height": 405,
+     "qty": 4,
+     "grain": "fixed"
+    },
+    {
+     "id": "p1",
+     "width": 206,
+     "height": 530,
+     "qty": 2,
+     "grain": "fixed"
+    },
+    {
+     "id": "p2",
+     "width": 1014,
+     "height": 253,
+     "qty": 1,
+     "grain": "fixed"
+    },
+    {
+     "id": "p3",
+     "width": 444,
+     "height": 603,
+     "qty": 3,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 2,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 10,
+   "placedArea": 3802058,
+   "wastePercent": 37.7,
+   "cutCount": 16,
+   "cutLength": 15706,
+   "trimLength": 15000,
+   "largestLeftover": 1130124
+  }
+ },
+ {
+  "name": "searched-2",
+  "input": {
+   "sheet": {
+    "width": 1525,
+    "height": 1525,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 646,
+     "height": 832,
+     "qty": 2,
+     "grain": "any"
+    },
+    {
+     "id": "p1",
+     "width": 898,
+     "height": 468,
+     "qty": 4,
+     "grain": "fixed"
+    },
+    {
+     "id": "p2",
+     "width": 735,
+     "height": 767,
+     "qty": 2,
+     "grain": "any"
+    },
+    {
+     "id": "p3",
+     "width": 345,
+     "height": 727,
+     "qty": 3,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 3,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 11,
+   "placedArea": 4635935,
+   "wastePercent": 31.8,
+   "cutCount": 18,
+   "cutLength": 17858.8,
+   "trimLength": 18300,
+   "largestLeftover": 432690.8
+  }
+ },
+ {
+  "name": "searched-3",
+  "input": {
+   "sheet": {
+    "width": 2800,
+    "height": 2070,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 203,
+     "height": 993,
+     "qty": 3,
+     "grain": "any"
+    },
+    {
+     "id": "p1",
+     "width": 1677,
+     "height": 1123,
+     "qty": 2,
+     "grain": "any"
+    },
+    {
+     "id": "p2",
+     "width": 1228,
+     "height": 259,
+     "qty": 3,
+     "grain": "fixed"
+    },
+    {
+     "id": "p3",
+     "width": 1200,
+     "height": 420,
+     "qty": 3,
+     "grain": "fixed"
+    },
+    {
+     "id": "p4",
+     "width": 269,
+     "height": 1096,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p5",
+     "width": 286,
+     "height": 255,
+     "qty": 4,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 2,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 19,
+   "placedArea": 8308451,
+   "wastePercent": 27.1,
+   "cutCount": 36,
+   "cutLength": 30372.800000000003,
+   "trimLength": 19480,
+   "largestLeftover": 1839247.9999999998
+  }
+ },
+ {
+  "name": "searched-4",
+  "input": {
+   "sheet": {
+    "width": 2500,
+    "height": 1250,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 1386,
+     "height": 614,
+     "qty": 3,
+     "grain": "fixed"
+    },
+    {
+     "id": "p1",
+     "width": 694,
+     "height": 689,
+     "qty": 2,
+     "grain": "any"
+    },
+    {
+     "id": "p2",
+     "width": 1018,
+     "height": 662,
+     "qty": 1,
+     "grain": "fixed"
+    },
+    {
+     "id": "p3",
+     "width": 509,
+     "height": 678,
+     "qty": 2,
+     "grain": "fixed"
+    },
+    {
+     "id": "p4",
+     "width": 1256,
+     "height": 294,
+     "qty": 2,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 4,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 10,
+   "placedArea": 5611992,
+   "wastePercent": 54,
+   "cutCount": 18,
+   "cutLength": 20904.8,
+   "trimLength": 30000,
+   "largestLeftover": 1361024
+  }
+ },
+ {
+  "name": "searched-5",
+  "input": {
+   "sheet": {
+    "width": 1525,
+    "height": 1525,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 801,
+     "height": 534,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p1",
+     "width": 683,
+     "height": 992,
+     "qty": 1,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 2,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 5,
+   "placedArea": 2388472,
+   "wastePercent": 47.3,
+   "cutCount": 9,
+   "cutLength": 9436,
+   "trimLength": 12200,
+   "largestLeftover": 767249
+  }
+ },
+ {
+  "name": "searched-6",
+  "input": {
+   "sheet": {
+    "width": 2800,
+    "height": 2070,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 385,
+     "height": 583,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p1",
+     "width": 620,
+     "height": 1036,
+     "qty": 3,
+     "grain": "any"
+    },
+    {
+     "id": "p2",
+     "width": 941,
+     "height": 668,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p3",
+     "width": 1689,
+     "height": 1028,
+     "qty": 3,
+     "grain": "any"
+    },
+    {
+     "id": "p4",
+     "width": 415,
+     "height": 505,
+     "qty": 2,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 3,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 16,
+   "placedArea": 10967158,
+   "wastePercent": 35.9,
+   "cutCount": 29,
+   "cutLength": 32689.999999999996,
+   "trimLength": 29220,
+   "largestLeftover": 1827779.9999999998
+  }
+ },
+ {
+  "name": "searched-7",
+  "input": {
+   "sheet": {
+    "width": 2500,
+    "height": 1250,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 510,
+     "height": 544,
+     "qty": 1,
+     "grain": "fixed"
+    },
+    {
+     "id": "p1",
+     "width": 357,
+     "height": 310,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p2",
+     "width": 169,
+     "height": 805,
+     "qty": 2,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 1,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 7,
+   "placedArea": 992210,
+   "wastePercent": 67.5,
+   "cutCount": 10,
+   "cutLength": 9632,
+   "trimLength": 7500,
+   "largestLeftover": 1046064
+  }
+ },
+ {
+  "name": "searched-8",
+  "input": {
+   "sheet": {
+    "width": 1525,
+    "height": 1525,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 992,
+     "height": 844,
+     "qty": 1,
+     "grain": "any"
+    },
+    {
+     "id": "p1",
+     "width": 870,
+     "height": 850,
+     "qty": 2,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 3,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 3,
+   "placedArea": 2316248,
+   "wastePercent": 65.9,
+   "cutCount": 6,
+   "cutLength": 7247,
+   "trimLength": 18300,
+   "largestLeftover": 950858.9999999999
+  }
+ },
+ {
+  "name": "searched-9",
+  "input": {
+   "sheet": {
+    "width": 2800,
+    "height": 2070,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 450,
+     "height": 1236,
+     "qty": 3,
+     "grain": "fixed"
+    },
+    {
+     "id": "p1",
+     "width": 625,
+     "height": 493,
+     "qty": 4,
+     "grain": "fixed"
+    },
+    {
+     "id": "p2",
+     "width": 1578,
+     "height": 1140,
+     "qty": 3,
+     "grain": "any"
+    },
+    {
+     "id": "p3",
+     "width": 828,
+     "height": 1170,
+     "qty": 2,
+     "grain": "fixed"
+    },
+    {
+     "id": "p4",
+     "width": 781,
+     "height": 333,
+     "qty": 1,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 3,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 13,
+   "placedArea": 10495453,
+   "wastePercent": 38.6,
+   "cutCount": 23,
+   "cutLength": 30455.399999999998,
+   "trimLength": 29220,
+   "largestLeftover": 2254024
+  }
+ },
+ {
+  "name": "searched-10",
+  "input": {
+   "sheet": {
+    "width": 2500,
+    "height": 1250,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 1525,
+     "height": 622,
+     "qty": 4,
+     "grain": "fixed"
+    },
+    {
+     "id": "p1",
+     "width": 1512,
+     "height": 468,
+     "qty": 2,
+     "grain": "any"
+    },
+    {
+     "id": "p2",
+     "width": 171,
+     "height": 225,
+     "qty": 1,
+     "grain": "fixed"
+    },
+    {
+     "id": "p3",
+     "width": 774,
+     "height": 802,
+     "qty": 2,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 4,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 9,
+   "placedArea": 6489403,
+   "wastePercent": 46.8,
+   "cutCount": 18,
+   "cutLength": 20662.6,
+   "trimLength": 30000,
+   "largestLeftover": 1170714
+  }
+ },
+ {
+  "name": "searched-11",
+  "input": {
+   "sheet": {
+    "width": 1525,
+    "height": 1525,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 688,
+     "height": 305,
+     "qty": 1,
+     "grain": "any"
+    },
+    {
+     "id": "p1",
+     "width": 148,
+     "height": 456,
+     "qty": 1,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 1,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 2,
+   "placedArea": 277328,
+   "wastePercent": 87.8,
+   "cutCount": 4,
+   "cutLength": 3337,
+   "trimLength": 6100,
+   "largestLeftover": 1224769
+  }
+ },
+ {
+  "name": "searched-12",
+  "input": {
+   "sheet": {
+    "width": 2800,
+    "height": 2070,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 494,
+     "height": 383,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p1",
+     "width": 1241,
+     "height": 794,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p2",
+     "width": 1678,
+     "height": 338,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p3",
+     "width": 1522,
+     "height": 761,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p4",
+     "width": 711,
+     "height": 373,
+     "qty": 1,
+     "grain": "any"
+    },
+    {
+     "id": "p5",
+     "width": 1074,
+     "height": 265,
+     "qty": 2,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 3,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 19,
+   "placedArea": 12434271,
+   "wastePercent": 27.3,
+   "cutCount": 31,
+   "cutLength": 39293.600000000006,
+   "trimLength": 29220,
+   "largestLeftover": 1554724.8
+  }
+ },
+ {
+  "name": "searched-13",
+  "input": {
+   "sheet": {
+    "width": 2500,
+    "height": 1250,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 271,
+     "height": 592,
+     "qty": 1,
+     "grain": "any"
+    },
+    {
+     "id": "p1",
+     "width": 106,
+     "height": 736,
+     "qty": 1,
+     "grain": "fixed"
+    },
+    {
+     "id": "p2",
+     "width": 1390,
+     "height": 348,
+     "qty": 1,
+     "grain": "any"
+    },
+    {
+     "id": "p3",
+     "width": 935,
+     "height": 618,
+     "qty": 1,
+     "grain": "any"
+    },
+    {
+     "id": "p4",
+     "width": 970,
+     "height": 673,
+     "qty": 3,
+     "grain": "any"
+    },
+    {
+     "id": "p5",
+     "width": 1482,
+     "height": 231,
+     "qty": 2,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 2,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 9,
+   "placedArea": 3943112,
+   "wastePercent": 35.4,
+   "cutCount": 16,
+   "cutLength": 19572.8,
+   "trimLength": 15000,
+   "largestLeftover": 550920.2399999999
+  }
+ },
+ {
+  "name": "searched-14",
+  "input": {
+   "sheet": {
+    "width": 1525,
+    "height": 1525,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 185,
+     "height": 255,
+     "qty": 1,
+     "grain": "any"
+    },
+    {
+     "id": "p1",
+     "width": 574,
+     "height": 504,
+     "qty": 1,
+     "grain": "any"
+    },
+    {
+     "id": "p2",
+     "width": 769,
+     "height": 879,
+     "qty": 1,
+     "grain": "fixed"
+    },
+    {
+     "id": "p3",
+     "width": 734,
+     "height": 428,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p4",
+     "width": 136,
+     "height": 139,
+     "qty": 3,
+     "grain": "any"
+    },
+    {
+     "id": "p5",
+     "width": 179,
+     "height": 200,
+     "qty": 2,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 2,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 12,
+   "placedArea": 2397342,
+   "wastePercent": 47.1,
+   "cutCount": 22,
+   "cutLength": 12684.8,
+   "trimLength": 12200,
+   "largestLeftover": 1155539
+  }
+ },
+ {
+  "name": "searched-15",
+  "input": {
+   "sheet": {
+    "width": 2800,
+    "height": 2070,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 1607,
+     "height": 932,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p1",
+     "width": 1062,
+     "height": 634,
+     "qty": 1,
+     "grain": "fixed"
+    },
+    {
+     "id": "p2",
+     "width": 636,
+     "height": 120,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p3",
+     "width": 1269,
+     "height": 1207,
+     "qty": 2,
+     "grain": "fixed"
+    },
+    {
+     "id": "p4",
+     "width": 852,
+     "height": 757,
+     "qty": 3,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 3,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 14,
+   "placedArea": 11967742,
+   "wastePercent": 30,
+   "cutCount": 23,
+   "cutLength": 27893.8,
+   "trimLength": 29220,
+   "largestLeftover": 2398090
+  }
+ },
+ {
+  "name": "searched-16",
+  "input": {
+   "sheet": {
+    "width": 2500,
+    "height": 1250,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 213,
+     "height": 458,
+     "qty": 4,
+     "grain": "fixed"
+    },
+    {
+     "id": "p1",
+     "width": 1194,
+     "height": 554,
+     "qty": 3,
+     "grain": "fixed"
+    },
+    {
+     "id": "p2",
+     "width": 1220,
+     "height": 637,
+     "qty": 3,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 2,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 10,
+   "placedArea": 4706064,
+   "wastePercent": 22.9,
+   "cutCount": 15,
+   "cutLength": 16602,
+   "trimLength": 15000,
+   "largestLeftover": 739761.6
+  }
+ },
+ {
+  "name": "searched-17",
+  "input": {
+   "sheet": {
+    "width": 1525,
+    "height": 1525,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 422,
+     "height": 923,
+     "qty": 3,
+     "grain": "any"
+    },
+    {
+     "id": "p1",
+     "width": 402,
+     "height": 678,
+     "qty": 3,
+     "grain": "any"
+    },
+    {
+     "id": "p2",
+     "width": 174,
+     "height": 520,
+     "qty": 2,
+     "grain": "any"
+    },
+    {
+     "id": "p3",
+     "width": 763,
+     "height": 748,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p4",
+     "width": 708,
+     "height": 993,
+     "qty": 3,
+     "grain": "fixed"
+    },
+    {
+     "id": "p5",
+     "width": 300,
+     "height": 692,
+     "qty": 4,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 4,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 19,
+   "placedArea": 7389574,
+   "wastePercent": 18.4,
+   "cutCount": 35,
+   "cutLength": 29401.399999999998,
+   "trimLength": 24400,
+   "largestLeftover": 244253.59999999998
+  }
+ },
+ {
+  "name": "searched-18",
+  "input": {
+   "sheet": {
+    "width": 2800,
+    "height": 2070,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 491,
+     "height": 356,
+     "qty": 3,
+     "grain": "fixed"
+    },
+    {
+     "id": "p1",
+     "width": 485,
+     "height": 620,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p2",
+     "width": 1053,
+     "height": 1015,
+     "qty": 3,
+     "grain": "fixed"
+    },
+    {
+     "id": "p3",
+     "width": 1320,
+     "height": 403,
+     "qty": 4,
+     "grain": "fixed"
+    },
+    {
+     "id": "p4",
+     "width": 305,
+     "height": 668,
+     "qty": 4,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 2,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 18,
+   "placedArea": 7876373,
+   "wastePercent": 30.9,
+   "cutCount": 30,
+   "cutLength": 31677.399999999998,
+   "trimLength": 19480,
+   "largestLeftover": 1327232.88
+  }
+ },
+ {
+  "name": "searched-19",
+  "input": {
+   "sheet": {
+    "width": 2500,
+    "height": 1250,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 1466,
+     "height": 148,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p1",
+     "width": 564,
+     "height": 635,
+     "qty": 4,
+     "grain": "fixed"
+    },
+    {
+     "id": "p2",
+     "width": 1265,
+     "height": 782,
+     "qty": 3,
+     "grain": "any"
+    },
+    {
+     "id": "p3",
+     "width": 212,
+     "height": 360,
+     "qty": 1,
+     "grain": "any"
+    },
+    {
+     "id": "p4",
+     "width": 501,
+     "height": 400,
+     "qty": 4,
+     "grain": "fixed"
+    },
+    {
+     "id": "p5",
+     "width": 1135,
+     "height": 623,
+     "qty": 1,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 3,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 17,
+   "placedArea": 6853147,
+   "wastePercent": 25.1,
+   "cutCount": 28,
+   "cutLength": 29881.799999999996,
+   "trimLength": 22500,
+   "largestLeftover": 815328.0000000001
+  }
+ },
+ {
+  "name": "searched-20",
+  "input": {
+   "sheet": {
+    "width": 1525,
+    "height": 1525,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 467,
+     "height": 432,
+     "qty": 3,
+     "grain": "any"
+    },
+    {
+     "id": "p1",
+     "width": 994,
+     "height": 953,
+     "qty": 1,
+     "grain": "fixed"
+    },
+    {
+     "id": "p2",
+     "width": 699,
+     "height": 938,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p3",
+     "width": 679,
+     "height": 312,
+     "qty": 1,
+     "grain": "fixed"
+    },
+    {
+     "id": "p4",
+     "width": 399,
+     "height": 786,
+     "qty": 3,
+     "grain": "fixed"
+    },
+    {
+     "id": "p5",
+     "width": 754,
+     "height": 781,
+     "qty": 2,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 5,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 14,
+   "placedArea": 6505600,
+   "wastePercent": 42.6,
+   "cutCount": 26,
+   "cutLength": 24648.8,
+   "trimLength": 30500,
+   "largestLeftover": 1077279
+  }
+ },
+ {
+  "name": "searched-21",
+  "input": {
+   "sheet": {
+    "width": 2800,
+    "height": 2070,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 1725,
+     "height": 485,
+     "qty": 2,
+     "grain": "fixed"
+    },
+    {
+     "id": "p1",
+     "width": 1197,
+     "height": 895,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p2",
+     "width": 749,
+     "height": 1252,
+     "qty": 3,
+     "grain": "any"
+    },
+    {
+     "id": "p3",
+     "width": 705,
+     "height": 1127,
+     "qty": 1,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 3,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 10,
+   "placedArea": 9566289,
+   "wastePercent": 44,
+   "cutCount": 16,
+   "cutLength": 26059,
+   "trimLength": 29220,
+   "largestLeftover": 2557044
+  }
+ },
+ {
+  "name": "searched-22",
+  "input": {
+   "sheet": {
+    "width": 2500,
+    "height": 1250,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 570,
+     "height": 233,
+     "qty": 3,
+     "grain": "fixed"
+    },
+    {
+     "id": "p1",
+     "width": 1148,
+     "height": 631,
+     "qty": 3,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 2,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 6,
+   "placedArea": 2571594,
+   "wastePercent": 57.8,
+   "cutCount": 10,
+   "cutLength": 9825,
+   "trimLength": 15000,
+   "largestLeftover": 1477584
+  }
+ },
+ {
+  "name": "searched-23",
+  "input": {
+   "sheet": {
+    "width": 1525,
+    "height": 1525,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 406,
+     "height": 105,
+     "qty": 1,
+     "grain": "fixed"
+    },
+    {
+     "id": "p1",
+     "width": 604,
+     "height": 405,
+     "qty": 1,
+     "grain": "any"
+    },
+    {
+     "id": "p2",
+     "width": 812,
+     "height": 309,
+     "qty": 2,
+     "grain": "fixed"
+    },
+    {
+     "id": "p3",
+     "width": 333,
+     "height": 386,
+     "qty": 1,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 1,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 5,
+   "placedArea": 917604,
+   "wastePercent": 59.5,
+   "cutCount": 9,
+   "cutLength": 7514.6,
+   "trimLength": 6100,
+   "largestLeftover": 567100.7999999999
+  }
+ },
+ {
+  "name": "searched-24",
+  "input": {
+   "sheet": {
+    "width": 2800,
+    "height": 2070,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 530,
+     "height": 1036,
+     "qty": 1,
+     "grain": "any"
+    },
+    {
+     "id": "p1",
+     "width": 782,
+     "height": 970,
+     "qty": 3,
+     "grain": "any"
+    },
+    {
+     "id": "p2",
+     "width": 502,
+     "height": 461,
+     "qty": 3,
+     "grain": "any"
+    },
+    {
+     "id": "p3",
+     "width": 1317,
+     "height": 645,
+     "qty": 1,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 1,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 8,
+   "placedArea": 4368431,
+   "wastePercent": 23.3,
+   "cutCount": 14,
+   "cutLength": 15334.8,
+   "trimLength": 9740,
+   "largestLeftover": 564466.2
+  }
+ },
+ {
+  "name": "searched-25",
+  "input": {
+   "sheet": {
+    "width": 2500,
+    "height": 1250,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 388,
+     "height": 149,
+     "qty": 4,
+     "grain": "fixed"
+    },
+    {
+     "id": "p1",
+     "width": 673,
+     "height": 754,
+     "qty": 1,
+     "grain": "any"
+    },
+    {
+     "id": "p2",
+     "width": 1492,
+     "height": 694,
+     "qty": 2,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 2,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 7,
+   "placedArea": 2809586,
+   "wastePercent": 53.9,
+   "cutCount": 12,
+   "cutLength": 10624.8,
+   "trimLength": 15000,
+   "largestLeftover": 1211304
+  }
+ },
+ {
+  "name": "searched-26",
+  "input": {
+   "sheet": {
+    "width": 1525,
+    "height": 1525,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 453,
+     "height": 603,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p1",
+     "width": 275,
+     "height": 154,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p2",
+     "width": 153,
+     "height": 850,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p3",
+     "width": 724,
+     "height": 543,
+     "qty": 3,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 2,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 15,
+   "placedArea": 2961632,
+   "wastePercent": 34.6,
+   "cutCount": 22,
+   "cutLength": 16671,
+   "trimLength": 12200,
+   "largestLeftover": 748169.9999999999
+  }
+ },
+ {
+  "name": "searched-27",
+  "input": {
+   "sheet": {
+    "width": 2800,
+    "height": 2070,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 637,
+     "height": 878,
+     "qty": 2,
+     "grain": "fixed"
+    },
+    {
+     "id": "p1",
+     "width": 1127,
+     "height": 998,
+     "qty": 2,
+     "grain": "fixed"
+    },
+    {
+     "id": "p2",
+     "width": 499,
+     "height": 1044,
+     "qty": 1,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 1,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 5,
+   "placedArea": 3889020,
+   "wastePercent": 31.8,
+   "cutCount": 8,
+   "cutLength": 11234,
+   "trimLength": 9740,
+   "largestLeftover": 518560.79999999993
+  }
+ },
+ {
+  "name": "searched-28",
+  "input": {
+   "sheet": {
+    "width": 2500,
+    "height": 1250,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 603,
+     "height": 121,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p1",
+     "width": 525,
+     "height": 826,
+     "qty": 4,
+     "grain": "fixed"
+    },
+    {
+     "id": "p2",
+     "width": 1007,
+     "height": 399,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p3",
+     "width": 924,
+     "height": 727,
+     "qty": 3,
+     "grain": "fixed"
+    },
+    {
+     "id": "p4",
+     "width": 704,
+     "height": 680,
+     "qty": 3,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 4,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 18,
+   "placedArea": 7085028,
+   "wastePercent": 41.9,
+   "cutCount": 30,
+   "cutLength": 30240.399999999998,
+   "trimLength": 30000,
+   "largestLeftover": 1356064
+  }
+ },
+ {
+  "name": "searched-29",
+  "input": {
+   "sheet": {
+    "width": 1525,
+    "height": 1525,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 599,
+     "height": 660,
+     "qty": 2,
+     "grain": "any"
+    },
+    {
+     "id": "p1",
+     "width": 926,
+     "height": 620,
+     "qty": 4,
+     "grain": "fixed"
+    },
+    {
+     "id": "p2",
+     "width": 195,
+     "height": 848,
+     "qty": 3,
+     "grain": "fixed"
+    },
+    {
+     "id": "p3",
+     "width": 716,
+     "height": 335,
+     "qty": 1,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 3,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 10,
+   "placedArea": 3823100,
+   "wastePercent": 43.7,
+   "cutCount": 16,
+   "cutLength": 15350.8,
+   "trimLength": 18300,
+   "largestLeftover": 1266909
+  }
+ },
+ {
+  "name": "searched-30",
+  "input": {
+   "sheet": {
+    "width": 2800,
+    "height": 2070,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 287,
+     "height": 382,
+     "qty": 1,
+     "grain": "any"
+    },
+    {
+     "id": "p1",
+     "width": 321,
+     "height": 564,
+     "qty": 1,
+     "grain": "any"
+    },
+    {
+     "id": "p2",
+     "width": 1743,
+     "height": 529,
+     "qty": 4,
+     "grain": "fixed"
+    },
+    {
+     "id": "p3",
+     "width": 1057,
+     "height": 577,
+     "qty": 1,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 2,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 7,
+   "placedArea": 4588755,
+   "wastePercent": 59.7,
+   "cutCount": 12,
+   "cutLength": 15799,
+   "trimLength": 19480,
+   "largestLeftover": 2645525.4
+  }
+ },
+ {
+  "name": "searched-31",
+  "input": {
+   "sheet": {
+    "width": 2500,
+    "height": 1250,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 732,
+     "height": 566,
+     "qty": 3,
+     "grain": "any"
+    },
+    {
+     "id": "p1",
+     "width": 682,
+     "height": 233,
+     "qty": 1,
+     "grain": "fixed"
+    },
+    {
+     "id": "p2",
+     "width": 1068,
+     "height": 395,
+     "qty": 1,
+     "grain": "any"
+    },
+    {
+     "id": "p3",
+     "width": 959,
+     "height": 160,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p4",
+     "width": 902,
+     "height": 625,
+     "qty": 1,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 2,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 10,
+   "placedArea": 3001212,
+   "wastePercent": 50.8,
+   "cutCount": 16,
+   "cutLength": 15632.8,
+   "trimLength": 15000,
+   "largestLeftover": 2207604
+  }
+ },
+ {
+  "name": "searched-32",
+  "input": {
+   "sheet": {
+    "width": 1525,
+    "height": 1525,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 118,
+     "height": 152,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p1",
+     "width": 564,
+     "height": 732,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p2",
+     "width": 189,
+     "height": 985,
+     "qty": 1,
+     "grain": "fixed"
+    },
+    {
+     "id": "p3",
+     "width": 421,
+     "height": 873,
+     "qty": 3,
+     "grain": "fixed"
+    },
+    {
+     "id": "p4",
+     "width": 940,
+     "height": 614,
+     "qty": 2,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 3,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 14,
+   "placedArea": 4166220,
+   "wastePercent": 38.7,
+   "cutCount": 22,
+   "cutLength": 19387,
+   "trimLength": 18300,
+   "largestLeftover": 777783.9999999999
+  }
+ },
+ {
+  "name": "searched-33",
+  "input": {
+   "sheet": {
+    "width": 2800,
+    "height": 2070,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 1491,
+     "height": 718,
+     "qty": 3,
+     "grain": "any"
+    },
+    {
+     "id": "p1",
+     "width": 228,
+     "height": 149,
+     "qty": 1,
+     "grain": "any"
+    },
+    {
+     "id": "p2",
+     "width": 673,
+     "height": 675,
+     "qty": 1,
+     "grain": "fixed"
+    },
+    {
+     "id": "p3",
+     "width": 1040,
+     "height": 350,
+     "qty": 2,
+     "grain": "any"
+    },
+    {
+     "id": "p4",
+     "width": 1325,
+     "height": 112,
+     "qty": 1,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 2,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 8,
+   "placedArea": 4576261,
+   "wastePercent": 59.9,
+   "cutCount": 15,
+   "cutLength": 17153.4,
+   "trimLength": 19480,
+   "largestLeftover": 3813604
+  }
+ },
+ {
+  "name": "searched-34",
+  "input": {
+   "sheet": {
+    "width": 2500,
+    "height": 1250,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 1571,
+     "height": 569,
+     "qty": 3,
+     "grain": "any"
+    },
+    {
+     "id": "p1",
+     "width": 536,
+     "height": 626,
+     "qty": 4,
+     "grain": "fixed"
+    },
+    {
+     "id": "p2",
+     "width": 1399,
+     "height": 679,
+     "qty": 3,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 5,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 10,
+   "placedArea": 6873604,
+   "wastePercent": 54.9,
+   "cutCount": 18,
+   "cutLength": 21415,
+   "trimLength": 37500,
+   "largestLeftover": 1325694
+  }
+ },
+ {
+  "name": "searched-35",
+  "input": {
+   "sheet": {
+    "width": 1525,
+    "height": 1525,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 834,
+     "height": 982,
+     "qty": 3,
+     "grain": "fixed"
+    },
+    {
+     "id": "p1",
+     "width": 994,
+     "height": 435,
+     "qty": 1,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 3,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 4,
+   "placedArea": 2889354,
+   "wastePercent": 57.5,
+   "cutCount": 8,
+   "cutLength": 9401,
+   "trimLength": 18300,
+   "largestLeftover": 782298.9999999999
+  }
+ },
+ {
+  "name": "searched-36",
+  "input": {
+   "sheet": {
+    "width": 2800,
+    "height": 2070,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 1354,
+     "height": 1144,
+     "qty": 1,
+     "grain": "any"
+    },
+    {
+     "id": "p1",
+     "width": 1364,
+     "height": 1022,
+     "qty": 1,
+     "grain": "fixed"
+    },
+    {
+     "id": "p2",
+     "width": 314,
+     "height": 805,
+     "qty": 1,
+     "grain": "fixed"
+    },
+    {
+     "id": "p3",
+     "width": 1724,
+     "height": 459,
+     "qty": 4,
+     "grain": "fixed"
+    },
+    {
+     "id": "p4",
+     "width": 806,
+     "height": 406,
+     "qty": 2,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 2,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 9,
+   "placedArea": 7015490,
+   "wastePercent": 38.4,
+   "cutCount": 15,
+   "cutLength": 20674.6,
+   "trimLength": 19480,
+   "largestLeftover": 2158240
+  }
+ },
+ {
+  "name": "searched-37",
+  "input": {
+   "sheet": {
+    "width": 2500,
+    "height": 1250,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 287,
+     "height": 430,
+     "qty": 1,
+     "grain": "any"
+    },
+    {
+     "id": "p1",
+     "width": 466,
+     "height": 217,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p2",
+     "width": 949,
+     "height": 332,
+     "qty": 2,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 1,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 7,
+   "placedArea": 1158034,
+   "wastePercent": 62,
+   "cutCount": 11,
+   "cutLength": 8031,
+   "trimLength": 7500,
+   "largestLeftover": 1302078
+  }
+ },
+ {
+  "name": "searched-38",
+  "input": {
+   "sheet": {
+    "width": 1525,
+    "height": 1525,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 401,
+     "height": 199,
+     "qty": 1,
+     "grain": "any"
+    },
+    {
+     "id": "p1",
+     "width": 385,
+     "height": 341,
+     "qty": 4,
+     "grain": "fixed"
+    },
+    {
+     "id": "p2",
+     "width": 232,
+     "height": 981,
+     "qty": 2,
+     "grain": "fixed"
+    },
+    {
+     "id": "p3",
+     "width": 445,
+     "height": 739,
+     "qty": 3,
+     "grain": "fixed"
+    },
+    {
+     "id": "p4",
+     "width": 654,
+     "height": 967,
+     "qty": 2,
+     "grain": "fixed"
+    },
+    {
+     "id": "p5",
+     "width": 196,
+     "height": 238,
+     "qty": 3,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 2,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 15,
+   "placedArea": 3451468,
+   "wastePercent": 23.8,
+   "cutCount": 29,
+   "cutLength": 17286.8,
+   "trimLength": 12200,
+   "largestLeftover": 245794.07999999996
+  }
+ },
+ {
+  "name": "searched-39",
+  "input": {
+   "sheet": {
+    "width": 2800,
+    "height": 2070,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 115,
+     "height": 664,
+     "qty": 4,
+     "grain": "fixed"
+    },
+    {
+     "id": "p1",
+     "width": 1528,
+     "height": 399,
+     "qty": 3,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 1,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 7,
+   "placedArea": 2134456,
+   "wastePercent": 62.5,
+   "cutCount": 9,
+   "cutLength": 10818,
+   "trimLength": 9740,
+   "largestLeftover": 2560040
+  }
+ },
+ {
+  "name": "searched-40",
+  "input": {
+   "sheet": {
+    "width": 2500,
+    "height": 1250,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 1236,
+     "height": 477,
+     "qty": 2,
+     "grain": "fixed"
+    },
+    {
+     "id": "p1",
+     "width": 601,
+     "height": 405,
+     "qty": 1,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 1,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 3,
+   "placedArea": 1422549,
+   "wastePercent": 53.4,
+   "cutCount": 5,
+   "cutLength": 5533,
+   "trimLength": 7500,
+   "largestLeftover": 783017.9999999999
+  }
+ },
+ {
+  "name": "searched-41",
+  "input": {
+   "sheet": {
+    "width": 1525,
+    "height": 1525,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 898,
+     "height": 374,
+     "qty": 2,
+     "grain": "any"
+    },
+    {
+     "id": "p1",
+     "width": 364,
+     "height": 582,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p2",
+     "width": 806,
+     "height": 689,
+     "qty": 1,
+     "grain": "any"
+    },
+    {
+     "id": "p3",
+     "width": 671,
+     "height": 913,
+     "qty": 4,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 3,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 11,
+   "placedArea": 4524922,
+   "wastePercent": 33.4,
+   "cutCount": 19,
+   "cutLength": 16636.6,
+   "trimLength": 18300,
+   "largestLeftover": 1047178.9999999999
+  }
+ },
+ {
+  "name": "searched-42",
+  "input": {
+   "sheet": {
+    "width": 2800,
+    "height": 2070,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 446,
+     "height": 792,
+     "qty": 3,
+     "grain": "fixed"
+    },
+    {
+     "id": "p1",
+     "width": 226,
+     "height": 803,
+     "qty": 1,
+     "grain": "any"
+    },
+    {
+     "id": "p2",
+     "width": 1487,
+     "height": 286,
+     "qty": 1,
+     "grain": "fixed"
+    },
+    {
+     "id": "p3",
+     "width": 1111,
+     "height": 986,
+     "qty": 1,
+     "grain": "fixed"
+    },
+    {
+     "id": "p4",
+     "width": 889,
+     "height": 696,
+     "qty": 3,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 1,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 9,
+   "placedArea": 4618134,
+   "wastePercent": 19,
+   "cutCount": 14,
+   "cutLength": 17981.4,
+   "trimLength": 9740,
+   "largestLeftover": 368882.8
+  }
+ },
+ {
+  "name": "searched-43",
+  "input": {
+   "sheet": {
+    "width": 2500,
+    "height": 1250,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 895,
+     "height": 565,
+     "qty": 3,
+     "grain": "any"
+    },
+    {
+     "id": "p1",
+     "width": 1514,
+     "height": 591,
+     "qty": 2,
+     "grain": "any"
+    },
+    {
+     "id": "p2",
+     "width": 622,
+     "height": 326,
+     "qty": 1,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 2,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 6,
+   "placedArea": 3509345,
+   "wastePercent": 42.5,
+   "cutCount": 10,
+   "cutLength": 12230.8,
+   "trimLength": 15000,
+   "largestLeftover": 1641264
+  }
+ },
+ {
+  "name": "searched-44",
+  "input": {
+   "sheet": {
+    "width": 1525,
+    "height": 1525,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 718,
+     "height": 668,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p1",
+     "width": 581,
+     "height": 655,
+     "qty": 4,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 2,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 8,
+   "placedArea": 3440716,
+   "wastePercent": 24,
+   "cutCount": 12,
+   "cutLength": 11512,
+   "trimLength": 12200,
+   "largestLeftover": 283842.99999999994
+  }
+ },
+ {
+  "name": "searched-45",
+  "input": {
+   "sheet": {
+    "width": 2800,
+    "height": 2070,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 804,
+     "height": 634,
+     "qty": 2,
+     "grain": "fixed"
+    },
+    {
+     "id": "p1",
+     "width": 522,
+     "height": 1053,
+     "qty": 2,
+     "grain": "fixed"
+    },
+    {
+     "id": "p2",
+     "width": 373,
+     "height": 229,
+     "qty": 3,
+     "grain": "fixed"
+    },
+    {
+     "id": "p3",
+     "width": 313,
+     "height": 706,
+     "qty": 4,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 1,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 11,
+   "placedArea": 3258967,
+   "wastePercent": 42.8,
+   "cutCount": 16,
+   "cutLength": 17898.2,
+   "trimLength": 9740,
+   "largestLeftover": 1516205.6000000003
+  }
+ },
+ {
+  "name": "searched-46",
+  "input": {
+   "sheet": {
+    "width": 2500,
+    "height": 1250,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 334,
+     "height": 805,
+     "qty": 3,
+     "grain": "fixed"
+    },
+    {
+     "id": "p1",
+     "width": 1458,
+     "height": 589,
+     "qty": 3,
+     "grain": "fixed"
+    },
+    {
+     "id": "p2",
+     "width": 1308,
+     "height": 763,
+     "qty": 1,
+     "grain": "fixed"
+    },
+    {
+     "id": "p3",
+     "width": 131,
+     "height": 528,
+     "qty": 4,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 3,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 11,
+   "placedArea": 4657572,
+   "wastePercent": 49.1,
+   "cutCount": 17,
+   "cutLength": 17213.399999999998,
+   "trimLength": 22500,
+   "largestLeftover": 1253124
+  }
+ },
+ {
+  "name": "searched-47",
+  "input": {
+   "sheet": {
+    "width": 1525,
+    "height": 1525,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 603,
+     "height": 419,
+     "qty": 2,
+     "grain": "fixed"
+    },
+    {
+     "id": "p1",
+     "width": 166,
+     "height": 272,
+     "qty": 2,
+     "grain": "any"
+    },
+    {
+     "id": "p2",
+     "width": 347,
+     "height": 772,
+     "qty": 2,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 1,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 6,
+   "placedArea": 1131386,
+   "wastePercent": 50,
+   "cutCount": 10,
+   "cutLength": 7452,
+   "trimLength": 6100,
+   "largestLeftover": 462937.99999999994
+  }
+ },
+ {
+  "name": "searched-48",
+  "input": {
+   "sheet": {
+    "width": 2800,
+    "height": 2070,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 659,
+     "height": 518,
+     "qty": 3,
+     "grain": "fixed"
+    },
+    {
+     "id": "p1",
+     "width": 472,
+     "height": 1198,
+     "qty": 4,
+     "grain": "fixed"
+    },
+    {
+     "id": "p2",
+     "width": 1288,
+     "height": 627,
+     "qty": 1,
+     "grain": "any"
+    },
+    {
+     "id": "p3",
+     "width": 813,
+     "height": 289,
+     "qty": 1,
+     "grain": "any"
+    },
+    {
+     "id": "p4",
+     "width": 351,
+     "height": 1075,
+     "qty": 1,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 2,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 10,
+   "placedArea": 4705768,
+   "wastePercent": 58.7,
+   "cutCount": 17,
+   "cutLength": 19830,
+   "trimLength": 19480,
+   "largestLeftover": 4250064
+  }
+ },
+ {
+  "name": "searched-49",
+  "input": {
+   "sheet": {
+    "width": 2500,
+    "height": 1250,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 113,
+     "height": 369,
+     "qty": 2,
+     "grain": "fixed"
+    },
+    {
+     "id": "p1",
+     "width": 656,
+     "height": 450,
+     "qty": 3,
+     "grain": "any"
+    },
+    {
+     "id": "p2",
+     "width": 824,
+     "height": 382,
+     "qty": 1,
+     "grain": "fixed"
+    },
+    {
+     "id": "p3",
+     "width": 661,
+     "height": 294,
+     "qty": 1,
+     "grain": "fixed"
+    },
+    {
+     "id": "p4",
+     "width": 1074,
+     "height": 188,
+     "qty": 3,
+     "grain": "fixed"
+    },
+    {
+     "id": "p5",
+     "width": 860,
+     "height": 677,
+     "qty": 3,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 2,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 13,
+   "placedArea": 3830492,
+   "wastePercent": 37.2,
+   "cutCount": 23,
+   "cutLength": 22053,
+   "trimLength": 15000,
+   "largestLeftover": 872242.2000000001
+  }
+ },
+ {
+  "name": "searched-50",
+  "input": {
+   "sheet": {
+    "width": 1525,
+    "height": 1525,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 185,
+     "height": 876,
+     "qty": 1,
+     "grain": "any"
+    },
+    {
+     "id": "p1",
+     "width": 399,
+     "height": 213,
+     "qty": 2,
+     "grain": "any"
+    },
+    {
+     "id": "p2",
+     "width": 292,
+     "height": 415,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p3",
+     "width": 799,
+     "height": 545,
+     "qty": 3,
+     "grain": "fixed"
+    },
+    {
+     "id": "p4",
+     "width": 503,
+     "height": 637,
+     "qty": 1,
+     "grain": "fixed"
+    },
+    {
+     "id": "p5",
+     "width": 760,
+     "height": 144,
+     "qty": 2,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 2,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 13,
+   "placedArea": 2662410,
+   "wastePercent": 41.2,
+   "cutCount": 24,
+   "cutLength": 16472.2,
+   "trimLength": 12200,
+   "largestLeftover": 1057714
+  }
+ },
+ {
+  "name": "searched-51",
+  "input": {
+   "sheet": {
+    "width": 2800,
+    "height": 2070,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 1253,
+     "height": 724,
+     "qty": 2,
+     "grain": "any"
+    },
+    {
+     "id": "p1",
+     "width": 707,
+     "height": 208,
+     "qty": 2,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 1,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 4,
+   "placedArea": 2108456,
+   "wastePercent": 63,
+   "cutCount": 6,
+   "cutLength": 6565.6,
+   "trimLength": 9740,
+   "largestLeftover": 3123790
+  }
+ },
+ {
+  "name": "searched-52",
+  "input": {
+   "sheet": {
+    "width": 2500,
+    "height": 1250,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 933,
+     "height": 196,
+     "qty": 4,
+     "grain": "fixed"
+    },
+    {
+     "id": "p1",
+     "width": 715,
+     "height": 208,
+     "qty": 1,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 1,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 5,
+   "placedArea": 880192,
+   "wastePercent": 71.1,
+   "cutCount": 7,
+   "cutLength": 6110.2,
+   "trimLength": 7500,
+   "largestLeftover": 1898874
+  }
+ },
+ {
+  "name": "searched-53",
+  "input": {
+   "sheet": {
+    "width": 1525,
+    "height": 1525,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 409,
+     "height": 303,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p1",
+     "width": 571,
+     "height": 765,
+     "qty": 3,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 2,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 7,
+   "placedArea": 1806153,
+   "wastePercent": 60.1,
+   "cutCount": 13,
+   "cutLength": 9947,
+   "trimLength": 12200,
+   "largestLeftover": 1644664
+  }
+ },
+ {
+  "name": "searched-54",
+  "input": {
+   "sheet": {
+    "width": 2800,
+    "height": 2070,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 1626,
+     "height": 130,
+     "qty": 1,
+     "grain": "any"
+    },
+    {
+     "id": "p1",
+     "width": 953,
+     "height": 164,
+     "qty": 2,
+     "grain": "any"
+    },
+    {
+     "id": "p2",
+     "width": 372,
+     "height": 511,
+     "qty": 2,
+     "grain": "fixed"
+    },
+    {
+     "id": "p3",
+     "width": 364,
+     "height": 891,
+     "qty": 2,
+     "grain": "fixed"
+    },
+    {
+     "id": "p4",
+     "width": 180,
+     "height": 468,
+     "qty": 1,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 1,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 8,
+   "placedArea": 1637036,
+   "wastePercent": 71.3,
+   "cutCount": 15,
+   "cutLength": 14495.6,
+   "trimLength": 9740,
+   "largestLeftover": 3213124
+  }
+ },
+ {
+  "name": "searched-55",
+  "input": {
+   "sheet": {
+    "width": 2500,
+    "height": 1250,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 1067,
+     "height": 794,
+     "qty": 3,
+     "grain": "any"
+    },
+    {
+     "id": "p1",
+     "width": 327,
+     "height": 540,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p2",
+     "width": 663,
+     "height": 724,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p3",
+     "width": 1449,
+     "height": 184,
+     "qty": 3,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 3,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 14,
+   "placedArea": 5967810,
+   "wastePercent": 34.8,
+   "cutCount": 24,
+   "cutLength": 24858.599999999995,
+   "trimLength": 22500,
+   "largestLeftover": 1246944
+  }
+ },
+ {
+  "name": "searched-56",
+  "input": {
+   "sheet": {
+    "width": 1525,
+    "height": 1525,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 850,
+     "height": 471,
+     "qty": 1,
+     "grain": "fixed"
+    },
+    {
+     "id": "p1",
+     "width": 489,
+     "height": 858,
+     "qty": 3,
+     "grain": "fixed"
+    },
+    {
+     "id": "p2",
+     "width": 527,
+     "height": 582,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p3",
+     "width": 733,
+     "height": 218,
+     "qty": 2,
+     "grain": "fixed"
+    },
+    {
+     "id": "p4",
+     "width": 297,
+     "height": 118,
+     "qty": 4,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 2,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 14,
+   "placedArea": 3345664,
+   "wastePercent": 26.1,
+   "cutCount": 20,
+   "cutLength": 15311,
+   "trimLength": 12200,
+   "largestLeftover": 306997.8
+  }
+ },
+ {
+  "name": "searched-57",
+  "input": {
+   "sheet": {
+    "width": 2800,
+    "height": 2070,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 1562,
+     "height": 249,
+     "qty": 3,
+     "grain": "fixed"
+    },
+    {
+     "id": "p1",
+     "width": 1007,
+     "height": 534,
+     "qty": 4,
+     "grain": "fixed"
+    },
+    {
+     "id": "p2",
+     "width": 1688,
+     "height": 733,
+     "qty": 2,
+     "grain": "fixed"
+    },
+    {
+     "id": "p3",
+     "width": 1633,
+     "height": 611,
+     "qty": 2,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 2,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 11,
+   "placedArea": 7787900,
+   "wastePercent": 31.7,
+   "cutCount": 18,
+   "cutLength": 25791.8,
+   "trimLength": 19480,
+   "largestLeftover": 982429.2
+  }
+ },
+ {
+  "name": "searched-58",
+  "input": {
+   "sheet": {
+    "width": 2500,
+    "height": 1250,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 1390,
+     "height": 546,
+     "qty": 4,
+     "grain": "fixed"
+    },
+    {
+     "id": "p1",
+     "width": 940,
+     "height": 647,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p2",
+     "width": 914,
+     "height": 752,
+     "qty": 3,
+     "grain": "fixed"
+    },
+    {
+     "id": "p3",
+     "width": 1528,
+     "height": 538,
+     "qty": 3,
+     "grain": "fixed"
+    },
+    {
+     "id": "p4",
+     "width": 325,
+     "height": 623,
+     "qty": 3,
+     "grain": "any"
+    },
+    {
+     "id": "p5",
+     "width": 1136,
+     "height": 661,
+     "qty": 2,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 6,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 19,
+   "placedArea": 12105873,
+   "wastePercent": 33.9,
+   "cutCount": 35,
+   "cutLength": 38784.799999999996,
+   "trimLength": 45000,
+   "largestLeftover": 1437904
+  }
+ },
+ {
+  "name": "searched-59",
+  "input": {
+   "sheet": {
+    "width": 1525,
+    "height": 1525,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "p0",
+     "width": 177,
+     "height": 710,
+     "qty": 2,
+     "grain": "fixed"
+    },
+    {
+     "id": "p1",
+     "width": 145,
+     "height": 498,
+     "qty": 4,
+     "grain": "any"
+    },
+    {
+     "id": "p2",
+     "width": 897,
+     "height": 345,
+     "qty": 1,
+     "grain": "fixed"
+    },
+    {
+     "id": "p3",
+     "width": 358,
+     "height": 903,
+     "qty": 3,
+     "grain": "fixed"
+    },
+    {
+     "id": "p4",
+     "width": 896,
+     "height": 511,
+     "qty": 4,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 3,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 14,
+   "placedArea": 3650891,
+   "wastePercent": 46.3,
+   "cutCount": 24,
+   "cutLength": 18565.399999999998,
+   "trimLength": 18300,
+   "largestLeftover": 1032851.3999999999
+  }
+ },
+ {
+  "name": "invalid-dimensions",
+  "input": {
+   "sheet": {
+    "width": 1000,
+    "height": 1000,
+    "trim": 0
+   },
+   "kerf": 0,
+   "parts": [
+    {
+     "id": "zero",
+     "width": 0,
+     "height": 100,
+     "qty": 1,
+     "grain": "any"
+    },
+    {
+     "id": "negative",
+     "width": -5,
+     "height": 100,
+     "qty": 1,
+     "grain": "any"
+    },
+    {
+     "id": "ok",
+     "width": 100,
+     "height": 100,
+     "qty": 1,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 1,
+   "unplaced": 2,
+   "truncated": 0,
+   "placedCount": 1,
+   "placedArea": 10000,
+   "wastePercent": 99,
+   "cutCount": 2,
+   "cutLength": 1100,
+   "trimLength": 0,
+   "largestLeftover": 900000
+  }
+ },
+ {
+  "name": "offcuts-mixed",
+  "input": {
+   "sheet": {
+    "width": 1525,
+    "height": 1525,
+    "trim": 10
+   },
+   "kerf": 4,
+   "parts": [
+    {
+     "id": "A",
+     "width": 600,
+     "height": 400,
+     "qty": 3,
+     "grain": "any"
+    },
+    {
+     "id": "B",
+     "width": 380,
+     "height": 380,
+     "qty": 5,
+     "grain": "any"
+    },
+    {
+     "id": "C",
+     "width": 1200,
+     "height": 200,
+     "qty": 2,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 2,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 10,
+   "placedArea": 1922000,
+   "wastePercent": 57.6,
+   "cutCount": 14,
+   "cutLength": 11510,
+   "trimLength": 12200,
+   "largestLeftover": 1356005
+  }
+ },
+ {
+  "name": "offcuts-hand",
+  "input": {
+   "sheet": {
+    "width": 1000,
+    "height": 1000,
+    "trim": 0
+   },
+   "kerf": 0,
+   "parts": [
+    {
+     "id": "P",
+     "width": 600,
+     "height": 400,
+     "qty": 1,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 1,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 1,
+   "placedArea": 240000,
+   "wastePercent": 76,
+   "cutCount": 2,
+   "cutLength": 1600,
+   "trimLength": 0,
+   "largestLeftover": 400000
+  }
+ },
+ {
+  "name": "offcut-percent-kerf",
+  "input": {
+   "sheet": {
+    "width": 1525,
+    "height": 1525,
+    "trim": 10
+   },
+   "kerf": 4,
+   "minOffcutSide": 100,
+   "parts": [
+    {
+     "id": "A",
+     "width": 600,
+     "height": 400,
+     "qty": 3,
+     "grain": "any"
+    },
+    {
+     "id": "B",
+     "width": 380,
+     "height": 380,
+     "qty": 5,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 1,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 8,
+   "placedArea": 1442000,
+   "wastePercent": 36.3,
+   "cutCount": 11,
+   "cutLength": 8215,
+   "trimLength": 6100,
+   "largestLeftover": 280060
+  }
+ },
+ {
+  "name": "exact-fill",
+  "input": {
+   "sheet": {
+    "width": 1000,
+    "height": 1000,
+    "trim": 0
+   },
+   "kerf": 0,
+   "parts": [
+    {
+     "id": "full",
+     "width": 1000,
+     "height": 1000,
+     "qty": 1,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 1,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 1,
+   "placedArea": 1000000,
+   "wastePercent": 0,
+   "cutCount": 0,
+   "cutLength": 0,
+   "trimLength": 0,
+   "largestLeftover": 0
+  }
+ },
+ {
+  "name": "absurd-quantity",
+  "input": {
+   "sheet": {
+    "width": 2500,
+    "height": 1250,
+    "trim": 10
+   },
+   "kerf": 3,
+   "parts": [
+    {
+     "id": "p",
+     "width": 100,
+     "height": 100,
+     "qty": 99999999,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 76,
+   "unplaced": 0,
+   "truncated": 99979999,
+   "placedCount": 20000,
+   "placedArea": 200000000,
+   "wastePercent": 13.7,
+   "cutCount": 20834,
+   "cutLength": 4068320,
+   "trimLength": 570000,
+   "largestLeftover": 751440
+  }
+ },
+ {
+  "name": "realistic-quantity",
+  "input": {
+   "sheet": {
+    "width": 2500,
+    "height": 1250,
+    "trim": 10
+   },
+   "kerf": 3,
+   "parts": [
+    {
+     "id": "a",
+     "width": 600,
+     "height": 400,
+     "qty": 40,
+     "grain": "any"
+    },
+    {
+     "id": "b",
+     "width": 300,
+     "height": 300,
+     "qty": 25,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 5,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 65,
+   "placedArea": 11850000,
+   "wastePercent": 22.3,
+   "cutCount": 79,
+   "cutLength": 58220,
+   "trimLength": 37500,
+   "largestLeftover": 1547520
+  }
+ },
+ {
+  "name": "many-large-parts",
+  "input": {
+   "sheet": {
+    "width": 2500,
+    "height": 1250,
+    "trim": 10
+   },
+   "kerf": 3,
+   "parts": [
+    {
+     "id": "big",
+     "width": 2400,
+     "height": 1200,
+     "qty": 20000,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 400,
+   "unplaced": 0,
+   "truncated": 19600,
+   "placedCount": 400,
+   "placedArea": 1152000000,
+   "wastePercent": 5.6,
+   "cutCount": 800,
+   "cutLength": 1472000,
+   "trimLength": 3000000,
+   "largestLeftover": 92400
+  }
+ },
+ {
+  "name": "placed-area-thin",
+  "input": {
+   "sheet": {
+    "width": 2440,
+    "height": 1220,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "1",
+     "width": 320,
+     "height": 370,
+     "qty": 21,
+     "grain": "fixed"
+    },
+    {
+     "id": "2",
+     "width": 1200,
+     "height": 80,
+     "qty": 2,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 1,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 23,
+   "placedArea": 2678400,
+   "wastePercent": 7.8,
+   "cutCount": 28,
+   "cutLength": 17590.8,
+   "trimLength": 7320,
+   "largestLeftover": 58312.00000000001
+  }
+ },
+ {
+  "name": "placed-area-square",
+  "input": {
+   "sheet": {
+    "width": 1525,
+    "height": 1525,
+    "trim": 10
+   },
+   "kerf": 3.2,
+   "parts": [
+    {
+     "id": "1",
+     "width": 1500,
+     "height": 450,
+     "qty": 1,
+     "grain": "fixed"
+    },
+    {
+     "id": "2",
+     "width": 1200,
+     "height": 450,
+     "qty": 1,
+     "grain": "fixed"
+    },
+    {
+     "id": "3",
+     "width": 400,
+     "height": 450,
+     "qty": 1,
+     "grain": "fixed"
+    },
+    {
+     "id": "4",
+     "width": 330,
+     "height": 770,
+     "qty": 1,
+     "grain": "any"
+    },
+    {
+     "id": "5",
+     "width": 200,
+     "height": 1000,
+     "qty": 1,
+     "grain": "fixed"
+    },
+    {
+     "id": "6",
+     "width": 140,
+     "height": 1000,
+     "qty": 1,
+     "grain": "any"
+    },
+    {
+     "id": "7",
+     "width": 80,
+     "height": 1000,
+     "qty": 1,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 1,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 7,
+   "placedArea": 2069100,
+   "wastePercent": 8.7,
+   "cutCount": 13,
+   "cutLength": 11763.6,
+   "trimLength": 6100,
+   "largestLeftover": 89936
+  }
+ },
+ {
+  "name": "placed-area-unplaced",
+  "input": {
+   "sheet": {
+    "width": 1000,
+    "height": 1000,
+    "trim": 0
+   },
+   "kerf": 0,
+   "parts": [
+    {
+     "id": "P",
+     "width": 600,
+     "height": 400,
+     "qty": 1,
+     "grain": "fixed"
+    },
+    {
+     "id": "Big",
+     "width": 1200,
+     "height": 100,
+     "qty": 1,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 1,
+   "unplaced": 1,
+   "truncated": 0,
+   "placedCount": 1,
+   "placedArea": 240000,
+   "wastePercent": 76,
+   "cutCount": 2,
+   "cutLength": 1600,
+   "trimLength": 0,
+   "largestLeftover": 400000
+  }
+ },
+ {
+  "name": "placed-area-no-work-area",
+  "input": {
+   "sheet": {
+    "width": 1000,
+    "height": 1000,
+    "trim": 600
+   },
+   "kerf": 0,
+   "parts": [
+    {
+     "id": "P",
+     "width": 10,
+     "height": 10,
+     "qty": 3,
+     "grain": "any"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 0,
+   "unplaced": 3,
+   "truncated": 0,
+   "placedCount": 0,
+   "placedArea": 0,
+   "wastePercent": 0,
+   "cutCount": 0,
+   "cutLength": 0,
+   "trimLength": 0,
+   "largestLeftover": 0
+  }
+ },
+ {
+  "name": "cut-length-one",
+  "input": {
+   "sheet": {
+    "width": 1000,
+    "height": 1000,
+    "trim": 0
+   },
+   "kerf": 0,
+   "parts": [
+    {
+     "id": "P",
+     "width": 600,
+     "height": 400,
+     "qty": 1,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 1,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 1,
+   "placedArea": 240000,
+   "wastePercent": 76,
+   "cutCount": 2,
+   "cutLength": 1600,
+   "trimLength": 0,
+   "largestLeftover": 400000
+  }
+ },
+ {
+  "name": "cut-length-two-sheets",
+  "input": {
+   "sheet": {
+    "width": 1000,
+    "height": 1000,
+    "trim": 10
+   },
+   "kerf": 0,
+   "parts": [
+    {
+     "id": "P",
+     "width": 900,
+     "height": 900,
+     "qty": 2,
+     "grain": "fixed"
+    }
+   ]
+  },
+  "site": {
+   "sheetCount": 2,
+   "unplaced": 0,
+   "truncated": 0,
+   "placedCount": 2,
+   "placedArea": 1620000,
+   "wastePercent": 15.7,
+   "cutCount": 4,
+   "cutLength": 3760,
+   "trimLength": 8000,
+   "largestLeftover": 78400
+  }
+ }
+]

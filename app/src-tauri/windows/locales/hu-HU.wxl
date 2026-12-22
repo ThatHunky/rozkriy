@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The installer's texts in one language (scripts/msi-languages.ps1). WiX has its own pages' translations. -->
+<WixLocalization Culture="hu-hu" Codepage="65001" xmlns="http://schemas.microsoft.com/wix/2006/localization">
+  <String Id="TauriLanguage">1038</String>
+  <String Id="TauriCodepage">1250</String>
+  <String Id="ProductName">Rozkriy</String>
+  <String Id="OtherName">Розкрій</String>
+  <String Id="ScopeForMe">Csak &amp;nekem</String>
+  <String Id="ScopeForAll">&amp;Minden felhasználónak ezen a számítógépen</String>
+  <String Id="ScopeForMeText">A program telepítéséhez és a későbbi frissítésekhez sem kell rendszergazdai engedély. A program csak az Ön Windows-fiókjából lesz elérhető.</String>
+  <String Id="ScopeForAllText">A Windows rendszergazdai engedélyt vagy jelszót kér most és minden frissítéskor.</String>
+  <String Id="ScopeAllCopy">A Rozkriy már telepítve van ezen a számítógépen minden felhasználó számára. Ha a „Csak nekem” lehetőséget választja, a meglévő példány a másik mellett marad: a rendszergazda eltávolíthatja. Mindkét példány ugyanazokat a munkákat és beállításokat használja.</String>
+  <String Id="ScopeMyCopy">A Rozkriy már csak az Ön számára van telepítve. A frissítéshez hagyja kijelölve a „Csak nekem” lehetőséget. Ha minden felhasználó számára telepíti, előbb távolítsa el a saját példányát, különben két példány lesz telepítve.</String>
+  <String Id="ScopeDescription">Válassza ki, ki használhatja a programot.</String>
+  <String Id="ScopeTitle">Kinek telepíti?</String>
+  <String Id="Uninstall">Rozkriy eltávolítása</String>
+  <String Id="UninstallDescription">Eltávolítja a Rozkriy programot erről a számítógépről</String>
+  <String Id="RunDescription">Táblás anyagok szabásának optimalizálása</String>
+  <String Id="LaunchApp">Rozkriy indítása</String>
+  <String Id="DowngradeErrorMessage">A program újabb verziója már telepítve van ezen a számítógépen.</String>
+  <String Id="InstallAppFeature">Telepíti a Rozkriy programot.</String>
+  <String Id="PathEnvVarFeature">Hozzáadja a program mappáját a PATH változóhoz, így a program parancssorból is elindítható.</String>
+</WixLocalization>

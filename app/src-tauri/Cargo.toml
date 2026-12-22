@@ -1,0 +1,40 @@
+[package]
+name = "rozkriy"
+version = "0.1.1"
+description = "Розкрій: a sheet-cutting optimiser for workshops (desktop shell)"
+edition = "2024"
+license = "GPL-3.0-only"
+publish = false
+rust-version = "1.98"
+
+# Its own workspace: Tauri's dependency tree stays out of the engine's lock file.
+[workspace]
+
+[lib]
+name = "rozkriy_lib"
+crate-type = ["rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+tauri-plugin-updater = "2"
+tauri-plugin-opener = "2"
+tauri-plugin-process = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rust_xlsxwriter = "0.106"
+tauri-plugin-single-instance = "2.5"
+
+# update_consent: was the app installed for this account only, and is the account an administrator
+# (the install for every account needs one)?
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_Security", "Win32_System_Registry", "Win32_System_Threading"] }
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+strip = true

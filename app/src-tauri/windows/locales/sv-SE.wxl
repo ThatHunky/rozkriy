@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The installer's texts in one language (scripts/msi-languages.ps1). WiX has its own pages' translations. -->
+<WixLocalization Culture="sv-se" Codepage="65001" xmlns="http://schemas.microsoft.com/wix/2006/localization">
+  <String Id="TauriLanguage">1053</String>
+  <String Id="TauriCodepage">1252</String>
+  <String Id="ProductName">Rozkriy</String>
+  <String Id="OtherName">Розкрій</String>
+  <String Id="ScopeForMe">Endast för &amp;mig</String>
+  <String Id="ScopeForAll">För &amp;alla användare på den här datorn</String>
+  <String Id="ScopeForMeText">Du kan installera och uppdatera programmet utan administratörsbehörighet. Programmet blir endast tillgängligt för ditt Windows-konto.</String>
+  <String Id="ScopeForAllText">Windows ber om administratörens godkännande eller ett administratörslösenord vid installationen och vid varje uppdatering.</String>
+  <String Id="ScopeAllCopy">”Rozkriy” är redan installerat för alla användare på den här datorn. Om du väljer ”Endast för mig” finns den befintliga kopian kvar bredvid din. En administratör kan ta bort den. Båda kopiorna delar jobb och inställningar.</String>
+  <String Id="ScopeMyCopy">”Rozkriy” är redan installerat endast för ditt konto. Låt ”Endast för mig” vara valt för att uppdatera programmet. Om du väljer installation för alla användare måste du först avinstallera din kopia, annars får du två kopior.</String>
+  <String Id="ScopeDescription">Välj vem som ska använda programmet.</String>
+  <String Id="ScopeTitle">Vem kan använda programmet?</String>
+  <String Id="Uninstall">Avinstallera Rozkriy</String>
+  <String Id="UninstallDescription">Tar bort Rozkriy från datorn</String>
+  <String Id="RunDescription">Optimering av skivkapning</String>
+  <String Id="LaunchApp">Starta Rozkriy</String>
+  <String Id="DowngradeErrorMessage">En nyare version av programmet är redan installerad på den här datorn.</String>
+  <String Id="InstallAppFeature">Installerar Rozkriy.</String>
+  <String Id="PathEnvVarFeature">Lägger till programmets mapp i PATH så att du kan starta programmet från kommandoraden.</String>
+</WixLocalization>

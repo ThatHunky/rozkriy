@@ -1,0 +1,88 @@
+{
+  "id": "real-plywood-4mm",
+  "material": "plywood 4 mm",
+  "unit": "mm",
+  "source": "A real job of a workshop, from its printed cutting map (2026-12-18). Only the job data is kept.",
+  "sheet": {
+    "x": 2440,
+    "y": 1220
+  },
+  "trim": {
+    "left": 10,
+    "top": 10,
+    "right": 0,
+    "bottom": 0
+  },
+  "kerf_assumed": 4,
+  "rotation": "unknown per part (some parts were placed turned)",
+  "parts": [
+    {
+      "row": 1,
+      "x": 820,
+      "y": 1680,
+      "qty": 1
+    },
+    {
+      "row": 2,
+      "x": 560,
+      "y": 1005,
+      "qty": 1
+    },
+    {
+      "row": 3,
+      "x": 140,
+      "y": 1005,
+      "qty": 1
+    },
+    {
+      "row": 4,
+      "x": 425,
+      "y": 1680,
+      "qty": 1
+    },
+    {
+      "row": 5,
+      "x": 980,
+      "y": 1430,
+      "qty": 1
+    },
+    {
+      "row": 6,
+      "x": 670,
+      "y": 900,
+      "qty": 2
+    },
+    {
+      "row": 7,
+      "x": 1000,
+      "y": 1070,
+      "qty": 4
+    },
+    {
+      "row": 8,
+      "x": 1500,
+      "y": 50,
+      "qty": 6
+    },
+    {
+      "row": 9,
+      "x": 900,
+      "y": 670,
+      "qty": 1
+    }
+  ],
+  "reference": {
+    "sheets_used": 5,
+    "sheets_by_stock_row": {
+      "1": 5
+    },
+    "waste_percent_per_sheet": [
+      15.0,
+      28.1,
+      28.1,
+      32.7,
+      35.5
+    ]
+  },
+  "kerf_note": "4 mm read from the part positions on this map (10 + 1680 + 4 = 1694)."
+}

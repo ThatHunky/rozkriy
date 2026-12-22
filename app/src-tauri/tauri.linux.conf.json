@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Rozkriy",
+  "bundle": {
+    "targets": ["appimage", "deb"],
+    "linux": {
+      "deb": {
+        "desktopTemplate": "linux/rozkriy.desktop"
+      }
+    }
+  }
+}

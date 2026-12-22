@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The installer's texts in one language (scripts/msi-languages.ps1). WiX has its own pages' translations. -->
+<WixLocalization Culture="it-it" Codepage="65001" xmlns="http://schemas.microsoft.com/wix/2006/localization">
+  <String Id="TauriLanguage">1040</String>
+  <String Id="TauriCodepage">1252</String>
+  <String Id="ProductName">Rozkriy</String>
+  <String Id="OtherName">Розкрій</String>
+  <String Id="ScopeForMe">Solo per &amp;me</String>
+  <String Id="ScopeForAll">Per &amp;tutti gli utenti di questo computer</String>
+  <String Id="ScopeForMeText">È possibile installare il programma senza autorizzazione di un amministratore, ora e per i futuri aggiornamenti. Il programma sarà disponibile solo per il proprio account Windows.</String>
+  <String Id="ScopeForAllText">Windows chiederà l’autorizzazione o la password di un amministratore, ora e a ogni aggiornamento.</String>
+  <String Id="ScopeAllCopy">«Rozkriy» è già installato per tutti gli utenti di questo computer. Se si sceglie «Solo per me», la copia esistente resterà installata insieme alla nuova: un amministratore può rimuoverla. Le copie condividono i lavori e le impostazioni.</String>
+  <String Id="ScopeMyCopy">«Rozkriy» è già installato solo per il proprio account. Per aggiornarlo, lasciare selezionato «Solo per me». Se si sceglie l’installazione per tutti gli utenti, disinstallare prima la propria copia per evitare di averne due.</String>
+  <String Id="ScopeDescription">Scegliere chi userà il programma.</String>
+  <String Id="ScopeTitle">Chi può usare il programma?</String>
+  <String Id="Uninstall">Disinstalla Rozkriy</String>
+  <String Id="UninstallDescription">Rimuove Rozkriy da questo computer</String>
+  <String Id="RunDescription">Ottimizzazione del taglio dei pannelli</String>
+  <String Id="LaunchApp">Avvia Rozkriy</String>
+  <String Id="DowngradeErrorMessage">Su questo computer è già installata una versione più recente del programma.</String>
+  <String Id="InstallAppFeature">Installa Rozkriy.</String>
+  <String Id="PathEnvVarFeature">Aggiunge la cartella del programma alla variabile PATH per avviarlo dalla riga di comando.</String>
+</WixLocalization>

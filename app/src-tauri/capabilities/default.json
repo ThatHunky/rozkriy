@@ -1,0 +1,27 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "The main window: core APIs, closing itself once the autosave is written (onCloseRequested, destroy), its title in the chosen language, the open/save dialogs, the self-update check and the app's own commands (build.rs lists them).",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "core:window:allow-close",
+    "core:window:allow-destroy",
+    "core:window:allow-set-title",
+    "dialog:default",
+    "updater:default",
+    "process:allow-restart",
+    "allow-read-text",
+    "allow-write-text",
+    "allow-load-data",
+    "allow-save-data",
+    "allow-backup-data",
+    "allow-export-xlsx",
+    "allow-write-binary",
+    "allow-print-file-path",
+    "allow-open-file",
+    "allow-update-consent",
+    "allow-open-release-page",
+    "allow-open-support-page"
+  ]
+}

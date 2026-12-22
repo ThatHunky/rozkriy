@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The installer's texts in one language (scripts/msi-languages.ps1). WiX has its own pages' translations. -->
+<WixLocalization Culture="bg-bg" Codepage="65001" xmlns="http://schemas.microsoft.com/wix/2006/localization">
+  <String Id="TauriLanguage">1026</String>
+  <String Id="TauriCodepage">1251</String>
+  <String Id="ProductName">Rozkriy</String>
+  <String Id="OtherName">Розкрій</String>
+  <String Id="ScopeForMe">Само за &amp;мен</String>
+  <String Id="ScopeForAll">За &amp;всички потребители на този компютър</String>
+  <String Id="ScopeForMeText">Можете да инсталирате програмата без администраторски права — сега и при бъдещи обновления. Програмата ще бъде достъпна само за вашия акаунт в Windows.</String>
+  <String Id="ScopeForAllText">Windows ще поиска администраторско разрешение или парола — сега и при всяко обновление.</String>
+  <String Id="ScopeAllCopy">„Rozkriy“ вече е инсталиран за всички потребители на този компютър. Ако изберете „Само за мен“, съществуващото копие ще остане инсталирано наред с вашето: администратор може да го премахне. Задачите и настройките са общи за двете копия.</String>
+  <String Id="ScopeMyCopy">„Rozkriy“ вече е инсталиран само за вашия акаунт. За да го обновите, оставете избрано „Само за мен“. Ако изберете инсталиране за всички, първо деинсталирайте своето копие, за да не останат две копия.</String>
+  <String Id="ScopeDescription">Изберете кой ще използва програмата.</String>
+  <String Id="ScopeTitle">За кого да се инсталира</String>
+  <String Id="Uninstall">Деинсталирай Rozkriy</String>
+  <String Id="UninstallDescription">Премахва Rozkriy от този компютър</String>
+  <String Id="RunDescription">Оптимизация на разкроя на листови материали</String>
+  <String Id="LaunchApp">Стартирай Rozkriy</String>
+  <String Id="DowngradeErrorMessage">На този компютър вече е инсталирана по-нова версия на програмата.</String>
+  <String Id="InstallAppFeature">Инсталира Rozkriy.</String>
+  <String Id="PathEnvVarFeature">Добавя папката на програмата към PATH, за да можете да я стартирате от командния ред.</String>
+</WixLocalization>

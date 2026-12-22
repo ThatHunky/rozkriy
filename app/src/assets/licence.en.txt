@@ -1,0 +1,15 @@
+Rozkriy: free software
+
+© 2026 Vsevolod Dobrovolskyi, dobrovolskyi.com.ua
+
+You may use the program free of charge, including for work you are paid for, study it, change it and pass it on to others under the terms of the GNU General Public License (GNU GPL), version 3. Whoever passes on a changed version must open its code in the same way.
+
+Source code: https://github.com/ThatHunky/rozkriy
+
+The program comes with no warranty, as far as the law allows. Before you cut, check the sizes, quantities, grain direction, kerf and trim on the diagram.
+
+The WoodWay name and logo belong to the WoodWay company. The licence grants no rights under trademark law to use them (an additional term under section 7(e) of the licence).
+
+The open-source components have their own licences: “Settings → Open-source licences”.
+
+The full text of the licence follows. That text is the one that counts.

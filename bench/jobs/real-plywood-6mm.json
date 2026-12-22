@@ -1,0 +1,132 @@
+{
+  "id": "real-plywood-6mm",
+  "material": "plywood 6 mm",
+  "unit": "mm",
+  "source": "A real job of a workshop, from its printed cutting map (2026-12-18). Only the job data is kept.",
+  "sheet": {
+    "x": 2500,
+    "y": 1250
+  },
+  "trim": {
+    "left": 10,
+    "top": 10,
+    "right": 0,
+    "bottom": 0
+  },
+  "kerf_assumed": 4,
+  "rotation": "unknown per part (some parts were placed turned)",
+  "parts": [
+    {
+      "row": 1,
+      "x": 930,
+      "y": 350,
+      "qty": 2
+    },
+    {
+      "row": 2,
+      "x": 1068,
+      "y": 45,
+      "qty": 12
+    },
+    {
+      "row": 3,
+      "x": 1068,
+      "y": 200,
+      "qty": 8
+    },
+    {
+      "row": 4,
+      "x": 680,
+      "y": 390,
+      "qty": 15
+    },
+    {
+      "row": 5,
+      "x": 668,
+      "y": 40,
+      "qty": 15
+    },
+    {
+      "row": 6,
+      "x": 648,
+      "y": 25,
+      "qty": 15
+    },
+    {
+      "row": 7,
+      "x": 380,
+      "y": 25,
+      "qty": 30
+    },
+    {
+      "row": 8,
+      "x": 660,
+      "y": 380,
+      "qty": 15
+    },
+    {
+      "row": 9,
+      "x": 668,
+      "y": 200,
+      "qty": 6
+    },
+    {
+      "row": 10,
+      "x": 633,
+      "y": 150,
+      "qty": 6
+    },
+    {
+      "row": 11,
+      "x": 380,
+      "y": 150,
+      "qty": 12
+    },
+    {
+      "row": 12,
+      "x": 645,
+      "y": 380,
+      "qty": 5
+    },
+    {
+      "row": 13,
+      "x": 1068,
+      "y": 45,
+      "qty": 12
+    },
+    {
+      "row": 14,
+      "x": 1068,
+      "y": 200,
+      "qty": 8
+    },
+    {
+      "row": 15,
+      "x": 350,
+      "y": 1080,
+      "qty": 12
+    },
+    {
+      "row": 16,
+      "x": 645,
+      "y": 380,
+      "qty": 1
+    }
+  ],
+  "reference": {
+    "sheets_used": 8,
+    "sheets_by_stock_row": {
+      "1": 8
+    },
+    "waste_percent_per_sheet": [
+      4.4,
+      5.6,
+      6.5,
+      7.9,
+      13.0,
+      18.6,
+      16.2,
+      25.3
+    ]
+  }
+}

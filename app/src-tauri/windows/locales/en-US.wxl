@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The installer's texts in one language (scripts/msi-languages.ps1). WiX has its own pages' translations. -->
+<WixLocalization Culture="en-us" Codepage="65001" xmlns="http://schemas.microsoft.com/wix/2006/localization">
+  <String Id="TauriLanguage">1033</String>
+  <String Id="TauriCodepage">1252</String>
+  <String Id="ProductName">Rozkriy</String>
+  <String Id="OtherName">Розкрій</String>
+  <String Id="ScopeForMe">Only for &amp;me</String>
+  <String Id="ScopeForAll">For &amp;all users of this computer</String>
+  <String Id="ScopeForMeText">You can install the program without administrator permission — both now and for future updates. The program will be available only to your Windows account.</String>
+  <String Id="ScopeForAllText">Windows will ask for administrator permission or a password — now and for every update.</String>
+  <String Id="ScopeAllCopy">“Rozkriy” is already installed for all users on this computer. If you choose “Only for me”, the existing copy will stay installed alongside yours: an administrator can remove it. Both copies share your jobs and settings.</String>
+  <String Id="ScopeMyCopy">“Rozkriy” is already installed for your account only. To update it, leave “Only for me” selected. If you choose to install it for all users, uninstall your copy first to avoid having two copies.</String>
+  <String Id="ScopeDescription">Choose who will use the program.</String>
+  <String Id="ScopeTitle">Who can use the program?</String>
+  <String Id="Uninstall">Uninstall Rozkriy</String>
+  <String Id="UninstallDescription">Removes Rozkriy from this computer</String>
+  <String Id="RunDescription">Sheet cutting optimisation</String>
+  <String Id="LaunchApp">Launch Rozkriy</String>
+  <String Id="DowngradeErrorMessage">A newer version of the program is already installed on this computer.</String>
+  <String Id="InstallAppFeature">Installs Rozkriy.</String>
+  <String Id="PathEnvVarFeature">Adds the program folder to PATH so you can launch the program from the command line.</String>
+</WixLocalization>

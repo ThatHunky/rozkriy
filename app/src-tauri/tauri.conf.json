@@ -1,0 +1,70 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Розкрій",
+  "mainBinaryName": "rozkriy",
+  "version": "0.1.1",
+  "identifier": "expert.woodway.rozkriy",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://127.0.0.1:1420",
+    "beforeBuildCommand": "npm run wasm && npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Розкрій",
+        "width": 1400,
+        "height": 900,
+        "minWidth": 1024,
+        "minHeight": 640,
+        "dragDropEnabled": false
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' ipc: http://ipc.localhost"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "msi"
+    ],
+    "publisher": "WoodWay",
+    "copyright": "© 2026 Vsevolod Dobrovolskyi",
+    "category": "Business",
+    "shortDescription": "Розкрій листових матеріалів",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.ico",
+      "icons/icon.icns"
+    ],
+    "windows": {
+      "allowDowngrades": false,
+      "wix": {
+        "upgradeCode": "409c8cbe-1266-42eb-95b8-2e696b6cc62a",
+        "language": {
+          "uk-UA": {
+            "localePath": "windows/locales/uk-UA.wxl"
+          }
+        },
+        "template": "windows/main.wxs"
+      }
+    },
+    "createUpdaterArtifacts": true
+  },
+  "plugins": {
+    "updater": {
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDM3MDAxRjhFODA1NEVENTQKUldSVTdWU0FqaDhBTjdEc2xWWm5FZ0FBQXZoeldLMTdBejFzUXk5NDA1dll5R3FrQThsbHAya1kK",
+      "endpoints": [
+        "https://github.com/woodway-expert/woodway-cutting-releases/releases/latest/download/latest.json"
+      ],
+      "windows": {
+        "installMode": "passive"
+      }
+    }
+  }
+}

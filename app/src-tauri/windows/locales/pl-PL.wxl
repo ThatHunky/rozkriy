@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The installer's texts in one language (scripts/msi-languages.ps1). WiX has its own pages' translations. -->
+<WixLocalization Culture="pl-pl" Codepage="65001" xmlns="http://schemas.microsoft.com/wix/2006/localization">
+  <String Id="TauriLanguage">1045</String>
+  <String Id="TauriCodepage">1250</String>
+  <String Id="ProductName">Rozkriy</String>
+  <String Id="OtherName">Розкрій</String>
+  <String Id="ScopeForMe">Tylko dla &amp;mnie</String>
+  <String Id="ScopeForAll">Dla &amp;wszystkich użytkowników tego komputera</String>
+  <String Id="ScopeForMeText">Program można zainstalować bez uprawnień administratora — teraz i przy przyszłych aktualizacjach. Będzie dostępny tylko na Twoim koncie Windows.</String>
+  <String Id="ScopeForAllText">Windows poprosi o zgodę lub hasło administratora — teraz i przy każdej aktualizacji.</String>
+  <String Id="ScopeAllCopy">„Rozkriy” jest już zainstalowany dla wszystkich użytkowników tego komputera. Jeśli wybierzesz „Tylko dla mnie”, obecna kopia pozostanie zainstalowana obok Twojej; administrator może ją usunąć. Obie kopie korzystają z tych samych zadań i ustawień.</String>
+  <String Id="ScopeMyCopy">„Rozkriy” jest już zainstalowany tylko na Twoim koncie. Aby go zaktualizować, pozostaw wybrane „Tylko dla mnie”. Jeśli wybierzesz instalację dla wszystkich użytkowników, najpierw odinstaluj swoją kopię, aby nie mieć dwóch kopii.</String>
+  <String Id="ScopeDescription">Wybierz, kto będzie korzystać z programu.</String>
+  <String Id="ScopeTitle">Dla kogo zainstalować program?</String>
+  <String Id="Uninstall">Odinstaluj Rozkriy</String>
+  <String Id="UninstallDescription">Usuwa program Rozkriy z tego komputera</String>
+  <String Id="RunDescription">Optymalizacja rozkroju płyt</String>
+  <String Id="LaunchApp">Uruchom Rozkriy</String>
+  <String Id="DowngradeErrorMessage">Na tym komputerze jest już zainstalowana nowsza wersja programu.</String>
+  <String Id="InstallAppFeature">Instaluje program Rozkriy.</String>
+  <String Id="PathEnvVarFeature">Dodaje folder programu do zmiennej PATH, aby można było uruchamiać go z wiersza polecenia.</String>
+</WixLocalization>

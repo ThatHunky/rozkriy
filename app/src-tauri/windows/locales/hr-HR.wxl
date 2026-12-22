@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The installer's texts in one language (scripts/msi-languages.ps1). WiX has its own pages' translations. -->
+<WixLocalization Culture="hr-hr" Codepage="65001" xmlns="http://schemas.microsoft.com/wix/2006/localization">
+  <String Id="TauriLanguage">1050</String>
+  <String Id="TauriCodepage">1250</String>
+  <String Id="ProductName">Rozkriy</String>
+  <String Id="OtherName">Розкрій</String>
+  <String Id="ScopeForMe">Samo za &amp;mene</String>
+  <String Id="ScopeForAll">Za &amp;sve korisnike ovog računala</String>
+  <String Id="ScopeForMeText">Za instalaciju nije potrebna administratorska dozvola — ni sada ni za buduća ažuriranja. Program će biti dostupan samo vašem Windows računu.</String>
+  <String Id="ScopeForAllText">Windows će zatražiti administratorsku dozvolu ili lozinku — sada i pri svakom ažuriranju.</String>
+  <String Id="ScopeAllCopy">Rozkriy je već instaliran za sve korisnike ovog računala. Ako odaberete „Samo za mene”, postojeća će instalacija ostati uz vašu; može je ukloniti administrator. Obje instalacije dijele vaše naloge i postavke.</String>
+  <String Id="ScopeMyCopy">Rozkriy je već instaliran samo za vas. Za ažuriranje ostavite odabrano „Samo za mene”. Ako odaberete instalaciju za sve korisnike, najprije deinstalirajte svoju kopiju kako ne biste imali dvije.</String>
+  <String Id="ScopeDescription">Odaberite tko će koristiti program.</String>
+  <String Id="ScopeTitle">Za koga instalirati</String>
+  <String Id="Uninstall">Deinstaliraj Rozkriy</String>
+  <String Id="UninstallDescription">Uklanja Rozkriy s ovog računala</String>
+  <String Id="RunDescription">Optimizacija rezanja pločastih materijala</String>
+  <String Id="LaunchApp">Pokreni Rozkriy</String>
+  <String Id="DowngradeErrorMessage">Na ovom je računalu već instalirana novija verzija programa.</String>
+  <String Id="InstallAppFeature">Instalira Rozkriy.</String>
+  <String Id="PathEnvVarFeature">Dodaje mapu programa u PATH kako biste ga mogli pokrenuti iz naredbenog retka.</String>
+</WixLocalization>

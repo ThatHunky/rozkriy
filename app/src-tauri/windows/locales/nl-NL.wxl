@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The installer's texts in one language (scripts/msi-languages.ps1). WiX has its own pages' translations. -->
+<WixLocalization Culture="nl-nl" Codepage="65001" xmlns="http://schemas.microsoft.com/wix/2006/localization">
+  <String Id="TauriLanguage">1043</String>
+  <String Id="TauriCodepage">1252</String>
+  <String Id="ProductName">Rozkriy</String>
+  <String Id="OtherName">Розкрій</String>
+  <String Id="ScopeForMe">Alleen &amp;voor mij</String>
+  <String Id="ScopeForAll">Voor &amp;alle gebruikers van deze computer</String>
+  <String Id="ScopeForMeText">U kunt het programma installeren zonder beheerdersrechten — nu en bij toekomstige updates. Het programma is alleen beschikbaar voor uw Windows-account.</String>
+  <String Id="ScopeForAllText">Windows vraagt nu en bij elke update om toestemming of het wachtwoord van een beheerder.</String>
+  <String Id="ScopeAllCopy">Rozkriy is op deze computer al voor alle gebruikers geïnstalleerd. Als u ‘Alleen voor mij’ kiest, blijft de bestaande versie daarnaast geïnstalleerd. Een beheerder kan die verwijderen. Uw opdrachten en instellingen zijn in beide versies gedeeld.</String>
+  <String Id="ScopeMyCopy">Rozkriy is al alleen voor uw account geïnstalleerd. Laat ‘Alleen voor mij’ geselecteerd om het programma bij te werken. Als u kiest voor installatie voor alle gebruikers, verwijder dan eerst uw versie om dubbele installaties te voorkomen.</String>
+  <String Id="ScopeDescription">Kies wie het programma gaat gebruiken.</String>
+  <String Id="ScopeTitle">Voor wie installeren?</String>
+  <String Id="Uninstall">Rozkriy verwijderen</String>
+  <String Id="UninstallDescription">Verwijdert Rozkriy van deze computer</String>
+  <String Id="RunDescription">Zaagplannen voor plaatmateriaal optimaliseren</String>
+  <String Id="LaunchApp">Rozkriy starten</String>
+  <String Id="DowngradeErrorMessage">Er is al een nieuwere versie van het programma op deze computer geïnstalleerd.</String>
+  <String Id="InstallAppFeature">Installeert Rozkriy.</String>
+  <String Id="PathEnvVarFeature">Voegt de programmamap toe aan PATH, zodat u het programma via de opdrachtprompt kunt starten.</String>
+</WixLocalization>

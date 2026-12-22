@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The installer's texts in one language (scripts/msi-languages.ps1). WiX has its own pages' translations. -->
+<WixLocalization Culture="ro-ro" Codepage="65001" xmlns="http://schemas.microsoft.com/wix/2006/localization">
+  <String Id="TauriLanguage">1048</String>
+  <String Id="TauriCodepage">1250</String>
+  <String Id="ProductName">Rozkriy</String>
+  <String Id="OtherName">Розкрій</String>
+  <String Id="ScopeForMe">Doar pentru &amp;mine</String>
+  <String Id="ScopeForAll">Pentru &amp;toți utilizatorii acestui computer</String>
+  <String Id="ScopeForMeText">Atât instalarea, cât și actualizările ulterioare se pot face fără drepturi de administrator. Programul va fi disponibil doar pentru contul dvs. Windows.</String>
+  <String Id="ScopeForAllText">Windows va solicita permisiunea sau parola administratorului — acum și la fiecare actualizare.</String>
+  <String Id="ScopeAllCopy">„Rozkriy” este deja instalat pentru toți utilizatorii acestui computer. Dacă alegeți „Doar pentru mine”, copia existentă va rămâne instalată alături de a dvs.; un administrator o poate elimina. Ambele copii folosesc aceleași lucrări și setări.</String>
+  <String Id="ScopeMyCopy">„Rozkriy” este deja instalat doar pentru contul dvs. Pentru actualizare, lăsați selectat „Doar pentru mine”. Dacă alegeți instalarea pentru toți utilizatorii, dezinstalați mai întâi copia dvs., ca să nu rămână două copii.</String>
+  <String Id="ScopeDescription">Alegeți cine va folosi programul.</String>
+  <String Id="ScopeTitle">Cine poate folosi programul?</String>
+  <String Id="Uninstall">Dezinstalează Rozkriy</String>
+  <String Id="UninstallDescription">Elimină Rozkriy de pe acest computer</String>
+  <String Id="RunDescription">Optimizarea tăierii plăcilor</String>
+  <String Id="LaunchApp">Pornește Rozkriy</String>
+  <String Id="DowngradeErrorMessage">Pe acest computer este deja instalată o versiune mai nouă a programului.</String>
+  <String Id="InstallAppFeature">Instalează Rozkriy.</String>
+  <String Id="PathEnvVarFeature">Adaugă folderul programului la PATH, pentru a putea fi pornit din linia de comandă.</String>
+</WixLocalization>

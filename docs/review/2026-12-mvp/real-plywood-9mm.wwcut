@@ -1,0 +1,700 @@
+{
+ "app": "rozkriy",
+ "format_version": 1,
+ "title": "Фанера 9 мм — реальне завдання",
+ "order": "",
+ "client": "",
+ "materials": [
+  {
+   "id": "ply9",
+   "name": "Фанера 9 мм",
+   "thickness": 9,
+   "length": 2500,
+   "width": 1250,
+   "kerf": 4,
+   "grain": true,
+   "trim": {
+    "left": 10,
+    "top": 10,
+    "right": 0,
+    "bottom": 0
+   }
+  }
+ ],
+ "stock": [
+  {
+   "material": "ply9",
+   "unlimited": true,
+   "rows": [
+    {
+     "id": "s-untrimmed",
+     "length": 2500,
+     "width": 1250,
+     "qty": 1,
+     "trim": {
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+     },
+     "note": "без обрізки"
+    }
+   ]
+  }
+ ],
+ "parts": [
+  {
+   "id": "r1",
+   "material": "ply9",
+   "length": 352,
+   "width": 600,
+   "qty": 2,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  },
+  {
+   "id": "r2",
+   "material": "ply9",
+   "length": 350,
+   "width": 290,
+   "qty": 2,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  },
+  {
+   "id": "r3",
+   "material": "ply9",
+   "length": 100,
+   "width": 350,
+   "qty": 6,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  },
+  {
+   "id": "r4",
+   "material": "ply9",
+   "length": 590,
+   "width": 80,
+   "qty": 12,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  },
+  {
+   "id": "r5",
+   "material": "ply9",
+   "length": 307,
+   "width": 80,
+   "qty": 6,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  },
+  {
+   "id": "r6",
+   "material": "ply9",
+   "length": 150,
+   "width": 350,
+   "qty": 4,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  },
+  {
+   "id": "r7",
+   "material": "ply9",
+   "length": 590,
+   "width": 120,
+   "qty": 8,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  },
+  {
+   "id": "r8",
+   "material": "ply9",
+   "length": 307,
+   "width": 120,
+   "qty": 4,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  },
+  {
+   "id": "r9",
+   "material": "ply9",
+   "length": 326,
+   "width": 590,
+   "qty": 12,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  },
+  {
+   "id": "r10",
+   "material": "ply9",
+   "length": 675,
+   "width": 550,
+   "qty": 4,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  },
+  {
+   "id": "r11",
+   "material": "ply9",
+   "length": 662,
+   "width": 550,
+   "qty": 4,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  },
+  {
+   "id": "r12",
+   "material": "ply9",
+   "length": 657,
+   "width": 550,
+   "qty": 2,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  },
+  {
+   "id": "r13",
+   "material": "ply9",
+   "length": 327,
+   "width": 550,
+   "qty": 4,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  },
+  {
+   "id": "r14",
+   "material": "ply9",
+   "length": 616,
+   "width": 50,
+   "qty": 1,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  },
+  {
+   "id": "r15",
+   "material": "ply9",
+   "length": 616,
+   "width": 650,
+   "qty": 1,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  },
+  {
+   "id": "r16",
+   "material": "ply9",
+   "length": 616,
+   "width": 150,
+   "qty": 1,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  },
+  {
+   "id": "r17",
+   "material": "ply9",
+   "length": 590,
+   "width": 130,
+   "qty": 1,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  },
+  {
+   "id": "r18",
+   "material": "ply9",
+   "length": 500,
+   "width": 130,
+   "qty": 2,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  },
+  {
+   "id": "r19",
+   "material": "ply9",
+   "length": 615,
+   "width": 200,
+   "qty": 3,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  },
+  {
+   "id": "r20",
+   "material": "ply9",
+   "length": 590,
+   "width": 150,
+   "qty": 3,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  },
+  {
+   "id": "r21",
+   "material": "ply9",
+   "length": 500,
+   "width": 150,
+   "qty": 6,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  },
+  {
+   "id": "r22",
+   "material": "ply9",
+   "length": 500,
+   "width": 590,
+   "qty": 4,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  },
+  {
+   "id": "r23",
+   "material": "ply9",
+   "length": 350,
+   "width": 25,
+   "qty": 24,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  },
+  {
+   "id": "r24",
+   "material": "ply9",
+   "length": 1060,
+   "width": 25,
+   "qty": 12,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  },
+  {
+   "id": "r25",
+   "material": "ply9",
+   "length": 341,
+   "width": 1060,
+   "qty": 12,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  },
+  {
+   "id": "r26",
+   "material": "ply9",
+   "length": 341,
+   "width": 20,
+   "qty": 12,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  },
+  {
+   "id": "r27",
+   "material": "ply9",
+   "length": 350,
+   "width": 150,
+   "qty": 16,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  },
+  {
+   "id": "r28",
+   "material": "ply9",
+   "length": 1026,
+   "width": 150,
+   "qty": 8,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  },
+  {
+   "id": "r29",
+   "material": "ply9",
+   "length": 1026,
+   "width": 341,
+   "qty": 8,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  },
+  {
+   "id": "r30",
+   "material": "ply9",
+   "length": 1026,
+   "width": 140,
+   "qty": 12,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  },
+  {
+   "id": "r31",
+   "material": "ply9",
+   "length": 1120,
+   "width": 450,
+   "qty": 12,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  },
+  {
+   "id": "r32",
+   "material": "ply9",
+   "length": 2243,
+   "width": 450,
+   "qty": 6,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  },
+  {
+   "id": "r33",
+   "material": "ply9",
+   "length": 2243,
+   "width": 50,
+   "qty": 16,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  },
+  {
+   "id": "r34",
+   "material": "ply9",
+   "length": 2500,
+   "width": 900,
+   "qty": 1,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  },
+  {
+   "id": "r35",
+   "material": "ply9",
+   "length": 1133,
+   "width": 260,
+   "qty": 2,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  },
+  {
+   "id": "r36",
+   "material": "ply9",
+   "length": 260,
+   "width": 400,
+   "qty": 3,
+   "grain": "any",
+   "band": "",
+   "sides": {
+    "l1": false,
+    "l2": false,
+    "w1": false,
+    "w2": false
+   },
+   "order": "",
+   "client": "",
+   "note": ""
+  }
+ ],
+ "options": {
+  "minStrip": 0,
+  "trimIncludesKerf": true
+ },
+ "result": null
+}

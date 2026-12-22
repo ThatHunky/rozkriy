@@ -1,0 +1,165 @@
+name: CI
+
+# Tests and unsigned bundles on all three desktop systems, plus the web build. This
+# workflow never publishes anything: releases are signed and made in the maintainers' own repository.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            name: windows
+            args: ''
+            bundles: app/src-tauri/target/release/bundle/msi/*.msi
+          - os: macos-latest
+            name: macos
+            args: --target universal-apple-darwin
+            bundles: |
+              app/src-tauri/target/universal-apple-darwin/release/bundle/dmg/*.dmg
+              app/src-tauri/target/universal-apple-darwin/release/bundle/macos/*.app.tar.gz
+          - os: ubuntu-22.04
+            name: linux
+            args: ''
+            bundles: |
+              app/src-tauri/target/release/bundle/appimage/*.AppImage
+              app/src-tauri/target/release/bundle/deb/*.deb
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Linux system libraries
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev libappindicator3-dev librsvg2-dev patchelf libgtk-3-dev libssl-dev
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ runner.os == 'macOS' && 'wasm32-unknown-unknown,aarch64-apple-darwin,x86_64-apple-darwin' || 'wasm32-unknown-unknown' }}
+          components: rustfmt, clippy
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: |
+            . -> target
+            app/src-tauri -> target
+
+      # Must match the wasm-bindgen crate version pinned in crates/cut-wasm/Cargo.toml.
+      - uses: taiki-e/install-action@v2
+        with:
+          tool: wasm-bindgen-cli@0.2.130
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+
+      # The shell's clippy needs the Linux system libraries (the first step) but not app/dist: a plain
+      # cargo build has no `custom-protocol` feature, so the context macro takes devUrl and embeds no
+      # frontend files.
+      - name: Rust format and lints
+        if: runner.os == 'Linux'
+        run: |
+          cargo fmt --all --check
+          cargo fmt --manifest-path app/src-tauri/Cargo.toml --check
+          cargo clippy --workspace --all-targets -- -D warnings
+          cargo clippy --manifest-path app/src-tauri/Cargo.toml --all-targets -- -D warnings
+
+      - name: Engine tests
+        run: cargo test --workspace
+
+      - name: Install app dependencies
+        working-directory: app
+        run: npm ci
+
+      # The licences of the shipped libraries ask for their notices; a changed dependency changes them.
+      - name: Open-source notices are up to date
+        if: runner.os == 'Linux'
+        working-directory: app
+        run: node scripts/notices.mjs --check
+
+      - name: WASM build
+        working-directory: app
+        run: npm run wasm
+
+      - name: Type check
+        working-directory: app
+        run: npm run check
+
+      - name: App tests
+        working-directory: app
+        run: npm test
+
+      - name: WASM round-trip tests
+        working-directory: app
+        run: npm run test:wasm
+
+      # Unsigned bundles: the updater artifacts need the signing key, which only a release has.
+      - name: App build
+        working-directory: app
+        run: npx tauri build --config src-tauri/tauri.ci.conf.json ${{ matrix.args }}
+
+      # The installer in the other languages, inside the same file.
+      - name: Installer languages
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: ./scripts/msi-languages.ps1 -Msi (Get-Item app/src-tauri/target/release/bundle/msi/*.msi).FullName
+
+      # The MSI's two kinds of install: for this account only and for every account.
+      - name: Install and remove
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $msi = (Get-Item app/src-tauri/target/release/bundle/msi/*.msi).FullName
+          ./scripts/msi-check.ps1 -Msi $msi
+          ./scripts/msi-check.ps1 -Msi $msi -Language 1031
+          ./scripts/msi-check.ps1 -Msi $msi -Language 1058
+          ./scripts/msi-check.ps1 -Msi $msi -Everyone
+
+      # The desktop shell's own tests (the root workspace leaves app/src-tauri out).
+      - name: Shell tests
+        run: cargo test --manifest-path app/src-tauri/Cargo.toml
+
+      # The macOS update file, as `tauri build` makes it with the updater key: the .app (ad-hoc
+      # signed) in a tar.gz, for a release made by hand. A tarball keeps the bundle's executable bits
+      # and links, which the artifact's zip would not. Named with the version, as the bundler names
+      # the other bundles.
+      - name: macOS update archive
+        if: runner.os == 'macOS'
+        working-directory: app/src-tauri/target/universal-apple-darwin/release/bundle/macos
+        env:
+          COPYFILE_DISABLE: '1'
+        run: |
+          version=$(node -p "require(process.env.GITHUB_WORKSPACE + '/app/src-tauri/tauri.conf.json').version")
+          app=(*.app)
+          tar -czf "Rozkriy_${version}_universal.app.tar.gz" "${app[0]}"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rozkriy-${{ matrix.name }}
+          path: ${{ matrix.bundles }}
+          if-no-files-found: error
+
+      # The web build: the same UI and engine (WASM in a worker) as static files, no updater.
+      - name: Web build
+        if: runner.os == 'Linux'
+        working-directory: app
+        run: npm run build
+
+      - uses: actions/upload-artifact@v4
+        if: runner.os == 'Linux'
+        with:
+          name: rozkriy-web
+          path: app/dist
+          if-no-files-found: error

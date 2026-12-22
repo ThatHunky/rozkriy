@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The installer's texts in one language (scripts/msi-languages.ps1). WiX has its own pages' translations. -->
+<WixLocalization Culture="ja-jp" Codepage="65001" xmlns="http://schemas.microsoft.com/wix/2006/localization">
+  <String Id="TauriLanguage">1041</String>
+  <String Id="TauriCodepage">932</String>
+  <String Id="ProductName">Rozkriy</String>
+  <String Id="OtherName">Розкрій</String>
+  <String Id="ScopeForMe">自分のみ(M)</String>
+  <String Id="ScopeForAll">このコンピューターのすべてのユーザー(A)</String>
+  <String Id="ScopeForMeText">今回および今後の更新を含め、管理者権限なしでインストールできます。このWindowsアカウントでのみ利用可能になります。</String>
+  <String Id="ScopeForAllText">今回および今後のすべての更新時に、Windowsが管理者権限またはパスワードを求めます。</String>
+  <String Id="ScopeAllCopy">「Rozkriy」はすでにこのコンピューターのすべてのユーザー向けにインストールされています。「自分のみ」を選ぶと既存のコピーと共存します（管理者が削除可能）。両方のコピーでジョブと設定は共有されます。</String>
+  <String Id="ScopeMyCopy">「Rozkriy」はすでにお使いのアカウントのみにインストールされています。更新するには「自分のみ」のままにしてください。すべてのユーザー向けにインストールする場合は、重複を防ぐため先に現在のコピーをアンインストールしてください。</String>
+  <String Id="ScopeDescription">プログラムを使用するユーザーを選択してください。</String>
+  <String Id="ScopeTitle">誰がこのプログラムを使用しますか？</String>
+  <String Id="Uninstall">Rozkriy をアンインストール</String>
+  <String Id="UninstallDescription">このコンピューターから Rozkriy を削除します</String>
+  <String Id="RunDescription">板取り最適化</String>
+  <String Id="LaunchApp">Rozkriy を起動</String>
+  <String Id="DowngradeErrorMessage">このコンピューターにはすでに新しいバージョンのプログラムがインストールされています。</String>
+  <String Id="InstallAppFeature">Rozkriy をインストールします。</String>
+  <String Id="PathEnvVarFeature">コマンドラインから起動できるよう、プログラムフォルダーをPATHに追加します。</String>
+</WixLocalization>

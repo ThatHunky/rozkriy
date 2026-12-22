@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The installer's texts in one language (scripts/msi-languages.ps1). WiX has its own pages' translations. -->
+<WixLocalization Culture="es-es" Codepage="65001" xmlns="http://schemas.microsoft.com/wix/2006/localization">
+  <String Id="TauriLanguage">3082</String>
+  <String Id="TauriCodepage">1252</String>
+  <String Id="ProductName">Rozkriy</String>
+  <String Id="OtherName">Розкрій</String>
+  <String Id="ScopeForMe">Solo para &amp;mí</String>
+  <String Id="ScopeForAll">Para &amp;todos los usuarios de este equipo</String>
+  <String Id="ScopeForMeText">Puede instalar el programa sin permisos de administrador, tanto ahora como para las futuras actualizaciones. El programa solo estará disponible para su cuenta de Windows.</String>
+  <String Id="ScopeForAllText">Windows solicitará permiso de administrador o una contraseña, ahora y con cada actualización.</String>
+  <String Id="ScopeAllCopy">«Rozkriy» ya está instalado para todos los usuarios de este equipo. Si elige «Solo para mí», la copia existente seguirá instalada junto a la suya; un administrador puede quitarla. Ambas copias comparten sus trabajos y ajustes.</String>
+  <String Id="ScopeMyCopy">«Rozkriy» ya está instalado solo para su cuenta. Para actualizarlo, deje seleccionada la opción «Solo para mí». Si elige instalarlo para todos los usuarios, desinstale primero su copia para evitar tener dos.</String>
+  <String Id="ScopeDescription">Elija quién usará el programa.</String>
+  <String Id="ScopeTitle">¿Quién puede usar el programa?</String>
+  <String Id="Uninstall">Desinstalar Rozkriy</String>
+  <String Id="UninstallDescription">Quita Rozkriy de este equipo</String>
+  <String Id="RunDescription">Optimización del corte de tableros</String>
+  <String Id="LaunchApp">Iniciar Rozkriy</String>
+  <String Id="DowngradeErrorMessage">Ya hay instalada en este equipo una versión más reciente del programa.</String>
+  <String Id="InstallAppFeature">Instala Rozkriy.</String>
+  <String Id="PathEnvVarFeature">Añade la carpeta del programa a PATH para poder iniciarlo desde la línea de comandos.</String>
+</WixLocalization>

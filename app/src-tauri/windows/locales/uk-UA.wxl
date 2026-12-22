@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The installer's texts in one language (scripts/msi-languages.ps1). WiX has its own pages' translations. -->
+<WixLocalization Culture="uk-ua" Codepage="65001" xmlns="http://schemas.microsoft.com/wix/2006/localization">
+  <String Id="TauriLanguage">1058</String>
+  <String Id="TauriCodepage">1251</String>
+  <String Id="ProductName">Розкрій</String>
+  <String Id="OtherName">Rozkriy</String>
+  <String Id="ScopeForMe">Лише для &amp;мене</String>
+  <String Id="ScopeForAll">Для &amp;всіх користувачів цього комп’ютера</String>
+  <String Id="ScopeForMeText">Дозвіл адміністратора не потрібен — ні зараз, ні для оновлень. Програму матиме тільки ваш обліковий запис Windows.</String>
+  <String Id="ScopeForAllText">Windows попросить дозволу або пароля адміністратора — зараз і під час кожного оновлення.</String>
+  <String Id="ScopeAllCopy">На цьому комп’ютері «Розкрій» уже встановлено для всіх. Якщо вибрати «Лише для мене», та копія залишиться поруч: видалити її може адміністратор. Ваші завдання й налаштування в обох копіях спільні.</String>
+  <String Id="ScopeMyCopy">«Розкрій» уже встановлено лише для вас. Щоб оновити його, залиште «Лише для мене». Якщо вибрати встановлення для всіх, спершу видаліть свою копію, інакше їх буде дві.</String>
+  <String Id="ScopeDescription">Виберіть, хто користуватиметься програмою.</String>
+  <String Id="ScopeTitle">Для кого встановити</String>
+  <String Id="Uninstall">Видалити Розкрій</String>
+  <String Id="UninstallDescription">Видаляє програму Розкрій з комп’ютера</String>
+  <String Id="RunDescription">Розкрій листових матеріалів</String>
+  <String Id="LaunchApp">Запустити Розкрій</String>
+  <String Id="DowngradeErrorMessage">На комп’ютері вже встановлено новішу версію програми.</String>
+  <String Id="InstallAppFeature">Встановлює програму Розкрій.</String>
+  <String Id="PathEnvVarFeature">Додає папку програми до змінної PATH, щоб запускати її з командного рядка.</String>
+</WixLocalization>

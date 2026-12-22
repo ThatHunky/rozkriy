@@ -1,0 +1,59 @@
+{
+  "id": "real-blockboard",
+  "material": "blockboard",
+  "unit": "mm",
+  "source": "A real job of a workshop, from its printed cutting map (2026-12-18). Only the job data is kept.",
+  "sheet": {
+    "x": 2800,
+    "y": 2070
+  },
+  "trim": {
+    "left": 10,
+    "top": 10,
+    "right": 0,
+    "bottom": 0
+  },
+  "kerf_assumed": 4,
+  "rotation": "unknown per part (some parts were placed turned)",
+  "parts": [
+    {
+      "row": 1,
+      "x": 2600,
+      "y": 75,
+      "qty": 1
+    },
+    {
+      "row": 2,
+      "x": 2120,
+      "y": 660,
+      "qty": 1
+    },
+    {
+      "row": 3,
+      "x": 2120,
+      "y": 585,
+      "qty": 1
+    },
+    {
+      "row": 4,
+      "x": 1895,
+      "y": 565,
+      "qty": 1
+    },
+    {
+      "row": 5,
+      "x": 585,
+      "y": 365,
+      "qty": 3
+    }
+  ],
+  "reference": {
+    "sheets_used": 1,
+    "sheets_by_stock_row": {
+      "1": 1
+    },
+    "waste_percent_per_sheet": [
+      21.6
+    ]
+  }
+}

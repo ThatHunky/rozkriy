@@ -1,0 +1,21 @@
+[package]
+name = "cut-wasm"
+version = "0.1.0"
+description = "WebAssembly bindings of cut-engine: JSON in, JSON out"
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+rust-version.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+cut-engine = { path = "../cut-engine", features = ["serde"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+# Pinned: the wasm-bindgen CLI that generates the JS glue must be exactly this version.
+wasm-bindgen = "=0.2.130"
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+js-sys = "0.3"

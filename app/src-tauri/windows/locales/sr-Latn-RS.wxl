@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The installer's texts in one language (scripts/msi-languages.ps1). WiX has its own pages' translations. -->
+<WixLocalization Culture="sr-latn-cs" Codepage="65001" xmlns="http://schemas.microsoft.com/wix/2006/localization">
+  <String Id="TauriLanguage">9242</String>
+  <String Id="TauriCodepage">1250</String>
+  <String Id="ProductName">Rozkriy</String>
+  <String Id="OtherName">Розкрій</String>
+  <String Id="ScopeForMe">Samo za &amp;mene</String>
+  <String Id="ScopeForAll">Za &amp;sve korisnike ovog računara</String>
+  <String Id="ScopeForMeText">Program možete da instalirate bez administratorskih dozvola — i sada i za buduća ažuriranja. Program će biti dostupan samo za vaš Windows nalog.</String>
+  <String Id="ScopeForAllText">Windows će tražiti administratorsku dozvolu ili lozinku — sada i pri svakom ažuriranju.</String>
+  <String Id="ScopeAllCopy">„Rozkriy“ je već instaliran za sve korisnike ovog računara. Ako izaberete „Samo za mene“, postojeća kopija će ostati instalirana pored vaše; administrator može da je ukloni. Obe kopije koriste iste naloge i podešavanja.</String>
+  <String Id="ScopeMyCopy">„Rozkriy“ je već instaliran samo za vaš nalog. Da biste ga ažurirali, ostavite izabrano „Samo za mene“. Ako izaberete instalaciju za sve korisnike, prvo deinstalirajte svoju kopiju da ne biste imali dve kopije.</String>
+  <String Id="ScopeDescription">Izaberite ko će koristiti program.</String>
+  <String Id="ScopeTitle">Za koga instalirati</String>
+  <String Id="Uninstall">Deinstaliraj Rozkriy</String>
+  <String Id="UninstallDescription">Uklanja program Rozkriy sa ovog računara</String>
+  <String Id="RunDescription">Optimizacija krojenja pločastih materijala</String>
+  <String Id="LaunchApp">Pokreni Rozkriy</String>
+  <String Id="DowngradeErrorMessage">Na ovom računaru je već instalirana novija verzija programa.</String>
+  <String Id="InstallAppFeature">Instalira program Rozkriy.</String>
+  <String Id="PathEnvVarFeature">Dodaje fasciklu programa u PATH da biste mogli da ga pokrenete iz komandne linije.</String>
+</WixLocalization>

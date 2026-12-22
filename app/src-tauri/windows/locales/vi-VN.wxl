@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The installer's texts in one language (scripts/msi-languages.ps1). WiX has its own pages' translations. -->
+<WixLocalization Culture="vi-vn" Codepage="65001" xmlns="http://schemas.microsoft.com/wix/2006/localization">
+  <String Id="TauriLanguage">1066</String>
+  <String Id="TauriCodepage">1258</String>
+  <String Id="ProductName">Rozkriy</String>
+  <String Id="OtherName">Розкрій</String>
+  <String Id="ScopeForMe">Chỉ cho &amp;tôi</String>
+  <String Id="ScopeForAll">Cho &amp;mọi người dùng trên máy tính này</String>
+  <String Id="ScopeForMeText">Bạn có thể cài đặt chương trình mà không cần quyền quản trị viên — cả bây giờ lẫn các bản cập nhật sau. Chương trình chỉ khả dụng cho tài khoản Windows của bạn.</String>
+  <String Id="ScopeForAllText">Windows sẽ hỏi quyền quản trị viên hoặc mật khẩu — cả bây giờ lẫn mỗi lần cập nhật.</String>
+  <String Id="ScopeAllCopy">“Rozkriy” đã được cài cho mọi người dùng trên máy tính này. Nếu bạn chọn “Chỉ cho tôi”, bản hiện có vẫn được giữ lại song song: quản trị viên có thể gỡ bỏ nó. Cả hai bản dùng chung phiếu cắt và cài đặt của bạn.</String>
+  <String Id="ScopeMyCopy">“Rozkriy” hiện chỉ được cài cho tài khoản của bạn. Để cập nhật, hãy giữ nguyên lựa chọn “Chỉ cho tôi”. Nếu muốn cài cho mọi người dùng, hãy gỡ bản của bạn trước để tránh có hai bản song song.</String>
+  <String Id="ScopeDescription">Chọn đối tượng sử dụng chương trình.</String>
+  <String Id="ScopeTitle">Ai có thể sử dụng chương trình?</String>
+  <String Id="Uninstall">Gỡ cài đặt Rozkriy</String>
+  <String Id="UninstallDescription">Gỡ bỏ Rozkriy khỏi máy tính này</String>
+  <String Id="RunDescription">Tối ưu hóa cắt tấm</String>
+  <String Id="LaunchApp">Mở Rozkriy</String>
+  <String Id="DowngradeErrorMessage">Phiên bản mới hơn của chương trình đã được cài đặt trên máy tính này.</String>
+  <String Id="InstallAppFeature">Cài đặt Rozkriy.</String>
+  <String Id="PathEnvVarFeature">Thêm thư mục chương trình vào PATH để bạn có thể mở chương trình từ dòng lệnh.</String>
+</WixLocalization>

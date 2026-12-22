@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The installer's texts in one language (scripts/msi-languages.ps1). WiX has its own pages' translations. -->
+<WixLocalization Culture="sk-sk" Codepage="65001" xmlns="http://schemas.microsoft.com/wix/2006/localization">
+  <String Id="TauriLanguage">1051</String>
+  <String Id="TauriCodepage">1250</String>
+  <String Id="ProductName">Rozkriy</String>
+  <String Id="OtherName">Розкрій</String>
+  <String Id="ScopeForMe">Len pre &amp;mňa</String>
+  <String Id="ScopeForAll">Pre &amp;všetkých používateľov tohto počítača</String>
+  <String Id="ScopeForMeText">Program môžete nainštalovať bez oprávnenia správcu — teraz aj pri budúcich aktualizáciách. Program bude dostupný iba pre váš účet Windows.</String>
+  <String Id="ScopeForAllText">Windows si vyžiada oprávnenie správcu alebo jeho heslo — teraz aj pri každej aktualizácii.</String>
+  <String Id="ScopeAllCopy">Rozkriy je už na tomto počítači nainštalovaný pre všetkých používateľov. Ak vyberiete „Len pre mňa“, pôvodná kópia zostane nainštalovaná vedľa vašej; odstrániť ju môže správca. Obe kópie zdieľajú vaše zákazky a nastavenia.</String>
+  <String Id="ScopeMyCopy">Rozkriy je už nainštalovaný iba pre váš účet. Ak ho chcete aktualizovať, ponechajte vybratú možnosť „Len pre mňa“. Ak zvolíte inštaláciu pre všetkých používateľov, najprv odinštalujte svoju kópiu, inak budú nainštalované dve.</String>
+  <String Id="ScopeDescription">Vyberte, kto bude program používať.</String>
+  <String Id="ScopeTitle">Kto môže program používať?</String>
+  <String Id="Uninstall">Odinštalovať Rozkriy</String>
+  <String Id="UninstallDescription">Odstráni program Rozkriy z tohto počítača</String>
+  <String Id="RunDescription">Optimalizácia nárezov tabúľ</String>
+  <String Id="LaunchApp">Spustiť Rozkriy</String>
+  <String Id="DowngradeErrorMessage">V tomto počítači je už nainštalovaná novšia verzia programu.</String>
+  <String Id="InstallAppFeature">Nainštaluje program Rozkriy.</String>
+  <String Id="PathEnvVarFeature">Pridá priečinok programu do premennej PATH, aby ste ho mohli spúšťať z príkazového riadka.</String>
+</WixLocalization>

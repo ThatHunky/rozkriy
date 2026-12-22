@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The installer's texts in one language (scripts/msi-languages.ps1). WiX has its own pages' translations. -->
+<WixLocalization Culture="lt-lt" Codepage="65001" xmlns="http://schemas.microsoft.com/wix/2006/localization">
+  <String Id="TauriLanguage">1063</String>
+  <String Id="TauriCodepage">1257</String>
+  <String Id="ProductName">Rozkriy</String>
+  <String Id="OtherName">Розкрій</String>
+  <String Id="ScopeForMe">Tik &amp;man</String>
+  <String Id="ScopeForAll">Visiems šio kompiuterio na&amp;udotojams</String>
+  <String Id="ScopeForMeText">Administratoriaus teisių nereikia nei diegiant programą dabar, nei diegiant vėlesnius naujinimus. Programa bus prieinama tik jūsų „Windows“ paskyrai.</String>
+  <String Id="ScopeForAllText">Windows paprašys administratoriaus leidimo arba slaptažodžio – dabar ir diegiant kiekvieną naujinimą.</String>
+  <String Id="ScopeAllCopy">Šiame kompiuteryje „Rozkriy“ jau įdiegta visiems naudotojams. Pasirinkus „Tik man“, esama kopija liks įdiegta greta jūsų kopijos: ją pašalinti galės administratorius. Abiejų kopijų darbai ir nustatymai bendri.</String>
+  <String Id="ScopeMyCopy">„Rozkriy“ jau įdiegta tik jūsų paskyrai. Norėdami atnaujinti programą, palikite pasirinktą „Tik man“. Jei pasirinksite diegti visiems naudotojams, pirmiausia pašalinkite savo kopiją, antraip liks dvi kopijos.</String>
+  <String Id="ScopeDescription">Pasirinkite, kas naudosis programa.</String>
+  <String Id="ScopeTitle">Kam įdiegti</String>
+  <String Id="Uninstall">Pašalinti Rozkriy</String>
+  <String Id="UninstallDescription">Pašalina programą Rozkriy iš šio kompiuterio</String>
+  <String Id="RunDescription">Lakštinių medžiagų pjovimo optimizavimas</String>
+  <String Id="LaunchApp">Paleisti Rozkriy</String>
+  <String Id="DowngradeErrorMessage">Šiame kompiuteryje jau įdiegta naujesnė programos versija.</String>
+  <String Id="InstallAppFeature">Įdiegia programą Rozkriy.</String>
+  <String Id="PathEnvVarFeature">Prideda programos aplanką prie PATH, kad galėtumėte ją paleisti iš komandų eilutės.</String>
+</WixLocalization>

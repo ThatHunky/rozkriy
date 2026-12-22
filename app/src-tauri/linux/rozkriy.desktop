@@ -1,0 +1,10 @@
+[Desktop Entry]
+Categories={{categories}}
+Comment=Розкрій листових матеріалів
+Exec={{exec}}
+StartupWMClass={{exec}}
+Icon={{icon}}
+Name=Розкрій
+Name[uk]=Розкрій
+Terminal=false
+Type=Application

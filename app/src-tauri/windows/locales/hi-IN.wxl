@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The installer's texts in one language (scripts/msi-languages.ps1). WiX has its own pages' translations. -->
+<WixLocalization Culture="hi-in" Codepage="65001" xmlns="http://schemas.microsoft.com/wix/2006/localization">
+  <String Id="TauriLanguage">1081</String>
+  <String Id="TauriCodepage">1252</String>
+  <String Id="ProductName">Rozkriy</String>
+  <String Id="OtherName">Розкрій</String>
+  <String Id="ScopeForMe">केवल मेरे लिए (M)</String>
+  <String Id="ScopeForAll">इस कंप्यूटर के सभी उपयोगकर्ताओं के लिए (A)</String>
+  <String Id="ScopeForMeText">आप एडमिनिस्ट्रेटर अनुमति के बिना प्रोग्राम इंस्टॉल कर सकते हैं — अभी और भविष्य के अपडेट के लिए भी। प्रोग्राम केवल आपके Windows खाते के लिए उपलब्ध होगा।</String>
+  <String Id="ScopeForAllText">Windows एडमिनिस्ट्रेटर अनुमति या पासवर्ड मांगेगा — अभी और हर अपडेट के लिए।</String>
+  <String Id="ScopeAllCopy">“Rozkriy” इस कंप्यूटर के सभी उपयोगकर्ताओं के लिए पहले से इंस्टॉल है। यदि आप “केवल मेरे लिए” चुनते हैं, तो मौजूदा कॉपी आपकी कॉपी के साथ बनी रहेगी: एडमिनिस्ट्रेटर उसे हटा सकता है। दोनों कॉपी आपके जॉब्स और सेटिंग्स साझा करती हैं।</String>
+  <String Id="ScopeMyCopy">“Rozkriy” केवल आपके खाते के लिए पहले से इंस्टॉल है। इसे अपडेट करने के लिए “केवल मेरे लिए” चुना रहने दें। यदि आप सभी उपयोगकर्ताओं के लिए इंस्टॉल करना चुनते हैं, तो दो कॉपी से बचने के लिए पहले अपनी कॉपी अनइंस्टॉल करें।</String>
+  <String Id="ScopeDescription">चुनें कि प्रोग्राम का उपयोग कौन करेगा।</String>
+  <String Id="ScopeTitle">प्रोग्राम का उपयोग कौन कर सकता है?</String>
+  <String Id="Uninstall">Rozkriy अनइंस्टॉल करें</String>
+  <String Id="UninstallDescription">इस कंप्यूटर से Rozkriy को हटाता है</String>
+  <String Id="RunDescription">शीट कटिंग ऑप्टिमाइज़ेशन</String>
+  <String Id="LaunchApp">Rozkriy खोलें</String>
+  <String Id="DowngradeErrorMessage">इस कंप्यूटर पर प्रोग्राम का नया संस्करण पहले से इंस्टॉल है।</String>
+  <String Id="InstallAppFeature">Rozkriy इंस्टॉल करता है।</String>
+  <String Id="PathEnvVarFeature">प्रोग्राम फ़ोल्डर को PATH में जोड़ता है ताकि आप कमांड लाइन से प्रोग्राम खोल सकें।</String>
+</WixLocalization>
