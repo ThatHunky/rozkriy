@@ -71,6 +71,16 @@ describe('withSiteCatalogue', () => {
     expect(next.settings.materials.some((x) => x.id === 'site-2')).toBe(false);
     expect(next.settings.materials.find((x) => x.id === 'site-1')!.kerf).toBe(3);
   });
+  it('moves a material the catalogue put in another group, and leaves the rest of it', async () => {
+    const { seedSettings } = await import('../src/lib/model');
+    const first = withSiteCatalogue(seedSettings(), [{ ...site[0], group: 'Фанера полегшена і з тополі' }, site[1]], bands).settings;
+    const edited = { ...first, materials: first.materials.map((x) => (x.id === 'site-1' ? { ...x, name: 'Моя назва', kerf: 3 } : x)) };
+    const r = withSiteCatalogue(edited, site, bands);
+    expect(r.added).toBe(0);
+    expect(r.settings.materials.find((x) => x.id === 'site-1')).toMatchObject({ group: 'Фанера ФК', name: 'Моя назва', kerf: 3 });
+    expect(r.settings.materials.find((x) => x.id === 'site-2')).toBe(edited.materials.find((x) => x.id === 'site-2'));
+    expect(withSiteCatalogue(r.settings, site, bands).settings).toBe(r.settings);
+  });
   it('the search finds a SKU with or without its star, and the site words', () => {
     const m = { ...mat('site-1', 'ФК 18 мм', 18, 'Фанера ФК'), skus: ['*200535'] };
     expect(materialMatches(m, '200535')).toBe(true);
@@ -100,6 +110,24 @@ describe('the generated site catalogue', () => {
       expect(m.width).toBeGreaterThan(0);
     }
     expect(new Set(SITE_MATERIALS.map((m) => `${m.group}|${m.name}`)).size).toBe(SITE_MATERIALS.length);
+  });
+  it('finds the birch/poplar ФК by a line copied from a price list, in its group and with its first id', async () => {
+    const { SITE_MATERIALS } = await import('../src/lib/site-catalogue');
+    const found = (q: string) => SITE_MATERIALS.filter((m) => materialMatches({ ...mat(m.id, m.name, m.thickness, m.group, m.length, m.width), skus: m.skus }, q, m.keywords));
+    expect(found('фанера фк 18 2440*1220 ("Китай") береза\\тополя').map((m) => [m.id, m.group, m.length, m.width])).toEqual([
+      ['site-ad650388db', 'Фанера ФК', 2440, 1220],
+      [expect.any(String), 'Фанера ФК', 1220, 2440],
+    ]);
+  });
+  it('has a sheet with the grain across beside each ФСФ sold both ways', async () => {
+    const { SITE_MATERIALS } = await import('../src/lib/site-catalogue');
+    const fsf = SITE_MATERIALS.filter((m) => m.group === 'Фанера ФСФ');
+    const across = fsf.filter((m) => m.name.endsWith('волокно поперек'));
+    expect(across).toHaveLength(12);
+    for (const m of across) {
+      expect([m.length, m.width]).toEqual([1250, 2500]);
+      expect(fsf.some((x) => x.thickness === m.thickness && x.length === 2500 && x.width === 1250 && x.look === m.look)).toBe(true);
+    }
   });
 });
 

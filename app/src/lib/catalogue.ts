@@ -38,12 +38,15 @@ export function groupMaterials(materials: MaterialDef[], sort = true): MaterialG
 }
 
 // «2500х1250» (Cyrillic х), «2500x1250» and «18мм» read as «2500 1250» and «18 мм». A letter х
-// between letters («вільха») stays.
+// between letters («вільха») stays. A line copied from a price list finds its material too:
+// «2440*1220 ("Китай") береза\тополя».
 const norm = (s: string) =>
   s
     .toLowerCase()
     .replace(/ё/g, 'е')
-    .replace(/,/g, '.')
+    .replace(/,(?=\d)/g, '.')
+    .replace(/["'«»“”„()[\];,]/g, ' ')
+    .replace(/\\/g, '/')
     .replace(/(\d)\s*[×xх*]\s*(?=\d)/g, '$1 ')
     .replace(/[×*]/g, ' ')
     .replace(/(\d)(?=\p{L})|(\p{L})(?=\d)/gu, '$1$2 ');
@@ -103,13 +106,17 @@ export const CUT_COLOR = '#7b2d9a';
 
 /** Adds the site catalogue's materials and veneer bands the settings have never been offered,
  *  once: one the person deleted does not come back with a later catalogue, and one they edited is
- *  left as it is. Their kerf and trim are the settings' defaults. */
+ *  left as it is, but for its group: nobody edits that, and it follows the catalogue. Their kerf and
+ *  trim are the settings' defaults. */
 export function withSiteCatalogue(
   s: Settings,
   materials: readonly SiteMaterial[],
   bands: readonly { id: string; name: string; thickness: number }[],
 ): { settings: Settings; added: number } {
   const offered = new Set(Array.isArray(s.siteOffered) ? s.siteOffered.filter((x) => typeof x === 'string') : []);
+  const groups = new Map(materials.map((m) => [m.id, m.group]));
+  const moved = (m: MaterialDef) => groups.has(m.id) && m.group !== groups.get(m.id);
+  if (s.materials.some(moved)) s = { ...s, materials: s.materials.map((m) => (moved(m) ? { ...m, group: groups.get(m.id) } : m)) };
   if (materials.every((m) => offered.has(m.id)) && bands.every((b) => offered.has(b.id))) return { settings: s, added: 0 };
   const haveM = new Set(s.materials.map((m) => m.id));
   const haveB = new Set(s.bands.map((b) => b.id));
