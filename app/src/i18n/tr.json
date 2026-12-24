@@ -104,6 +104,8 @@
   "Перетягніть на лист, на «Новий лист» або в «Не розміщено».": "Bir levhaya, “Yeni levha” düğmesine veya “Yerleşmedi” bölümüne sürükleyin.",
   "Таблиці змінено після розрахунку; карти нижче — для попередніх даних": "Tablolar hesaplamadan sonra değiştirildi; aşağıdaki planlar önceki verileri gösteriyor",
   "Дані змінились після розрахунку. Карти нижче — для попередніх даних.": "Veriler hesaplamadan sonra değişti. Aşağıdaki planlar önceki verileri gösteriyor.",
+  "Немає жодної заповненої деталі. Карти нижче — для попередніх даних.": "Doldurulmuş parça satırı yok. Aşağıdaki planlar önceki verileri gösteriyor.",
+  "До таблиці деталей": "Parça tablosuna git",
   "Розрахувати заново з поточними даними (F9)": "Geçerli verilerle yeniden hesapla (F9)",
   "Перерахувати": "Yeniden hesapla",
   "Показ листів": "Levha görünümü",

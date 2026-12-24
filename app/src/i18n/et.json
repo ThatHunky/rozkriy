@@ -104,6 +104,8 @@
   "Перетягніть на лист, на «Новий лист» або в «Не розміщено».": "Lohistage plaadile, nupule „Uus plaat“ või jaotisse „Paigutamata“.",
   "Таблиці змінено після розрахунку; карти нижче — для попередніх даних": "Tabeleid muudeti pärast arvutamist; allolevad lõikeplaanid põhinevad varasematel andmetel",
   "Дані змінились після розрахунку. Карти нижче — для попередніх даних.": "Andmeid muudeti pärast arvutamist. Allolevad lõikeplaanid põhinevad varasematel andmetel.",
+  "Немає жодної заповненої деталі. Карти нижче — для попередніх даних.": "Täielikke detailiridu pole. Allolevad lõikeplaanid põhinevad varasematel andmetel.",
+  "До таблиці деталей": "Detailide tabelisse",
   "Розрахувати заново з поточними даними (F9)": "Arvuta praeguste andmetega uuesti (F9)",
   "Перерахувати": "Arvuta uuesti",
   "Показ листів": "Plaatide kuvamine",

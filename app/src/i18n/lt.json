@@ -104,6 +104,8 @@
   "Перетягніть на лист, на «Новий лист» або в «Не розміщено».": "Nutempkite detalę ant plokštės, ant mygtuko „Nauja plokštė“ arba į skiltį „Neišdėstyta“.",
   "Таблиці змінено після розрахунку; карти нижче — для попередніх даних": "Lentelės pakeistos po skaičiavimo; toliau rodomi ankstesnių duomenų planai",
   "Дані змінились після розрахунку. Карти нижче — для попередніх даних.": "Duomenys pakeisti po skaičiavimo. Toliau rodomi ankstesnių duomenų planai.",
+  "Немає жодної заповненої деталі. Карти нижче — для попередніх даних.": "Nėra nė vienos visiškai užpildytos detalės eilutės. Toliau rodomi ankstesnių duomenų planai.",
+  "До таблиці деталей": "Į detalių lentelę",
   "Розрахувати заново з поточними даними (F9)": "Perskaičiuoti pagal dabartinius duomenis (F9)",
   "Перерахувати": "Perskaičiuoti",
   "Показ листів": "Plokščių rodymas",

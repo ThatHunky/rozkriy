@@ -104,6 +104,8 @@
   "Перетягніть на лист, на «Новий лист» або в «Не розміщено».": "Træk over på en plade, ”Ny plade” eller ”Uplaceret”.",
   "Таблиці змінено після розрахунку; карти нижче — для попередніх даних": "Tabellerne blev ændret efter beregningen; skæreplanerne nedenfor bygger på de tidligere data",
   "Дані змінились після розрахунку. Карти нижче — для попередніх даних.": "Data blev ændret efter beregningen. Skæreplanerne nedenfor bygger på de tidligere data.",
+  "Немає жодної заповненої деталі. Карти нижче — для попередніх даних.": "Der er ingen komplette emnerækker. Skæreplanerne nedenfor bygger på de tidligere data.",
+  "До таблиці деталей": "Til emnetabellen",
   "Розрахувати заново з поточними даними (F9)": "Beregn igen med de aktuelle data (F9)",
   "Перерахувати": "Beregn igen",
   "Показ листів": "Visning af plader",

@@ -104,6 +104,8 @@
   "Перетягніть на лист, на «Новий лист» або в «Не розміщено».": "Sleep naar een plaat, naar “Nieuwe plaat” of naar “Niet geplaatst”.",
   "Таблиці змінено після розрахунку; карти нижче — для попередніх даних": "De tabellen zijn na de berekening gewijzigd; de zaagplannen hieronder zijn gebaseerd op de vorige gegevens",
   "Дані змінились після розрахунку. Карти нижче — для попередніх даних.": "Gegevens gewijzigd na de berekening. De zaagplannen hieronder zijn gebaseerd op de vorige gegevens.",
+  "Немає жодної заповненої деталі. Карти нижче — для попередніх даних.": "Geen volledig ingevulde rijen met onderdelen. De zaagplannen hieronder zijn gebaseerd op de vorige gegevens.",
+  "До таблиці деталей": "Naar de onderdelentabel",
   "Розрахувати заново з поточними даними (F9)": "Herberekenen met de huidige gegevens (F9)",
   "Перерахувати": "Herberekenen",
   "Показ листів": "Plaatweergave",

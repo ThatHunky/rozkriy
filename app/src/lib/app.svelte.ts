@@ -30,7 +30,7 @@ import { withSiteCatalogue } from './catalogue';
 import { inChosenLanguage, shippedName } from './shipped';
 import { NOUNS, count, exportFileName, quoted } from './format';
 import { SITE_BANDS, SITE_MATERIALS } from './site-catalogue';
-import { buildJob, materialLoads, partNumbers } from './job';
+import { buildJob, hasPartsToCut, materialLoads, partNumbers } from './job';
 import { relaunch } from '@tauri-apps/plugin-process';
 import { type BandType, type MaterialDef, type Project, type Settings, newProject, partIsIncomplete, readZoom, seedSettings } from './model';
 import { type Landed, type MoveRequest, movePart, sameLayout } from './moves';
@@ -676,6 +676,11 @@ export class App {
     const r = this.project.result;
     if (!r) return false;
     if (!r.stale) return true;
+    // Nothing to calculate: said at once, not after a «yes» to a question that cannot be carried out.
+    if (!hasPartsToCut(this.project)) {
+      this.noParts();
+      return false;
+    }
     // Text fields (order, client, note) never make a layout stale: only sizes, quantities, grain,
     // band, materials and sheets do, and those would print wrong.
     const yes = await ask(tr`Після розрахунку змінено деталі або листи, тож карта вже не відповідає завданню. Перерахувати? Розкрій буде знайдено заново, а переміщення вручну — втрачено.`, {
@@ -831,12 +836,18 @@ export class App {
   // Calculation and manual moves
   // ----------------------------------------------------------------------------------------------
 
+  /** A calculation was asked for and there is nothing to cut: over to the table where parts are typed. */
+  private noParts(): void {
+    this.screen = 'job';
+    this.notify(tr`Немає жодної заповненої деталі: потрібні довжина, ширина і кількість.`, 'error');
+  }
+
   async calculate(effort: EEffort): Promise<void> {
     if (this.busy) return;
     const project = this.project;
     const job = buildJob(project, effort);
     if (!job.parts.length) {
-      this.notify(tr`Немає жодної заповненої деталі: потрібні довжина, ширина і кількість.`, 'error');
+      this.noParts();
       return;
     }
     const skipped = project.parts.filter((p) => partIsIncomplete(p, project)).length;

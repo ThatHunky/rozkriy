@@ -104,6 +104,8 @@
   "Перетягніть на лист, на «Новий лист» або в «Не розміщено».": "Arrastre la pieza a un tablero, a «Nuevo tablero» o a «Sin colocar».",
   "Таблиці змінено після розрахунку; карти нижче — для попередніх даних": "Se editaron las tablas después del cálculo; los planos de abajo corresponden a los datos anteriores",
   "Дані змінились після розрахунку. Карти нижче — для попередніх даних.": "Los datos cambiaron después del cálculo. Los planos de abajo corresponden a los datos anteriores.",
+  "Немає жодної заповненої деталі. Карти нижче — для попередніх даних.": "Ninguna fila de la tabla de piezas está completa. Los planos de abajo corresponden a los datos anteriores.",
+  "До таблиці деталей": "Ir a la tabla de piezas",
   "Розрахувати заново з поточними даними (F9)": "Recalcular con los datos actuales (F9)",
   "Перерахувати": "Recalcular",
   "Показ листів": "Vista de tableros",

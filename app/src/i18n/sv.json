@@ -104,6 +104,8 @@
   "Перетягніть на лист, на «Новий лист» або в «Не розміщено».": "Dra till en skiva, ”Ny skiva” eller ”Ej placerade”.",
   "Таблиці змінено після розрахунку; карти нижче — для попередніх даних": "Tabellerna har ändrats efter beräkningen; kapplanerna nedan visar tidigare data",
   "Дані змінились після розрахунку. Карти нижче — для попередніх даних.": "Data har ändrats efter beräkningen. Kapplanerna nedan visar tidigare data.",
+  "Немає жодної заповненої деталі. Карти нижче — для попередніх даних.": "Det finns ingen komplett detaljrad. Kapplanerna nedan visar tidigare data.",
+  "До таблиці деталей": "Till detaljtabellen",
   "Розрахувати заново з поточними даними (F9)": "Räkna om med aktuella data (F9)",
   "Перерахувати": "Räkna om",
   "Показ листів": "Visa skivor",

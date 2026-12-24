@@ -104,6 +104,8 @@
   "Перетягніть на лист, на «Новий лист» або в «Не розміщено».": "Auf eine Platte, auf „Neue Platte“ oder unter „Nicht platziert“ ziehen.",
   "Таблиці змінено після розрахунку; карти нижче — для попередніх даних": "Die Tabellen wurden nach der Berechnung geändert. Die Schnittpläne unten beruhen auf den vorherigen Daten",
   "Дані змінились після розрахунку. Карти нижче — для попередніх даних.": "Die Daten wurden nach der Berechnung geändert. Die Schnittpläne unten beruhen auf den vorherigen Daten.",
+  "Немає жодної заповненої деталі. Карти нижче — для попередніх даних.": "Keine vollständigen Teilezeilen. Die Schnittpläne unten beruhen auf den vorherigen Daten.",
+  "До таблиці деталей": "Zur Teiletabelle",
   "Розрахувати заново з поточними даними (F9)": "Mit den aktuellen Daten neu berechnen (F9)",
   "Перерахувати": "Neu rechnen",
   "Показ листів": "Plattenanzeige",

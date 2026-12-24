@@ -4,6 +4,7 @@
   import { app } from '../lib/app.svelte';
   import type { EPart, EPattern, EPlacement, ESolution } from '../lib/engine-types';
   import { NOUNS, dateTimeText, m, m2, nameHasSize, pct, plural, size } from '../lib/format';
+  import { hasPartsToCut } from '../lib/job';
   import type { Landed, MoveRequest, MoveSource, MoveTarget } from '../lib/moves';
   import { allowedTurns, grabOffset, placementIndex, stockUsed } from '../lib/moves';
   import { materialName, numberSheets, sheetLabel } from '../lib/report';
@@ -578,8 +579,13 @@
   <div class="top">
     {#if result.stale}
       <div class="stale" title={tr`Таблиці змінено після розрахунку; карти нижче — для попередніх даних`}>
-        {tr`Дані змінились після розрахунку. Карти нижче — для попередніх даних.`}
-        <Btn variant="primary" title={tr`Розрахувати заново з поточними даними (F9)`} onclick={() => app.calculate('Normal')}>{tr`Перерахувати`}</Btn>
+        {#if hasPartsToCut(app.project)}
+          {tr`Дані змінились після розрахунку. Карти нижче — для попередніх даних.`}
+          <Btn variant="primary" title={tr`Розрахувати заново з поточними даними (F9)`} onclick={() => app.calculate('Normal')}>{tr`Перерахувати`}</Btn>
+        {:else}
+          {tr`Немає жодної заповненої деталі. Карти нижче — для попередніх даних.`}
+          <Btn variant="primary" title={tr`Немає жодної заповненої деталі: потрібні довжина, ширина і кількість.`} onclick={() => (app.screen = 'job')} testid="to-parts">{tr`До таблиці деталей`}</Btn>
+        {/if}
       </div>
     {/if}
     <div class="toolbar">

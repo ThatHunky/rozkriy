@@ -104,6 +104,8 @@
   "Перетягніть на лист, на «Новий лист» або в «Не розміщено».": "Ievelciet detaļu uz plātnes, laukumā “Jauna plātne” vai sadaļā “Neizvietots”.",
   "Таблиці змінено після розрахунку; карти нижче — для попередніх даних": "Tabulas mainītas pēc aprēķina; tālāk redzamās shēmas atbilst iepriekšējiem datiem",
   "Дані змінились після розрахунку. Карти нижче — для попередніх даних.": "Dati pēc aprēķina ir mainīti. Tālāk redzamās shēmas atbilst iepriekšējiem datiem.",
+  "Немає жодної заповненої деталі. Карти нижче — для попередніх даних.": "Nav nevienas aizpildītas detaļas rindas. Tālāk redzamās shēmas atbilst iepriekšējiem datiem.",
+  "До таблиці деталей": "Uz detaļu tabulu",
   "Розрахувати заново з поточними даними (F9)": "Pārrēķināt ar pašreizējiem datiem (F9)",
   "Перерахувати": "Pārrēķināt",
   "Показ листів": "Plātņu attēlojums",

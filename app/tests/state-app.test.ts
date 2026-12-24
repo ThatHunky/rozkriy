@@ -70,6 +70,7 @@ const { newPartRow, newProject, seedSettings } = await import('../src/lib/model'
 const { addMaterial, deleteParts, removeMaterial, setPartField } = await import('../src/lib/reducers');
 const { parseProject, serializeProject, sessionText } = await import('../src/lib/project');
 const { materialName } = await import('../src/lib/report');
+const { hasPartsToCut } = await import('../src/lib/job');
 const { testEngine } = await import('./engine');
 
 type AppT = InstanceType<typeof App>;
@@ -611,6 +612,38 @@ describe('UX review: paste and messages', () => {
     app.paste('1\tШафа\t600\t400\t2\tдуб\n2\tШафа\t700\t300\t1\tдуб\n');
     expect(app.mapping?.mapping).toEqual([null, null, 'length', 'width', 'qty', null]);
     expect(app.mapping?.skipFirst).toBe(false);
+  });
+});
+
+describe('maps of a job whose parts are all gone', () => {
+  it('«Перерахувати» and printing lead to the parts table, with no question that cannot be carried out', async () => {
+    const app = await started();
+    app.edit((p) => ({ ...p, parts: job().parts }), 'Рядок');
+    await app.calculate('Normal');
+    expect(app.screen).toBe('layout');
+    const maps = app.project.result;
+    app.edit((p) => deleteParts(p, p.parts.map((r) => r.id)), 'Видалено');
+    h.asked = [];
+    for (const go of [() => app.calculate('Normal'), () => app.print(), () => app.savePdf(), () => app.exportXlsx()]) {
+      app.screen = 'layout';
+      app.closeToast();
+      await go();
+      expect(app.screen).toBe('job');
+      expect(app.toast?.text).toBe('Немає жодної заповненої деталі: потрібні довжина, ширина і кількість.');
+    }
+    expect(h.asked).toEqual([]);
+    // The maps are kept, outdated, until there is something to calculate.
+    expect(app.project.result?.solution).toBe(maps?.solution);
+    expect(app.project.result?.stale).toBe(true);
+    app.undo();
+    expect(app.project.result?.stale).toBe(false);
+  });
+
+  it('a row without a size, or of a material the job lacks, is nothing to cut', () => {
+    const p = job();
+    expect(hasPartsToCut(p)).toBe(true);
+    expect(hasPartsToCut({ ...p, parts: p.parts.map((r) => ({ ...r, width: null })) })).toBe(false);
+    expect(hasPartsToCut({ ...p, materials: [] })).toBe(false);
   });
 });
 

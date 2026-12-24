@@ -104,6 +104,8 @@
   "Перетягніть на лист, на «Новий лист» або в «Не розміщено».": "Vedä osaa levylle, ”Uusi levy” -painikkeeseen tai ”Sijoittamatta”-luetteloon.",
   "Таблиці змінено після розрахунку; карти нижче — для попередніх даних": "Taulukoita on muokattu laskennan jälkeen; alla olevat kaaviot perustuvat aiempiin tietoihin",
   "Дані змінились після розрахунку. Карти нижче — для попередніх даних.": "Tietoja on muutettu laskennan jälkeen. Alla olevat kaaviot perustuvat aiempiin tietoihin.",
+  "Немає жодної заповненої деталі. Карти нижче — для попередніх даних.": "Ei täytettyjä osarivejä. Alla olevat kaaviot perustuvat aiempiin tietoihin.",
+  "До таблиці деталей": "Osataulukkoon",
   "Розрахувати заново з поточними даними (F9)": "Laske nykyisillä tiedoilla uudelleen (F9)",
   "Перерахувати": "Laske uudelleen",
   "Показ листів": "Levyjen näyttö",

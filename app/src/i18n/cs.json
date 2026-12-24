@@ -104,6 +104,8 @@
   "Перетягніть на лист, на «Новий лист» або в «Не розміщено».": "Přetáhněte na desku, na „Nová deska“ nebo do části „Neumístěno“.",
   "Таблиці змінено після розрахунку; карти нижче — для попередніх даних": "Tabulky byly po výpočtu změněny; níže jsou plány pro předchozí data",
   "Дані змінились після розрахунку. Карти нижче — для попередніх даних.": "Data se po výpočtu změnila. Níže jsou plány pro předchozí data.",
+  "Немає жодної заповненої деталі. Карти нижче — для попередніх даних.": "Žádný řádek dílce není úplný. Níže jsou plány pro předchozí data.",
+  "До таблиці деталей": "Do tabulky dílců",
   "Розрахувати заново з поточними даними (F9)": "Přepočítat podle aktuálních dat (F9)",
   "Перерахувати": "Přepočítat",
   "Показ листів": "Zobrazení desek",

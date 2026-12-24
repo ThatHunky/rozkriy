@@ -104,6 +104,8 @@
   "Перетягніть на лист, на «Новий лист» або в «Не розміщено».": "Húzza egy táblára, az „Új tábla” gombra vagy a „Kimaradt” részre.",
   "Таблиці змінено після розрахунку; карти нижче — для попередніх даних": "A táblázatok a számítás után módosultak. Az alábbi szabástérképek a korábbi adatok alapján készültek",
   "Дані змінились після розрахунку. Карти нижче — для попередніх даних.": "Az adatok a számítás után módosultak. Az alábbi szabástérképek a korábbi adatok alapján készültek.",
+  "Немає жодної заповненої деталі. Карти нижче — для попередніх даних.": "Nincs egyetlen teljes alkatrészsor sem. Az alábbi szabástérképek a korábbi adatok alapján készültek.",
+  "До таблиці деталей": "Az alkatrésztáblához",
   "Розрахувати заново з поточними даними (F9)": "Újraszámítás a jelenlegi adatokkal (F9)",
   "Перерахувати": "Újraszámítás",
   "Показ листів": "Táblák megjelenítése",

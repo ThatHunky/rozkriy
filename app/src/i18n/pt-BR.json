@@ -104,6 +104,8 @@
   "Перетягніть на лист, на «Новий лист» або в «Не розміщено».": "Arraste para uma chapa, para “Nova chapa” ou para “Sem posição”.",
   "Таблиці змінено після розрахунку; карти нижче — для попередніх даних": "As tabelas foram alteradas após o cálculo; os planos abaixo usam os dados anteriores",
   "Дані змінились після розрахунку. Карти нижче — для попередніх даних.": "Os dados foram alterados após o cálculo. Os planos abaixo usam os dados anteriores.",
+  "Немає жодної заповненої деталі. Карти нижче — для попередніх даних.": "Nenhuma linha de peças está completa. Os planos abaixo usam os dados anteriores.",
+  "До таблиці деталей": "Ir para a tabela de peças",
   "Розрахувати заново з поточними даними (F9)": "Recalcular com os dados atuais (F9)",
   "Перерахувати": "Recalcular",
   "Показ листів": "Exibição das chapas",

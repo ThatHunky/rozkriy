@@ -101,11 +101,18 @@ export function orphanParts(project: Project): number {
   return project.parts.filter((p) => !ids.has(p.material) && !partIsBlank(p)).length;
 }
 
+const partIsCut = (project: Project, p: PartRow) => partIsValid(p) && !!materialById(project, p.material);
+
+/** Whether the job has a part to calculate: `buildJob` takes the same rows. */
+export function hasPartsToCut(project: Project): boolean {
+  return project.parts.some((p) => partIsCut(project, p));
+}
+
 /** The engine job for the current tables. Rows that are not valid yet are left out (the table
  *  marks them); materials with no parts are left out; parts of a material that is not in the
  *  project are left out (`orphanParts` counts them). */
 export function buildJob(project: Project, effort: EEffort): EJob {
-  const parts = project.parts.filter(partIsValid).filter((p) => materialById(project, p.material));
+  const parts = project.parts.filter((p) => partIsCut(project, p));
   const used = new Set(parts.map((p) => p.material));
   const materials = project.materials.filter((m) => used.has(m.id));
   const stock: EStockRow[] = [];

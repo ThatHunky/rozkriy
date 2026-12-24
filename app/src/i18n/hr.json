@@ -104,6 +104,8 @@
   "Перетягніть на лист, на «Новий лист» або в «Не розміщено».": "Povucite na ploču, na „Nova ploča” ili u „Neraspoređeno”.",
   "Таблиці змінено після розрахунку; карти нижче — для попередніх даних": "Tablice su izmijenjene nakon izračuna; sheme ispod prikazuju prethodne podatke",
   "Дані змінились після розрахунку. Карти нижче — для попередніх даних.": "Podaci su se promijenili nakon izračuna. Sheme ispod prikazuju prethodne podatke.",
+  "Немає жодної заповненої деталі. Карти нижче — для попередніх даних.": "Nema nijednog ispunjenog elementa. Sheme ispod prikazuju prethodne podatke.",
+  "До таблиці деталей": "Na tablicu elemenata",
   "Розрахувати заново з поточними даними (F9)": "Ponovno izračunaj prema trenutačnim podacima (F9)",
   "Перерахувати": "Preračunaj",
   "Показ листів": "Prikaz ploča",

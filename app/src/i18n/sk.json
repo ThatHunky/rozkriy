@@ -104,6 +104,8 @@
   "Перетягніть на лист, на «Новий лист» або в «Не розміщено».": "Presuňte na tabuľu, na „Nová tabuľa“ alebo do časti „Neumiestnené“.",
   "Таблиці змінено після розрахунку; карти нижче — для попередніх даних": "Tabuľky sa po výpočte zmenili; nárezové plány nižšie vychádzajú z predchádzajúcich údajov",
   "Дані змінились після розрахунку. Карти нижче — для попередніх даних.": "Údaje sa po výpočte zmenili. Nárezové plány nižšie vychádzajú z predchádzajúcich údajov.",
+  "Немає жодної заповненої деталі. Карти нижче — для попередніх даних.": "Žiadny riadok dielca nie je úplný. Nárezové plány nižšie vychádzajú z predchádzajúcich údajov.",
+  "До таблиці деталей": "Do tabuľky dielcov",
   "Розрахувати заново з поточними даними (F9)": "Prepočítať s aktuálnymi údajmi (F9)",
   "Перерахувати": "Prepočítať",
   "Показ листів": "Zobrazenie tabúľ",

@@ -104,6 +104,8 @@
   "Перетягніть на лист, на «Новий лист» або в «Не розміщено».": "Drag onto a sheet, onto “New sheet”, or into “Not placed”.",
   "Таблиці змінено після розрахунку; карти нижче — для попередніх даних": "Tables were edited after calculation; the diagrams below are for the previous data",
   "Дані змінились після розрахунку. Карти нижче — для попередніх даних.": "Data changed after calculation. The diagrams below are for the previous data.",
+  "Немає жодної заповненої деталі. Карти нижче — для попередніх даних.": "No complete part rows. The diagrams below are for the previous data.",
+  "До таблиці деталей": "Go to the parts table",
   "Розрахувати заново з поточними даними (F9)": "Recalculate with the current data (F9)",
   "Перерахувати": "Recalculate",
   "Показ листів": "Sheet display",

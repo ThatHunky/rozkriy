@@ -104,6 +104,8 @@
   "Перетягніть на лист, на «Новий лист» або в «Не розміщено».": "Seret ke lembar, ke “Lembar baru”, atau ke “Belum ditempatkan”.",
   "Таблиці змінено після розрахунку; карти нижче — для попередніх даних": "Tabel berubah setelah perhitungan; pola di bawah masih dari data lama",
   "Дані змінились після розрахунку. Карти нижче — для попередніх даних.": "Data berubah setelah perhitungan. Pola di bawah masih dari data lama.",
+  "Немає жодної заповненої деталі. Карти нижче — для попередніх даних.": "Tidak ada komponen yang lengkap. Pola di bawah masih dari data lama.",
+  "До таблиці деталей": "Ke tabel komponen",
   "Розрахувати заново з поточними даними (F9)": "Hitung ulang dengan data saat ini (F9)",
   "Перерахувати": "Hitung ulang",
   "Показ листів": "Tampilan lembar",

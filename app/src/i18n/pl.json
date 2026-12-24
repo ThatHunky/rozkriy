@@ -104,6 +104,8 @@
   "Перетягніть на лист, на «Новий лист» або в «Не розміщено».": "Przeciągnij na płytę, na „Nowa płyta” lub do „Nie ułożono”.",
   "Таблиці змінено після розрахунку; карти нижче — для попередніх даних": "Tabele zmieniono po obliczeniu; poniższe plany dotyczą poprzednich danych",
   "Дані змінились після розрахунку. Карти нижче — для попередніх даних.": "Dane zmieniono po obliczeniu. Poniższe plany dotyczą poprzednich danych.",
+  "Немає жодної заповненої деталі. Карти нижче — для попередніх даних.": "Brak kompletnych wierszy formatek. Poniższe plany dotyczą poprzednich danych.",
+  "До таблиці деталей": "Do tabeli formatek",
   "Розрахувати заново з поточними даними (F9)": "Przelicz z użyciem bieżących danych (F9)",
   "Перерахувати": "Przelicz",
   "Показ листів": "Widok płyt",

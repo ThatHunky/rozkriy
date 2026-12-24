@@ -104,6 +104,8 @@
   "Перетягніть на лист, на «Новий лист» або в «Не розміщено».": "Povlecite na ploščo, na »Nova plošča« ali v »Nerazporejeno«.",
   "Таблиці змінено після розрахунку; карти нижче — для попередніх даних": "Tabele so bile spremenjene po izračunu; spodnji načrti so za prejšnje podatke",
   "Дані змінились після розрахунку. Карти нижче — для попередніх даних.": "Podatki so se po izračunu spremenili. Spodnji načrti so za prejšnje podatke.",
+  "Немає жодної заповненої деталі. Карти нижче — для попередніх даних.": "Ni nobene izpolnjene vrstice dela. Spodnji načrti so za prejšnje podatke.",
+  "До таблиці деталей": "Na tabelo delov",
   "Розрахувати заново з поточними даними (F9)": "Preračunaj s trenutnimi podatki (F9)",
   "Перерахувати": "Preračunaj",
   "Показ листів": "Prikaz plošč",

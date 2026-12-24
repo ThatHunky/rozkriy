@@ -104,6 +104,8 @@
   "Перетягніть на лист, на «Новий лист» або в «Не розміщено».": "Dra delen til en plate, til «Ny plate» eller til «Ikke plassert».",
   "Таблиці змінено після розрахунку; карти нижче — для попередніх даних": "Tabellene ble endret etter beregningen. Kappeplanene nedenfor bygger på de tidligere dataene",
   "Дані змінились після розрахунку. Карти нижче — для попередніх даних.": "Dataene ble endret etter beregningen. Kappeplanene nedenfor bygger på de tidligere dataene.",
+  "Немає жодної заповненої деталі. Карти нижче — для попередніх даних.": "Ingen komplette delrader. Kappeplanene nedenfor bygger på de tidligere dataene.",
+  "До таблиці деталей": "Til deletabellen",
   "Розрахувати заново з поточними даними (F9)": "Beregn igjen med gjeldende data (F9)",
   "Перерахувати": "Beregn igjen",
   "Показ листів": "Visning av plater",

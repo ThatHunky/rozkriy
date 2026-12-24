@@ -104,6 +104,8 @@
   "Перетягніть на лист, на «Новий лист» або в «Не розміщено».": "Trascina il pezzo su un pannello, su «Nuovo pannello» o tra i pezzi non piazzati.",
   "Таблиці змінено після розрахунку; карти нижче — для попередніх даних": "Le tabelle sono state modificate dopo il calcolo; gli schemi sotto si riferiscono ai dati precedenti",
   "Дані змінились після розрахунку. Карти нижче — для попередніх даних.": "I dati sono cambiati dopo il calcolo. Gli schemi sotto si riferiscono ai dati precedenti.",
+  "Немає жодної заповненої деталі. Карти нижче — для попередніх даних.": "Nessuna riga di pezzi completa. Gli schemi sotto si riferiscono ai dati precedenti.",
+  "До таблиці деталей": "Vai alla tabella dei pezzi",
   "Розрахувати заново з поточними даними (F9)": "Ricalcola con i dati attuali (F9)",
   "Перерахувати": "Ricalcola",
   "Показ листів": "Visualizzazione pannelli",
