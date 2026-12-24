@@ -67,7 +67,7 @@ vi.mock('@tauri-apps/plugin-updater', () => ({ check: async () => null }));
 
 const { App, SAVE_RETRY_MS } = await import('../src/lib/app.svelte');
 const { newPartRow, newProject, seedSettings } = await import('../src/lib/model');
-const { addMaterial, setPartField } = await import('../src/lib/reducers');
+const { addMaterial, deleteParts, removeMaterial, setPartField } = await import('../src/lib/reducers');
 const { parseProject, serializeProject, sessionText } = await import('../src/lib/project');
 const { testEngine } = await import('./engine');
 
@@ -610,5 +610,23 @@ describe('UX review: paste and messages', () => {
     app.paste('1\tШафа\t600\t400\t2\tдуб\n2\tШафа\t700\t300\t1\tдуб\n');
     expect(app.mapping?.mapping).toEqual([null, null, 'length', 'width', 'qty', null]);
     expect(app.mapping?.skipFirst).toBe(false);
+  });
+});
+
+describe('a material taken out together with its parts', () => {
+  it('is one step back, and its rows leave the selection', async () => {
+    const app = await started();
+    const two = addMaterial(job(), app.settings.materials[1]);
+    const other = { ...newPartRow(two.materials[1].id, 'any'), length: 500, width: 300, qty: 1 };
+    app.edit(() => ({ ...two, parts: [...two.parts, other] }), 'Деталі');
+    const [gone, kept] = app.project.parts.map((r) => r.id);
+    app.selection = [gone, kept];
+    app.edit((p) => removeMaterial(deleteParts(p, [gone]), 'ply4'), 'Прибрано');
+    app.dropGoneSelection();
+    expect(app.project.materials.map((m) => m.id)).toEqual([two.materials[1].id]);
+    expect(app.selection).toEqual([kept]);
+    app.undo();
+    expect(app.project.parts.map((r) => r.id)).toEqual([gone, kept]);
+    expect(app.project.materials).toHaveLength(2);
   });
 });

@@ -8,6 +8,7 @@
   import { keys } from '../lib/platform';
   import { addStockRow, deleteStockRow, setStockRow, setStockTrim, setUnlimited } from '../lib/reducers';
   import Btn from './Btn.svelte';
+  import DelBtn from './DelBtn.svelte';
 
   let { material }: { material: MaterialDef } = $props();
 
@@ -133,6 +134,11 @@
   {#if stock.rows.length}
     <table class="plain rows">
       <thead>
+        <tr class="group">
+          <th colspan="3"></th>
+          <th colspan="4" class="trimhead" title={tr`Обрізка країв листа, мм: скільки зрізати зліва (Л), зверху (В), справа (П) і знизу (Н), перш ніж різати деталі`}>{tr`Обрізка, мм`}</th>
+          <th></th>
+        </tr>
         <tr>
           <th title={tr`Довжина листа, мм (уздовж волокна)`}>{tr`Довж.`}</th>
           <th title={tr`Ширина листа, мм`}>{tr`Шир.`}</th>
@@ -140,7 +146,7 @@
           {#each sides as [side, short, long] (side)}
             <th title={tr`Обрізка ${long}, мм (включає пропил)`}>{short}</th>
           {/each}
-          <th title={tr`Кнопка «×» у рядку видаляє його`}></th>
+          <th title={tr`Кошик у рядку видаляє його`}></th>
         </tr>
       </thead>
       <tbody>
@@ -170,7 +176,7 @@
               </td>
             {/each}
             <td>
-              <button class="del" title={tr`Видалити цей рядок листів`} onclick={() => app.edit((p) => deleteStockRow(p, material.id, r.id), () => tr`Видалено листи`)}>×</button>
+              <DelBtn title={tr`Видалити цей рядок листів`} onclick={() => app.edit((p) => deleteStockRow(p, material.id, r.id), () => tr`Видалено листи`)} />
             </td>
           </tr>
         {/each}
@@ -245,11 +251,14 @@
     padding: 2px 2px;
   }
 
-  .del {
-    border: none;
-    background: transparent;
-    color: var(--muted);
-    font-size: 16px;
+  .rows tr.group th {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  .rows th.trimhead {
+    text-align: center;
+    border-bottom: 1px solid var(--line-strong);
   }
 
   .small {

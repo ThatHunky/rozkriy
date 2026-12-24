@@ -9,6 +9,7 @@
   import { addPartRow, deleteParts, patchParts, setPartField, setPartsBand, setPartsSides, type PartField } from '../lib/reducers';
   import { isTableText, parseSideCounts, sidesFor } from '../lib/paste';
   import Btn from './Btn.svelte';
+  import DelBtn from './DelBtn.svelte';
   import { keys, shortcutKey } from '../lib/platform';
   import { partNumbers } from '../lib/job';
 
@@ -150,12 +151,38 @@
     }
   }
 
-  function removeSelected() {
-    if (!app.selection.length) return;
-    const n = app.selection.length;
-    app.edit((p) => deleteParts(p, app.selection), () => tr`Видалено рядків: ${n}`);
-    app.selection = [];
+  /** The box beside the number: marks one row more, or with Shift all from the last one marked. */
+  function markRow(e: MouseEvent & { currentTarget: HTMLInputElement }, i: number) {
+    const id = parts[i].id;
+    const from = e.shiftKey ? parts.findIndex((p) => p.id === anchor) : -1;
+    if (from >= 0) {
+      const range = parts.slice(Math.min(from, i), Math.max(from, i) + 1).map((p) => p.id);
+      app.selection = [...new Set([...app.selection, ...range])];
+    } else {
+      app.selection = selected.has(id) ? app.selection.filter((x) => x !== id) : [...app.selection, id];
+      anchor = id;
+    }
+    // The browser has flipped the box by itself; a row that Shift left marked must keep its tick.
+    e.currentTarget.checked = selected.has(id);
   }
+
+  const allMarked = $derived(parts.length > 0 && parts.every((p) => selected.has(p.id)));
+
+  /** No question before it: the message says how to bring the rows back. The keyboard goes on from
+   *  the row that took the place of the first one deleted. */
+  async function removeRows(ids: string[]) {
+    const before = app.project;
+    const gone = new Set(ids);
+    const at = parts.findIndex((p) => gone.has(p.id));
+    app.edit((p) => deleteParts(p, gone), () => tr`Видалено рядків: ${ids.length}`);
+    if (app.project === before) return;
+    app.dropGoneSelection();
+    app.notify(keys(tr`Видалено рядків: ${ids.length}. Ctrl+Z — повернути.`));
+    await tick();
+    tableEl?.querySelector<HTMLElement>(`[data-head="${Math.min(at, parts.length - 1)}"]`)?.focus({ preventScroll: true });
+  }
+
+  const removeSelected = () => app.selection.length && removeRows(app.selection);
 
   function patchSelected(patch: Partial<Omit<PartRow, 'id'>>, label: () => string) {
     app.edit((p) => patchParts(p, app.selection, patch), label);
@@ -311,8 +338,10 @@
   }
 
   async function clearAll() {
+    const asked = app.project.parts;
     if (!parts.length) return;
-    if (!(await ask(keys(tr`Очистити таблицю деталей (${count(parts.length, NOUNS.row)})? Це можна скасувати (Ctrl+Z).`), { okLabel: tr`Очистити` }))) return;
+    if (!(await ask(keys(tr`Видалити всі деталі з таблиці (${count(parts.length, NOUNS.row)})? Це можна скасувати (Ctrl+Z).`), { okLabel: tr`Видалити всі` }))) return;
+    if (app.project.parts !== asked) return; // another job was opened under the question
     app.edit((p) => ({ ...p, parts: [], result: p.result ? { ...p.result, stale: true } : null }), () => tr`Очищено таблицю`);
     app.selection = [];
   }
@@ -363,8 +392,7 @@
   <div class="toolbar">
     <h2 title={keys(tr`Деталі завдання. Вставка з Excel: Ctrl+V у таблиці (за назвами стовпців)`)}>{tr`Деталі`}</h2>
     <div class="right">
-      <Btn variant="quiet" title={tr`Вибрати всі рядки, щоб змінити, скопіювати або видалити їх разом`} onclick={() => (app.selection = parts.map((p) => p.id))}>{tr`Вибрати всі`}</Btn>
-      <Btn variant="quiet" title={tr`Видалити всі рядки деталей (Ctrl+Z поверне)`} onclick={clearAll}>{tr`Очистити`}</Btn>
+      <Btn variant="danger" title={keys(tr`Видалити всі рядки деталей (Ctrl+Z поверне)`)} disabled={!parts.length} onclick={clearAll}>{tr`Видалити всі`}</Btn>
     </div>
   </div>
   <!-- One line kept for the bulk bar whether rows are selected or not: selecting a row never moves
@@ -413,7 +441,7 @@
         <Btn variant="quiet" title={tr`Прибрати виділення з рядків; самі рядки лишаються в таблиці`} onclick={() => (app.selection = [])}>{tr`Зняти вибір`}</Btn>
       </div>
     {:else}
-      <span class="hint muted">{keys(tr`Клацніть номер рядка, щоб вибрати (Shift, Ctrl — кілька). Ctrl+C — копіювати вибрані, Ctrl+V — вставити з Excel.`)}</span>
+      <span class="hint muted">{keys(tr`Позначте рядки, щоб змінити, скопіювати або видалити їх разом. Ctrl+V — вставити таблицю з Excel.`)}</span>
     {/if}
   </div>
 
@@ -434,10 +462,21 @@
         <col class="c-order" />
         <col class="c-client" />
         <col />
+        <col class="c-del" />
       </colgroup>
       <thead>
         <tr>
-          <th class="n" title={tr`Номер деталі: так вона позначена на карті розкрою`}>{tr`№`}</th>
+          <th class="n" title={tr`Номер деталі: так вона позначена на карті розкрою`}>
+            <input
+              type="checkbox"
+              title={tr`Вибрати всі рядки, щоб змінити, скопіювати або видалити їх разом`}
+              aria-label={tr`Вибрати всі`}
+              disabled={!parts.length}
+              checked={allMarked}
+              indeterminate={app.selection.length > 0 && !allMarked}
+              onchange={(e) => (app.selection = e.currentTarget.checked ? parts.map((p) => p.id) : [])}
+              onkeydown={(e) => e.key === 'Delete' && removeSelected()} />{tr`№`}
+          </th>
           <th title={sortTitle('material')} aria-sort={ariaSort('material')}><button onclick={() => sortBy('material')} title={sortTitle('material')}>{tr`Матеріал`}{sortMark('material')}</button></th>
           <th title={sortTitle('length')} aria-sort={ariaSort('length')}><button onclick={() => sortBy('length')} title={sortTitle('length')}>{narrow(tr`Довжина`, tr`Довж.`)}{sortMark('length')}</button></th>
           <th title={sortTitle('width')} aria-sort={ariaSort('width')}><button onclick={() => sortBy('width')} title={sortTitle('width')}>{narrow(tr`Ширина`, tr`Шир.`)}{sortMark('width')}</button></th>
@@ -448,12 +487,20 @@
           <th title={sortTitle('order')} aria-sort={ariaSort('order')}><button onclick={() => sortBy('order')} title={sortTitle('order')}>{tr`Замовлення`}{sortMark('order')}</button></th>
           <th title={sortTitle('client')} aria-sort={ariaSort('client')}><button onclick={() => sortBy('client')} title={sortTitle('client')}>{tr`Клієнт`}{sortMark('client')}</button></th>
           <th title={tr`Будь-яка примітка до деталі: друкується в переліку деталей на карті`}>{tr`Примітка`}</th>
+          <th class="del" title={tr`Кошик у рядку видаляє його`}></th>
         </tr>
       </thead>
       <tbody>
         {#each parts as r, i (r.id)}
           <tr class:sel={selected.has(r.id)} class:invalid={partIsIncomplete(r, app.project)}>
             <td class="n">
+              <input
+                type="checkbox"
+                tabindex="-1"
+                title={tr`Позначити рядок ${i + 1}, щоб змінити, скопіювати або видалити його разом з іншими (Shift — усі рядки до нього)`}
+                checked={selected.has(r.id)}
+                onclick={(e) => markRow(e, i)}
+                onkeydown={(e) => rowHeadKey(e, i)} />
               <button
                 class="head"
                 data-head={i}
@@ -472,9 +519,9 @@
                 {/if}
               </select>
             </td>
-            <td><input class="numcell" class:bad={isBad(r, 'length')} class:warn={!!oversized.get(r.id)?.length} inputmode="decimal" data-row={i} data-col={1} title={numTitle(r, 'length', tr`Довжина: потрібне додатне число, мм. Рядок не розраховується.`, tr`Довжина, мм (уздовж волокна)`)} value={cellText(r, 'length')} oninput={(e) => onNum(e, r.id, 'length', () => tr`Довжина`)} onblur={() => blurNum(r, 'length')} onkeydown={(e) => onCellKey(e, i, 1)} /></td>
-            <td><input class="numcell" class:bad={isBad(r, 'width')} class:warn={!!oversized.get(r.id)?.width} inputmode="decimal" data-row={i} data-col={2} title={numTitle(r, 'width', tr`Ширина: потрібне додатне число, мм. Рядок не розраховується.`, tr`Ширина, мм (поперек волокна)`)} value={cellText(r, 'width')} oninput={(e) => onNum(e, r.id, 'width', () => tr`Ширина`)} onblur={() => blurNum(r, 'width')} onkeydown={(e) => onCellKey(e, i, 2)} /></td>
-            <td><input class="numcell qty" class:bad={isBad(r, 'qty')} inputmode="numeric" data-row={i} data-col={3} title={isBad(r, 'qty') ? tr`Кількість: потрібне ціле число від 1 до 100 000. Рядок не розраховується.` : tr`Кількість, шт`} value={cellText(r, 'qty')} oninput={(e) => onNum(e, r.id, 'qty', () => tr`Кількість`)} onblur={() => blurNum(r, 'qty')} onkeydown={(e) => onCellKey(e, i, 3)} /></td>
+            <td><input class="numcell" class:bad={isBad(r, 'length')} class:need={r.length == null} class:warn={!!oversized.get(r.id)?.length} inputmode="decimal" data-row={i} data-col={1} title={numTitle(r, 'length', tr`Довжина: потрібне додатне число, мм. Рядок не розраховується.`, tr`Довжина, мм (уздовж волокна)`)} value={cellText(r, 'length')} oninput={(e) => onNum(e, r.id, 'length', () => tr`Довжина`)} onblur={() => blurNum(r, 'length')} onkeydown={(e) => onCellKey(e, i, 1)} /></td>
+            <td><input class="numcell" class:bad={isBad(r, 'width')} class:need={r.width == null} class:warn={!!oversized.get(r.id)?.width} inputmode="decimal" data-row={i} data-col={2} title={numTitle(r, 'width', tr`Ширина: потрібне додатне число, мм. Рядок не розраховується.`, tr`Ширина, мм (поперек волокна)`)} value={cellText(r, 'width')} oninput={(e) => onNum(e, r.id, 'width', () => tr`Ширина`)} onblur={() => blurNum(r, 'width')} onkeydown={(e) => onCellKey(e, i, 2)} /></td>
+            <td><input class="numcell qty" class:bad={isBad(r, 'qty')} class:need={r.qty == null} inputmode="numeric" data-row={i} data-col={3} title={isBad(r, 'qty') ? tr`Кількість: потрібне ціле число від 1 до 100 000. Рядок не розраховується.` : tr`Кількість, шт`} value={cellText(r, 'qty')} oninput={(e) => onNum(e, r.id, 'qty', () => tr`Кількість`)} onblur={() => blurNum(r, 'qty')} onkeydown={(e) => onCellKey(e, i, 3)} /></td>
             <td>
               <select data-row={i} data-col={4} title={GRAINS.find((g) => g.v === r.grain)?.title} value={r.grain} onchange={(e) => set(r.id, 'grain', e.currentTarget.value as Grain, () => tr`Волокно`)} onkeydown={(e) => onCellKey(e, i, 4)}>
                 {#each GRAINS as g (g.v)}<option value={g.v} title={g.title}>{g.label}</option>{/each}
@@ -504,6 +551,7 @@
             <td><input data-row={i} data-col={7} title={textTitle(r.order, tr`Замовлення`, tr`Номер замовлення деталі: друкується в переліку деталей на карті`)} value={r.order} oninput={(e) => set(r.id, 'order', e.currentTarget.value, () => tr`Замовлення`)} onkeydown={(e) => onCellKey(e, i, 7)} /></td>
             <td><input data-row={i} data-col={8} title={textTitle(r.client, tr`Клієнт`, tr`Клієнт, для якого деталь: друкується в переліку деталей на карті`)} value={r.client} oninput={(e) => set(r.id, 'client', e.currentTarget.value, () => tr`Клієнт`)} onkeydown={(e) => onCellKey(e, i, 8)} /></td>
             <td><input data-row={i} data-col={9} title={textTitle(r.note, tr`Примітка`, tr`Будь-яка примітка до деталі: друкується в переліку деталей на карті`)} value={r.note} oninput={(e) => set(r.id, 'note', e.currentTarget.value, () => tr`Примітка`)} onkeydown={(e) => onCellKey(e, i, 9)} /></td>
+            <td class="del"><DelBtn title={tr`Видалити рядок ${i + 1}`} testid="delete-row" untabbed onclick={() => removeRows([r.id])} /></td>
           </tr>
         {/each}
       </tbody>
@@ -599,11 +647,16 @@
     width: 100%;
     table-layout: fixed;
     /* Below this the text columns would be too narrow to type in: the grid scrolls instead. */
-    min-width: 900px;
+    min-width: 930px;
   }
 
+  /* The box, and a number of three digits. */
   col.c-n {
-    width: 36px;
+    width: 50px;
+  }
+
+  col.c-del {
+    width: 30px;
   }
 
   /* «ФК 18 мм 2500×1250» on one line; longer names wrap. */
@@ -635,11 +688,11 @@
   }
 
   col.c-order {
-    width: 8%;
+    width: 8.2%;
   }
 
   col.c-client {
-    width: 8.5%;
+    width: 6.3%;
   }
 
   th {
@@ -746,6 +799,13 @@
   }
 
 
+  /* An empty size or quantity the calculation waits for: a box, so it is seen that one types here. */
+  td input.need:not(:focus) {
+    box-shadow: inset 0 0 0 1px var(--line-strong);
+    border-radius: 4px;
+    background: #fff;
+  }
+
   :global(td input.bad) {
     background: var(--error-soft) !important;
   }
@@ -759,11 +819,41 @@
   }
 
   td.n {
-    width: 40px;
+    white-space: nowrap;
+  }
+
+  th.n {
+    padding-inline-start: 0;
+  }
+
+  th.n input,
+  td.n input {
+    width: 14px;
+    height: 14px;
+    margin: 0;
+    margin-inline: 5px 4px;
+    vertical-align: -2px;
+    accent-color: var(--accent);
+  }
+
+  /* On a narrow window the table scrolls sideways: the bin stays in sight. */
+  th.del,
+  td.del {
+    position: sticky;
+    inset-inline-end: 0;
+    text-align: center;
+  }
+
+  th.del {
+    z-index: 2;
+  }
+
+  td.del {
+    background: var(--panel);
   }
 
   .head {
-    width: 100%;
+    width: calc(100% - 23px);
     border: none;
     background: transparent;
     padding: 4px 6px;

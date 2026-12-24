@@ -1,6 +1,6 @@
 [package]
 name = "rozkriy"
-version = "0.2.1"
+version = "0.2.2"
 description = "Розкрій: a sheet-cutting optimiser for workshops (desktop shell)"
 edition = "2024"
 license = "GPL-3.0-only"

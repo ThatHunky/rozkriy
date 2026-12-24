@@ -314,12 +314,17 @@ export class App {
     this.afterTimeTravel();
   }
 
+  /** Rows that are gone leave the selection: what is said and done about it counts rows there are. */
+  dropGoneSelection(): void {
+    const ids = new Set(this.project.parts.map((r) => r.id));
+    if (this.selection.some((id) => !ids.has(id))) this.selection = this.selection.filter((id) => ids.has(id));
+  }
+
   /** After an undo or redo: no selection of rows that are gone, and the catalogue again holds every
    *  material and band type the job uses (Settings may have deleted one since). */
   private afterTimeTravel(): void {
     this.cellDrafts = {};
-    const ids = new Set(this.project.parts.map((r) => r.id));
-    if (this.selection.some((id) => !ids.has(id))) this.selection = this.selection.filter((id) => ids.has(id));
+    this.dropGoneSelection();
     const back = [...new Set(this.project.parts.map((r) => r.band))]
       .filter((id) => id && !this.settings.bands.some((b) => b.id === id))
       .map((id) => this.retiredBands.get(id))

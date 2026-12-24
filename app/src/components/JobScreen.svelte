@@ -5,7 +5,9 @@
   import { NOUNS, count, number, typedNumber } from '../lib/format';
   import { materialLoads } from '../lib/job';
   import { MAX_MM, type MaterialDef, partIsIncomplete } from '../lib/model';
-  import { addMaterial, removeMaterial, setMinStrip, setProjectField } from '../lib/reducers';
+  import { ask } from '../lib/host';
+  import { keys } from '../lib/platform';
+  import { addMaterial, deleteParts, removeMaterial, setMinStrip, setProjectField } from '../lib/reducers';
   import Btn from './Btn.svelte';
   import MaterialPicker from './MaterialPicker.svelte';
   import PartsTable from './PartsTable.svelte';
@@ -38,12 +40,17 @@
     app.activeMaterial = m.id;
   }
 
-  function remove(id: string, name: string) {
-    if (app.project.parts.some((p) => p.material === id)) {
-      app.notify(tr`«${name}» має деталі в таблиці: спершу змініть їм матеріал або видаліть їх.`, 'error');
-      return;
+  /** A material leaves the job with its parts, after a question that says how many there are. */
+  async function remove(id: string, name: string) {
+    const asked = app.project.parts;
+    const rows = asked.filter((p) => p.material === id);
+    if (rows.length) {
+      const question = keys(tr`«${name}» має деталі в таблиці: ${count(rows.length, NOUNS.row)}. Прибрати матеріал разом із ними? Це можна скасувати (Ctrl+Z).`);
+      if (!(await ask(question, { okLabel: tr`Прибрати разом` }))) return;
+      if (app.project.parts !== asked) return; // another job was opened under the question
     }
-    app.edit((p) => removeMaterial(p, id), () => tr`Прибрано матеріал ${name}`);
+    app.edit((p) => removeMaterial(deleteParts(p, rows.map((r) => r.id)), id), () => tr`Прибрано матеріал ${name}`);
+    app.dropGoneSelection();
     if (app.activeMaterial === id) app.activeMaterial = app.project.materials[0]?.id ?? null;
   }
 </script>
@@ -122,7 +129,7 @@
             {tr`листів із помилкою: ${l.invalidStock}`}
           </div>
         {/if}
-        <button class="chip-x" title={tr`Прибрати «${l.material.name}» із завдання (лише без деталей)`} onclick={(e) => (e.stopPropagation(), remove(l.material.id, l.material.name))}>×</button>
+        <button class="chip-x" title={tr`Прибрати «${l.material.name}» із завдання`} onclick={(e) => (e.stopPropagation(), remove(l.material.id, l.material.name))}>×</button>
       </div>
     {/each}
     <MaterialPicker materials={available} onpick={addFromCatalogue} />
@@ -211,7 +218,8 @@
     background: var(--panel);
     border: 1px solid var(--line);
     border-radius: var(--radius);
-    padding: 6px 28px 6px 10px;
+    padding: 6px 10px;
+    padding-inline-end: 32px;
     cursor: pointer;
     min-width: 190px;
   }
@@ -244,12 +252,22 @@
   .chip-x {
     position: absolute;
     top: 3px;
-    inset-inline-end: 4px;
-    border: none;
+    inset-inline-end: 3px;
+    width: 24px;
+    height: 24px;
+    padding: 0;
+    border: 1px solid transparent;
+    border-radius: 4px;
     background: transparent;
     color: var(--muted);
-    font-size: 16px;
+    font-size: 18px;
     line-height: 1;
+  }
+
+  .chip-x:hover {
+    border-color: var(--error);
+    background: var(--error-soft);
+    color: var(--error);
   }
 
   .body {

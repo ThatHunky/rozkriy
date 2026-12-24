@@ -10,6 +10,7 @@
   import { type BandType, type Grain, type MaterialDef, type Trim4, OFFICE_TRIM, newId } from '../lib/model';
   import { OWN_GROUP, groupLabel, groupMaterials } from '../lib/catalogue';
   import Btn from './Btn.svelte';
+  import DelBtn from './DelBtn.svelte';
   import SupportLinks from './SupportLinks.svelte';
 
   let version = $state<string | null>(null);
@@ -70,6 +71,23 @@
     const m: MaterialDef = { id: newId('m'), name: tr`Новий матеріал`, thickness: 18, length: 2800, width: 2070, kerf: d.kerf, grain: true, trim: { ...d.trim } };
     app.updateSettings((s) => ({ ...s, materials: [...s.materials, m] }));
     keepOpen(OWN_GROUP, true);
+    void showNew(m.id);
+  }
+
+  function addBand() {
+    const b: BandType = { id: newId('b'), name: tr`Нова кромка`, thickness: 1, color: '#2e86c1' };
+    app.updateSettings((s) => ({ ...s, bands: [...s.bands, b] }));
+    void showNew(b.id);
+  }
+
+  /** The new row may be far from its button (a material joins the first group, above all the others):
+   *  it is brought into view with its name selected, ready to be typed over. */
+  async function showNew(id: string) {
+    await tick();
+    const el = document.querySelector<HTMLInputElement>(`[data-name="${id}"]`);
+    el?.scrollIntoView({ block: 'center' });
+    el?.focus();
+    el?.select();
   }
 
   async function removeMaterialDef(m: MaterialDef) {
@@ -133,13 +151,13 @@
               <th title={tr`Пропил — ширина пилки, мм`}>{tr`Пропил`}</th>
               <th title={tr`Чи має матеріал волокно. Без волокна (МДФ, ДСП) деталі можна повертати завжди.`}>{tr`Волокно`}</th>
               {#each sides as [side, short, long] (side)}<th class="trimcol" title={tr`Обрізка ${long}, мм`}>{short}</th>{/each}
-              <th title={tr`Кнопка «×» у рядку видаляє матеріал з довідника`}></th>
+              <th title={tr`Кошик у рядку видаляє його`}></th>
             </tr>
           </thead>
           <tbody>
             {#each g.items as mat (mat.id)}
               <tr>
-                <td><input class="name" title={tr`Назва матеріалу: так він зветься в таблиці деталей і на друкованих картах`} value={mat.name} oninput={(e) => setMaterial(mat.id, { name: e.currentTarget.value })} /></td>
+                <td><input class="name" data-name={mat.id} title={tr`Назва матеріалу: так він зветься в таблиці деталей і на друкованих картах`} value={mat.name} oninput={(e) => setMaterial(mat.id, { name: e.currentTarget.value })} /></td>
                 <td><input class="n" title={tr`Товщина листа, мм`} value={num(mat.thickness)} oninput={(e) => onNumber(e, false, (n) => setMaterial(mat.id, { thickness: n }))} onblur={(e) => onNumberBlur(e, mat.thickness)} /></td>
                 <td><input class="n" title={tr`Довжина листа, мм (більше 0)`} value={num(mat.length)} oninput={(e) => onNumber(e, true, (n) => setMaterial(mat.id, { length: n }))} onblur={(e) => onNumberBlur(e, mat.length)} /></td>
                 <td><input class="n" title={tr`Ширина листа, мм (більше 0)`} value={num(mat.width)} oninput={(e) => onNumber(e, true, (n) => setMaterial(mat.id, { width: n }))} onblur={(e) => onNumberBlur(e, mat.width)} /></td>
@@ -148,7 +166,7 @@
                 {#each sides as [side, , long] (side)}
                   <td><input class="t" title={tr`Обрізка ${long}, мм`} value={num(mat.trim[side])} oninput={(e) => onNumber(e, false, (n) => setMaterial(mat.id, { trim: { ...mat.trim, [side]: n } }))} onblur={(e) => onNumberBlur(e, mat.trim[side])} /></td>
                 {/each}
-                <td><button class="del" title={tr`Видалити «${mat.name}» з довідника (лише якщо його немає у відкритому завданні)`} onclick={() => removeMaterialDef(mat)}>×</button></td>
+                <td><DelBtn title={tr`Видалити «${mat.name}» з довідника (лише якщо його немає у відкритому завданні)`} onclick={() => removeMaterialDef(mat)} /></td>
               </tr>
             {/each}
           </tbody>
@@ -168,21 +186,21 @@
             <th title={tr`Назва кромки`}>{tr`Назва`}</th>
             <th title={tr`Товщина кромки, мм (довідково)`}>{tr`Товщ.`}</th>
             <th title={tr`Колір позначки кромки на кресленні`}>{tr`Колір`}</th>
-            <th title={tr`Кнопка «×» у рядку видаляє його`}></th>
+            <th title={tr`Кошик у рядку видаляє його`}></th>
           </tr>
         </thead>
         <tbody>
           {#each app.settings.bands as b (b.id)}
             <tr>
-              <td class="bname"><input class="bname" title={tr`Назва кромки: ${b.name}. Так вона зветься в таблиці деталей і на друкованих картах`} value={b.name} oninput={(e) => setBand(b.id, { name: e.currentTarget.value })} /></td>
+              <td class="bname"><input class="bname" data-name={b.id} title={tr`Назва кромки: ${b.name}. Так вона зветься в таблиці деталей і на друкованих картах`} value={b.name} oninput={(e) => setBand(b.id, { name: e.currentTarget.value })} /></td>
               <td><input class="n" title={tr`Товщина кромки, мм (довідково)`} value={num(b.thickness)} oninput={(e) => onNumber(e, false, (n) => setBand(b.id, { thickness: n }))} onblur={(e) => onNumberBlur(e, b.thickness)} /></td>
               <td><input type="color" title={tr`Колір позначки на кресленні`} value={b.color} oninput={(e) => setBand(b.id, { color: e.currentTarget.value })} /></td>
-              <td><button class="del" title={tr`Видалити кромку «${b.name}» з довідника (лише якщо її немає в рядках завдання)`} onclick={() => removeBand(b)}>×</button></td>
+              <td><DelBtn title={tr`Видалити кромку «${b.name}» з довідника (лише якщо її немає в рядках завдання)`} onclick={() => removeBand(b)} /></td>
             </tr>
           {/each}
         </tbody>
       </table>
-      <Btn title={tr`Додати тип кромки`} onclick={() => app.updateSettings((s) => ({ ...s, bands: [...s.bands, { id: newId('b'), name: tr`Нова кромка`, thickness: 1, color: '#2e86c1' }] }))}>{tr`+ Кромка`}</Btn>
+      <Btn title={tr`Додати тип кромки`} onclick={addBand}>{tr`+ Кромка`}</Btn>
     </section>
 
     <section class="panel">
@@ -358,13 +376,6 @@
 
   .mats th.trimcol {
     text-align: center;
-  }
-
-  .del {
-    border: none;
-    background: transparent;
-    color: var(--muted);
-    font-size: 16px;
   }
 
   .form {

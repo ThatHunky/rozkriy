@@ -108,6 +108,10 @@ on real jobs) would go under our validator instead of, or beside, our own.
 1. **Завдання** (job): stock table on one side, parts table on the other, a materials strip above; live totals
    line (parts area vs stock area, "not enough stock" warning). Paste from Excel into either table. F9 or the
    button calculates; Esc stops.
+   Nothing has to be guessed: every row of every table ends with a bin that deletes it, and a parts row starts with a
+   box that marks it for a change, a copy or a deletion with others. Deleting parts asks nothing and says how to undo
+   it; clearing the table, or taking a material out together with its parts, asks first. An empty size or quantity is
+   drawn as a box to type in.
 2. **Розкрій** (layouts): one card per pattern with "×N", dimensions, part numbers, cut lines toggle, hover info,
    cut sequence and leftovers under each card; unplaced parts panel; summary tiles; "unique / all" switch.
    Moving parts by hand:

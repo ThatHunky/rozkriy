@@ -189,12 +189,12 @@
         variant="quiet"
         title={app.undoLabel ? tr`Скасувати: ${app.undoLabel} (Ctrl+Z)` : tr`Нічого скасовувати`}
         disabled={!app.canUndo}
-        onclick={() => app.undo()}>↶</Btn>
+        onclick={() => app.undo()}><span class="turn">↶</span><span class="wide">{tr`Крок назад`}</span></Btn>
       <Btn
         variant="quiet"
         title={app.redoLabel ? tr`Повернути: ${app.redoLabel} (Ctrl+Y)` : tr`Нічого повертати`}
         disabled={!app.canRedo}
-        onclick={() => app.redo()}>↷</Btn>
+        onclick={() => app.redo()}><span class="turn">↷</span></Btn>
     </div>
     <!-- The unsaved mark stands outside the name, which is cut with «…»: it shows however long the
          name is. -->
@@ -322,6 +322,22 @@
     align-items: center;
     gap: 2px;
     margin-inline-start: auto;
+  }
+
+  .turn {
+    font-size: 17px;
+    line-height: 1;
+  }
+
+  /* The word beside the arrow, where the header has room for it. */
+  .wide {
+    display: none;
+  }
+
+  @media (min-width: 1300px) {
+    .wide {
+      display: inline;
+    }
   }
 
   .sep {
