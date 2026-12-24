@@ -2,7 +2,7 @@
   "name": "rozkriy",
   "private": true,
   "license": "GPL-3.0-only",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "type": "module",
   "scripts": {
     "wasm": "node scripts/build-wasm.mjs",

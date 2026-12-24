@@ -84,8 +84,9 @@ export function sheetParts(placements: EPlacement[], parts: PartRow[], numbers: 
   return [...by.values()].sort((a, b) => a.number - b.number);
 }
 
+/** Outdated maps may hold sheets of a material that has left the job: said in words, not by its id. */
 export function materialName(project: Project, id: string): string {
-  return keepSizes(project.materials.find((m) => m.id === id)?.name ?? id);
+  return keepSizes(project.materials.find((m) => m.id === id)?.name ?? tr`— немає в завданні —`);
 }
 
 export function bandName(settings: Settings, id: string): string {

@@ -8,9 +8,15 @@
     testid?: string;
   }
   let { title, onclick, untabbed = false, testid }: Props = $props();
+
+  /** A double-click is one deletion: its second click would land on the next row's bin, which has
+   *  just come under the pointer. */
+  const once = (e: MouseEvent) => {
+    if (e.detail <= 1) onclick(e);
+  };
 </script>
 
-<button type="button" class="delbtn" tabindex={untabbed ? -1 : undefined} {title} aria-label={title} data-testid={testid} {onclick}>
+<button type="button" class="delbtn" tabindex={untabbed ? -1 : undefined} {title} aria-label={title} data-testid={testid} onclick={once}>
   <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"
     ><path d="M2.5 4h11M6 4V2.5h4V4M4 4l.7 9.5h6.6L12 4M6.6 6.5v4.5M9.4 6.5v4.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" /></svg>
 </button>

@@ -69,6 +69,7 @@ const { App, SAVE_RETRY_MS } = await import('../src/lib/app.svelte');
 const { newPartRow, newProject, seedSettings } = await import('../src/lib/model');
 const { addMaterial, deleteParts, removeMaterial, setPartField } = await import('../src/lib/reducers');
 const { parseProject, serializeProject, sessionText } = await import('../src/lib/project');
+const { materialName } = await import('../src/lib/report');
 const { testEngine } = await import('./engine');
 
 type AppT = InstanceType<typeof App>;
@@ -625,6 +626,8 @@ describe('a material taken out together with its parts', () => {
     app.dropGoneSelection();
     expect(app.project.materials.map((m) => m.id)).toEqual([two.materials[1].id]);
     expect(app.selection).toEqual([kept]);
+    // The maps of the calculation before still name it: in words, not by its id.
+    expect(materialName(app.project, 'ply4')).toBe('— немає в завданні —');
     app.undo();
     expect(app.project.parts.map((r) => r.id)).toEqual([gone, kept]);
     expect(app.project.materials).toHaveLength(2);

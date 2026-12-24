@@ -177,7 +177,8 @@
     app.edit((p) => deleteParts(p, gone), () => tr`Видалено рядків: ${ids.length}`);
     if (app.project === before) return;
     app.dropGoneSelection();
-    app.notify(keys(tr`Видалено рядків: ${ids.length}. Ctrl+Z — повернути.`));
+    // A warning or an error stays until it is closed: a paste's list of rows to check, for one.
+    if (!app.toast || app.toast.kind === 'info') app.notify(keys(tr`Видалено рядків: ${ids.length}. Ctrl+Z — повернути.`));
     await tick();
     tableEl?.querySelector<HTMLElement>(`[data-head="${Math.min(at, parts.length - 1)}"]`)?.focus({ preventScroll: true });
   }
@@ -500,8 +501,7 @@
                 title={tr`Позначити рядок ${i + 1}, щоб змінити, скопіювати або видалити його разом з іншими (Shift — усі рядки до нього)`}
                 checked={selected.has(r.id)}
                 onclick={(e) => markRow(e, i)}
-                onkeydown={(e) => rowHeadKey(e, i)} />
-              <button
+                onkeydown={(e) => rowHeadKey(e, i)} /><button
                 class="head"
                 data-head={i}
                 title={tr`Деталь №${i + 1}: клацніть, щоб вибрати рядок; Delete — видалити вибрані`}
@@ -638,6 +638,8 @@
 
   .grid {
     overflow: auto;
+    /* The bins' column lies over the end of the grid: a focused cell stops before it. */
+    scroll-padding-inline-end: 30px;
     flex: 1;
     outline: none;
   }
@@ -647,12 +649,12 @@
     width: 100%;
     table-layout: fixed;
     /* Below this the text columns would be too narrow to type in: the grid scrolls instead. */
-    min-width: 930px;
+    min-width: 936px;
   }
 
-  /* The box, and a number of three digits. */
+  /* The box, and a number of four digits. */
   col.c-n {
-    width: 50px;
+    width: 56px;
   }
 
   col.c-del {
@@ -831,7 +833,7 @@
     width: 14px;
     height: 14px;
     margin: 0;
-    margin-inline: 5px 4px;
+    margin-inline: 5px 2px;
     vertical-align: -2px;
     accent-color: var(--accent);
   }
@@ -853,10 +855,11 @@
   }
 
   .head {
-    width: calc(100% - 23px);
+    width: calc(100% - 21px);
     border: none;
     background: transparent;
-    padding: 4px 6px;
+    padding: 4px 0;
+    padding-inline-end: 4px;
     text-align: end;
     color: var(--muted);
     font-variant-numeric: tabular-nums;
